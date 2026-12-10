@@ -1,7 +1,7 @@
 {
   "lang": "fr",
   "originalLang": "en",
-  "version": "6.29",
+  "version": "6.35b",
   "translation": {
     "A-RK.S.S. Peace-Keeping Mandator": {
       "advanced": {
@@ -359,6 +359,72 @@
       "machine": "",
       "done": false
     },
+    "(RK Punk) 'Just Holograms to whom the Punk gave better emitters for sentience and durability'. Somehow, you know that's at best not the full picture, at worst complete BS.\n\t\tNo longer counts as a Zoltan Osmian Hologram.\n\t\n\t\tInherited stats: cannot heal or be cloned, passes through doors": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Stab-holo": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "S-holo": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Active Ability: Inflict Madness on [style[color:ff3377]]everyone[[/style]] in the room. Enemies also lose health every second.": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "On death (except in events), 'Remakes' itself over 10 seconds of weakness, dealing 1 hull damage. [style[color:ff3377]]Madness, mind control, and being stunned or Remaking disable Remake[[/style]]": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Health is 75": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "58% hazard resistance": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "COMBO: With Demicloners, spawns an Osmian Hologram who lives 25 seconds, even with Clonebay": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Provides 1 power and can man systems at lvl2 skill level": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "(RK Punk) 'Just Holograms to whom the Punk gave better emitters for sentience and durability'. Somehow, you know that's at best not the full picture, at worst complete BS.\n\t\tNo longer counts as a Zoltan Osmian Hologram.\n\t\n\t\tInherited stats: cannot heal or be cloned, 17% hazard resistance, passes through doors": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "On death, 'Remakes' itself over 10 seconds of weakness, dealing 1 hull damage. [style[color:ff3377]]Madness, mind control, and being stunned or Remaking disable Remake[[/style]]": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
     "(RK Punk) An Engi Defender accidentally merged themselves with Rockman-Morph goo and Lanius bits. Became a RadiKal to escape Harmony torture. The body drains the air the head needs.\n\t\tCounts as a rogue Engi Defender.\n\n\tInherited stats: 0.5x stun and movement speed, 2.7x repair speed, drains oxygen.": {
       "advanced": {
         "12": {
@@ -392,13 +458,8 @@
       "machine": "",
       "done": false
     },
-    "Active Ability: It and allies on the same ship take 0.7x damage from everything, and deal 1.5x damage. [Lasts 10 seconds. Cooldown 10 seconds.]": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "Capacité active : Lui et ses alliés sur le même vaisseau subissent 0,7x dégâts de tout, et infligent 1,5x dégâts. [Dure 10 secondes. Temps de recharge 10 secondes.]"
-        }
-      },
+    "Active Ability: It and allies on the same ship take 0.7x damage from everything, and get 1.4x damage and movement speed. [Lasts 10 seconds. Cooldown 10 seconds.]": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -436,13 +497,8 @@
       "machine": "",
       "done": false
     },
-    "Remains controllable with Punk Harmony": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "Reste contrôlable avec Punk Harmonie"
-        }
-      },
+    "Remains controllable with Punk Harmony, it made that": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -514,7 +570,7 @@
       "machine": "",
       "done": true
     },
-    "Inflicts 1.5x damage in crew combat": {
+    "Inflicts 1.2x damage in crew combat": {
       "advanced": {},
       "deepl": "",
       "machine": "",
@@ -718,13 +774,8 @@
       "machine": "",
       "done": false
     },
-    "(RK Bam gear) Someone had the insane idea to weave motile fiber-lead into muscles. \n\t\t\n\t\tYour 'big' crew (Crystals, Lanius, Rockmen, Saltmen) have: 2.5x resistance to everything, deal 2.5x damage to everything.\n\t\t[style[color:ff3377]]The weight makes them take 2 crew slots, create breaches while walking, and they can't repair.[[/style]]\n\t\tYour other crew get a flat +75% repair speed from smaller fibers.\n\n\t\tAll your crew gain a flat +40% movement speed.\n\t\n\t\t[style[color:ff3377]]WARNING: Can't be toggled Off.[[/style]] Can scrap itself at empty beacons.": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "(RK Bam gear) Quelqu'un a eu l'idée folle de tisser du plomb-fibre motile dans les muscles. \n\t\t\n\t\tVotre équipage 'gros' (Cristaliens, Lanius, Rocailleux, Salins) a : 2,5x résistance à tout, inflige 2,5x dégâts à tout.\n\t\t[style[color:ff3377]]Le poids leur fait prendre 2 emplacements d'équipage, crée des brèches en marchant, et ils ne peuvent pas réparer.[[/style]]\n\t\tVotre autre équipage obtient un bonus fixe de +75 % de vitesse de réparation grâce aux fibres plus petites.\n\n\t\tTout votre équipage gagne un bonus fixe de +40 % de vitesse de déplacement.\n\t\n\t\t[style[color:ff3377]]ATTENTION : Ne peut pas être désactivée.[[/style]] Peut se démonter aux balises vides."
-        }
-      },
+    "(RK Bam gear) Someone had the insane idea to weave motile fiber-lead into muscles. \n\t\t\n\t\tYour 'big' crew (Crystals, Lanius, Rockmen, Saltmen) have: 2.5x resistance to everything, deal 2.5x damage to everything.\n\t\t[style[color:ff3377]]The weight makes them take 2x crew slots, create breaches while walking, and they can't repair.[[/style]]\n\t\tYour other crew get a flat +75% repair speed from smaller fibers. Even your Mantis could fix those breaches!\n\n\t\tAll your crew gain a flat +40% movement speed.\n\t\n\t\t[style[color:ff3377]]WARNING: Can't be toggled Off.[[/style]] Can scrap itself at empty beacons.": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -1208,13 +1259,8 @@
       "machine": "",
       "done": false
     },
-    "(RK BPS gear) Provides an Energy Shield with an integrity of 10 hitpoints. (Does not stack with itself or other non-stacking Energy Shields)\n\t\t\n\t\tWhenever you take hull damage, it has a 50% chance to restore 1 layer of Energy Shields but then [style[color:ff3377]]the room that was hit also catches fire (on top of any fire chance from the weapon that did the damage)[[/style]].": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "(Équipement RK BPS) Fournit un Bouclier d'Énergie avec une intégrité de 10 points de vie. (Ne se cumule pas avec lui-même ou d'autres Boucliers d'Énergie non cumulables)\n\t\t\n\t\tChaque fois que vous subissez des dégâts de coque, il a 50% de chance de restaurer 1 couche de Boucliers d'Énergie, mais [style[color:ff3377]]la pièce touchée prend également feu (en plus de toute chance de feu de l'arme ayant causé les dégâts)[[/style]]."
-        }
-      },
+    "(RK BPS gear) This result of a mad project led by RK 'Mr. Do' provides an Energy Shield with an integrity of 10 hitpoints. (Does not stack with itself or other non-stacking Energy Shields)\n\t\t\n\t\tWhenever you take hull damage, it has a 50% chance to restore 1 layer of Energy Shields but then [style[color:ff3377]]the room that was hit also catches fire (on top of any fire chance from the weapon that did the damage)[[/style]].": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -1417,6 +1463,18 @@
       "machine": "",
       "done": false
     },
+    "Beam Destabilizer": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Enemy beam and pinpoint weapons (and artilleries) charge 2.5 seconds slower for each Shield Piercing they have, and 1.5 second slower for each Hull Damage they can do (up to +10 seconds).": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
     "Demicloners": {
       "advanced": {
         "12": {
@@ -1428,13 +1486,8 @@
       "machine": "",
       "done": false
     },
-    "(RK Punk gear) These backpack-clonebay prototypes are infused with dark energies. They try to resurrect your crew if they die (not in events) when you don't have a real Clonebay.\n\t\tAt best, crew resurrect as their own lesser version (Soldier = default Human, etc.) If no lesser version exists, they become Morphs. When Morphs die, nothing happens.": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "(Équipement RK Punk) Ces prototypes de sacs-infirmeries à clones sont imprégnés d'énergies sombres. Ils tentent de ressusciter votre équipage s'il meurt (pas dans les événements) alors que vous n'avez pas de véritable Salle des clones.\n\t\tAu mieux, l'équipage ressuscite en tant que version inférieure (Soldat = Humain par défaut, etc.). Si aucune version inférieure n'existe, ils deviennent des Morphes. Quand les Morphes meurent, rien ne se passe."
-        }
-      },
+    "(RK Punk gear) These backpack-clonebay prototypes are infused with dark energies. They try to resurrect your crew if they die without a Clonebay (not in events, or when affected by Madness).\n\t\tAt best, crew resurrect as their own lesser version (Soldier = default Human, etc.) If no lesser version exists, they become Morphs. When Morphs die, nothing happens.": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -1450,13 +1503,8 @@
       "machine": "",
       "done": false
     },
-    "The RadiKal Punk infused these backpack-clonebay prototypes with dark energies. These try to resurrect your crew if they die (not in events) when you don't have a real Clonebay.\n\t\tAt best, crew resurrect as their own lesser version (Soldier = default Human, etc.) If no lesser version exists, they become Morphs. When Morphs die, nothing happens.\n\t\t\n\t[X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu.\n\tDoes not stack with itself, but stacks with the internal version...": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "Les Punks RadiKals ont imprégné ces prototypes de sacs-infirmeries à clones d'énergies sombres. Ils tentent de ressusciter votre équipage s'il meurt (pas dans les événements) alors que vous n'avez pas de véritable Salle des clones.\n\t\tAu mieux, l'équipage ressuscite en tant que version inférieure (Soldat = Humain par défaut, etc.). Si aucune version inférieure n'existe, ils deviennent des Morphes. Quand les Morphes meurent, rien ne se passe.\n\t\t\n\t[X] - En tant qu'amélioration de système externe, cette augmentation fournira son effet normal mais occupera un emplacement d'augmentation. Peut être convertie gratuitement en version interne dans le menu des améliorations internes.\n\tNe se cumule pas avec elle-même, mais se cumule avec la version interne..."
-        }
-      },
+    "(RK Punk gear) These backpack-clonebay prototypes are infused with dark energies. They try to resurrect your crew if they die without a Clonebay (not in events, or when affected by Madness).\n\t\tAt best, crew resurrect as their own lesser version (Soldier = default Human, etc.) If no lesser version exists, they become Morphs. When Morphs die, nothing happens.\n\t\t\n\t[X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu.\n\tDoes not stack with itself, but stacks with the internal version...": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -1479,6 +1527,18 @@
           "text": "Lorsqu'il est sous l'effet du Contrôle Mental, votre équipage ne peut pas combattre, saboter, utiliser de capacités ou se téléporter. Fonctionne sur les deux vaisseaux."
         }
       },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Beforeburner": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "While your Engines room is on fire, your ship has +10% evasion.": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -1560,13 +1620,8 @@
       "machine": "",
       "done": false
     },
-    "RadiKals heal and are cloned 40% faster.": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "Les RadiKals se soignent et sont clonés 40% plus rapidement."
-        }
-      },
+    "RadiKals repair, heal, and are cloned 35% faster.": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -1710,6 +1765,24 @@
           "text": "(Équipement RK Bam) Peut toucher 3-5 tuiles, assez fort pour détruire des systèmes ou des vaisseaux.\n\t\tLes Rayons Fissurants infligent des dégâts par tuile plutôt que par pièce."
         }
       },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Elite 'Bada' Fissure Beam": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "'Bada' Beam+": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "(RK Bam gear) Bada Beam with better damage and erosion.\n\t\tFissure Beams deal damage per tile rather than per room.": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -1863,13 +1936,8 @@
       "machine": "",
       "done": false
     },
-    "(RK Punk gear) Uses banned compounds to repair systems, but [style[color:ff3377]]deals crew damage, crippling crew temporarily[[/style]].\n\t\t\n\t\tCan target your own ship. Conservative weapons use no power on their own but require the system itself to be powered.": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "(Équipement RK Punk) Utilise des composés interdits pour réparer les systèmes, mais [style[color:ff3377]]inflige des dégâts à l'équipage, le handicapant temporairement[[/style]].\n\t\t\n\t\tPeut viser votre propre vaisseau. Les armes conservatrices n'utilisent pas d'énergie elles-mêmes mais nécessitent que le système lui-même soit alimenté."
-        }
-      },
+    "(RK Punk gear) Uses banned compounds for quick repair, but [style[color:ff3377]]deals crew damage, crippling crew temporarily[[/style]].\n\t\t\n\t\tCan target your own ship. Conservative weapons use no power on their own but require the system itself to be powered.": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -2017,6 +2085,12 @@
       "machine": "",
       "done": false
     },
+    "Rain Ions+": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
     "(RK Punk gear) Faster 'Rain of Ions', that can chain cooldown twice as much. A reminder of crazier times.\n\t\tStill many weapons worth of blue options!": {
       "advanced": {
         "12": {
@@ -2084,6 +2158,42 @@
       "machine": "",
       "done": false
     },
+    "'Emberspray'": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Emberspray": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "(RK Scorch gear) In addition to a normal projectile, this Flak charges a slightly slower 100% fire chance projectile that doesn't pop shields, dealing 15 crew damage. Can charge up to 4 times.": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Ignited Flak Gun": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Fire Flak": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "SHOULD NEVER SEE Fires flaming projectile with 100% fire.": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
     "Chimney": {
       "advanced": {
         "12": {
@@ -2102,6 +2212,24 @@
           "text": "(Équipement RK Scorch) Surrempli de feu. Lâche aussi un Oxygène en bouteille. [style[color:ff3377]]Chaque tir enflamme votre salle des Armes ![[/style]]\n\t\tLes Scorch ont un dicton : \"Des problèmes ? Envoyez-les simplement par la Cheminée !\""
         }
       },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Elite Chimney": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Chimney+": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "(RK Scorch gear) Chimney with slightly more speed and accuracy. [style[color:ff3377]]Each shot ignites your Weapons room![[/style]]": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -2227,13 +2355,8 @@
       "machine": "",
       "done": false
     },
-    "(RK BPS gear) A weaker but more annoying Dirk, from a joint RadiKal team: lights fires, breaches, stuns, and hacks all at once.": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "(Équipement RK BPS) Un Dirk plus faible mais plus ennuyeux, d'une équipe RadiKal commune : allume des feux, perce, étourdit et pirate tout à la fois."
-        }
-      },
+    "(RK BPS gear) A weaker but more annoying Dirk, from a joint RadiKal team: lights fires, breaches (ignore tooltip adjusted chance), stuns, and hacks all at once.": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -2535,13 +2658,8 @@
       "machine": "",
       "done": false
     },
-    "This RadiKal Bam flagship sacrifices various defenses for quick, blind, hardly sustainable destruction. Max weapons power: 10.": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "Ce vaisseau amiral RadiKal Bam sacrifie diverses défenses pour une destruction rapide, aveugle et difficilement durable. Puissance maximale des armes : 10."
-        }
-      },
+    "Max weapons power: 10. This RadiKal Bam flagship sacrifices various defenses for quick, blind, hardly sustainable destruction.": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -2592,6 +2710,18 @@
           "text": "L'Harmonie de contrefaçon qui a redessiné ce vaisseau sans y être invitée insiste sur le fait que c'est \"Le summum du design qu'il est triste que vous, taches biologiques, ne puissiez pas apprécier !!\". Tenez-vous à l'écart de la véritable Harmonie Engi. Supprimez après la victoire."
         }
       },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Techno Bulwark": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Max drones power: 10. This ship's previous captains were all killed or locked up for armed robbery, burglary, grand theft ship, kidnapping and ransom, illegal manufacturing, or unauthorized gambling. All for drone parts. Be better.": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -2662,13 +2792,14 @@
       "machine": "",
       "done": false
     },
-    "An assistant said \"Why can't this have an Oxygen system? Ship looks like it needs to jump or fall apart real quick. And don't you think that bird is a bit MFK-like?\" Their body was never found. Max Weapons power: 10.": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "Un assistant a dit \"Pourquoi ce vaisseau ne peut-il pas avoir de système d'Oxygène ? Il a l'air de devoir sauter ou s'effondrer très vite. Et ne trouvez-vous pas que cet oiseau ressemble un peu au MFK ?\" Leur corps n'a jamais été retrouvé. Puissance maximale des armes : 10."
-        }
-      },
+    "Max Weapons power: 10. An assistant said \"Why can't this have an Oxygen system? Ship looks like it needs to jump or fall apart real quick. And don't you think that bird is a bit MFK-like?\" Their body was never found.": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "RK Scorch Prototype Cruiser": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -2768,6 +2899,30 @@
           "text": "Détruisez un ennemi dangereux dans le Secteur RadiKal, puis choisissez correctement."
         }
       },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Defromorius' Crewser": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Multideth": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "To destroy the Harmony, Defromorius commissioned this alternate RK Punk flagship for its reactor and artillery support. Has far too many ways to kill and deal damage for its own good, but \"--Pain: builds character--\".": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Consult the advice of a certain tormented amalgam about a certain artifact to unlock this ship.": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -3576,6 +3731,24 @@
       "machine": "",
       "done": false
     },
+    "(Buy a hard-discount RK gear first. Can only be done once)": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "The budget-minded captain's way to get your foot in the door!": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Hopefully this will prove useful. Now, what were we saying...": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
     "Interesting. Show me the goods.": {
       "advanced": {
         "12": {
@@ -3609,13 +3782,8 @@
       "machine": "",
       "done": false
     },
-    "\"Heh! I like your enthhhusiasm. Take thhhhese reroute coordinates to the RadiKal Sector and keep up your whole 'not dying' thhhhing!\n\t\t\t\t\t\t\n\t\t\t\t\t\tWon't be thhhhat easy, mind you, but it will give you access to the best stuff.\"": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "\"Hé ! J'aime votre enthousiasme. Prenez ces coordonnées de changement d'itinéraire vers le Secteur RadiKal et continuez votre truc de 'ne pas mourir' !\n\t\t\t\t\t\t\n\t\t\t\t\t\tCe ne sera pas aussi facile, remarquez, mais cela vous donnera accès au meilleur matériel.\""
-        }
-      },
+    "\"Heh! I like your enthhhusiasm. Take thhhhese reroute coordinates to the RadiKal Sector, and keep up your whole 'not dying' thhhhing!\n\t\t\t\t\t\t\n\t\t\t\t\t\tWon't be thhhhat easy, mind you, but it will give you access to the best stuff.\"": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -3961,6 +4129,12 @@
       "machine": "",
       "done": false
     },
+    "Surrender your Elite Bada beam.": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
     "Surrender your Heavy Popper MK I laser.": {
       "advanced": {
         "12": {
@@ -4088,6 +4262,12 @@
       "machine": "",
       "done": true
     },
+    "Surrender your Emberspray flak.": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
     "Surrender your Chimney launcher.": {
       "advanced": {
         "12": {
@@ -4095,6 +4275,12 @@
           "text": "Rendre votre lanceur Cheminée."
         }
       },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Surrender your Elite Chimney launcher.": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -4630,6 +4816,12 @@
       "machine": "",
       "done": false
     },
+    "Sell them your Elite Bada beam for 210~.": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
     "Sell them your Heavy Popper MK I laser for 90~.": {
       "advanced": {
         "12": {
@@ -4652,13 +4844,8 @@
       "machine": "",
       "done": false
     },
-    "Sell them your Heavy Popper MK III laser for 180~.": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "Vendre votre Laser Heavy Popper MK III pour 180~."
-        }
-      },
+    "Sell them your Heavy Popper MK III laser for 165~.": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -4747,6 +4934,12 @@
       "machine": "",
       "done": true
     },
+    "Sell them your Emberspray flak for 105~.": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
     "Sell them your Chimney launcher for 105~.": {
       "advanced": {
         "12": {
@@ -4754,6 +4947,12 @@
           "text": "Vendre votre lanceur Cheminée pour 105~."
         }
       },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Sell them your Elite Chimney launcher for 150~.": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -6647,7 +6846,7 @@
       },
       "deepl": "",
       "machine": "",
-      "done": false
+      "done": true
     },
     "Time to leave before they change their minds.": {
       "advanced": {
@@ -6669,7 +6868,7 @@
       },
       "deepl": "",
       "machine": "",
-      "done": false
+      "done": true
     },
     "RadiKal Sector\n\tCurrently Enabled.\n\tClick to see more info.": {
       "advanced": {},
@@ -6851,13 +7050,8 @@
       "machine": "",
       "done": false
     },
-    "You prepare for combat as your floor is immediately wrecked by a very bulky enemy teleporting in...": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "Vous vous préparez au combat alors que votre sol est immédiatement dévasté par un ennemi très imposant qui se téléporte à bord..."
-        }
-      },
+    "You prepare for combat as [style[color:ff3377]]your floor is immediately wrecked[[/style]] by a very bulky enemy teleporting in...": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -6917,13 +7111,8 @@
       "machine": "",
       "done": false
     },
-    "Unfortunately they found you and will not give up!\n\t\t\tYou prepare for combat as your floor is immediately wrecked by a very bulky enemy teleporting in...": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "Malheureusement, ils vous ont retrouvé et n'abandonneront pas !\n\t\t\tVous vous préparez au combat alors que votre sol est immédiatement dévasté par un ennemi très imposant qui se téléporte à bord..."
-        }
-      },
+    "Unfortunately they found you and will not give up!\n\t\t\tYou prepare for combat as [style[color:ff3377]]your floor is immediately wrecked[[/style]] by a very bulky enemy teleporting in...": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -6939,13 +7128,8 @@
       "machine": "",
       "done": false
     },
-    "They keep gaining ground on you. Unable to escape now, you're forced to fight!\n\t\t\tYou prepare for combat as your floor is immediately wrecked by a very bulky enemy teleporting in...": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "Ils continuent à gagner du terrain sur vous. Incapable de vous échapper maintenant, vous êtes forcé de vous battre !\n\t\t\tVous vous préparez au combat alors que votre sol est immédiatement dévasté par un ennemi très imposant qui se téléporte à bord..."
-        }
-      },
+    "They keep gaining ground on you. Unable to escape now, you're forced to fight!\n\t\t\tYou prepare for combat as [style[color:ff3377]]your floor is immediately wrecked[[/style]] by a very bulky enemy teleporting in...": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -7846,7 +8030,7 @@
       },
       "deepl": "",
       "machine": "",
-      "done": false
+      "done": true
     },
     "We're done with the Hideout for this run. Do something onboard the ship.": {
       "advanced": {
@@ -7965,6 +8149,72 @@
           "text": "Choisir l'arme n°4 (Élite)"
         }
       },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Build an Augment Warehouse. [The fleet accelerates for 1 turn] [Some augments will be available for free in any run.]": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Your drones get to work creating the storage areas, maintenance tools, and locks.": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "(Augment Warehouse) Get a free augment.": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Recoverable augments have been located, but there's only time to restore and install one onto your ship.": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Choose a Hyperspeed augment": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "You grab the augment.": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Choose a Smuggled augment": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Choose a Crew-focused augment": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Choose a Ship-focused augment": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Choose a random augment": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Choose a RadiKal augment": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -8278,6 +8528,12 @@
       "machine": "",
       "done": false
     },
+    "Upgrade my Ablative Armor (LI)": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
     "Upgrade my Weapon Control": {
       "advanced": {
         "12": {
@@ -8382,105 +8638,6 @@
         "12": {
           "model": "gemini-3.1-flash-lite",
           "text": "Assez rapidement, ils finissent d'ajouter des composants que vous ne reconnaissez pas à votre système, puis votre vaisseau est pratiquement jeté sur le côté de l'atelier.\nAu début, vous êtes inquiet, mais les améliorations ont fonctionné !\n\n\"Procédure terminée à 100%. Vaisseau de suivi automatisé déployé. Au revoir.\"\nMaintenant que vous pouvez voir le prix exorbitant des réparations, vous comprenez comment cette entreprise peut rester à flot..."
-        }
-      },
-      "deepl": "",
-      "machine": "",
-      "done": false
-    },
-    "The nearby pulsar briefly distracts you before you are hailed by a strange kind of workshop.\n\n\t\t\"You have found the RK Punk 'Brutal Improvement Garage' (B.I.G.), esteemed guests.\n\t\tWe can expand your ship, so it may receive an extra system!\n\t\tIn return, we are interested in shipboard combat data.\n\t\t\n\t\tPlease [style[color:ff3377]]give us a random crew[[/style]] for genetic experiments until it ceases living.\n\t\tWe will also require you to participate in a little [style[color:ff3377]]fight with Morphs aboard your ship[[/style]].\n\n\t\tIf you lose, we get our data for free, hehehe. Otherwise we will proceed with the upgrading.\n\t\tThink of the potential benefits!\"\n\n\t\tYou might have heard worse offers in your life. Your crew staunchly believe you haven't.\n\t\tWhat do you decide?": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "Le pulsar à proximité vous distrait brièvement avant d'être interpellé par un étrange atelier.\n\n\"Vous avez trouvé le 'Brutal Improvement Garage' (B.I.G.) de RK Punk, estimés invités.\nNous pouvons agrandir votre vaisseau, afin qu'il puisse recevoir un système supplémentaire !\nEn échange, nous sommes intéressés par des données de combat à bord.\n\nVeuillez [style[color:ff3377]]nous donner un membre d'équipage au hasard[[/style]] pour des expériences génétiques jusqu'à ce qu'il cesse de vivre.\nNous exigerons également que vous participiez à un petit [style[color:ff3377]]combat avec des Morphes à bord de votre vaisseau[[/style]].\n\nSi vous perdez, nous obtenons nos données gratuitement, hehehe. Sinon, nous procéderons à l'amélioration.\nPensez aux avantages potentiels !\"\n\nVous avez peut-être entendu des offres pires dans votre vie. Votre équipage croit fermement que non.\nQue décidez-vous ?"
-        }
-      },
-      "deepl": "",
-      "machine": "",
-      "done": false
-    },
-    "We can handle anything, bring it on!": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "Nous pouvons gérer n'importe quoi, on relève le défi !"
-        }
-      },
-      "deepl": "",
-      "machine": "",
-      "done": false
-    },
-    "You aim your weapons at the Lanius. The moment that you do, it goes berserk. A fight breaks out! The Ghosts head for cover rather than help you.": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "Vous braquez vos armes sur le Lanius. Au moment où vous le faites, il devient fou. Un combat éclate ! Les Irréels se mettent à couvert plutôt que de vous aider."
-        }
-      },
-      "deepl": "",
-      "machine": "",
-      "done": false
-    },
-    "Nope, but we'll take any crew you no longer need for science.": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "Non, mais nous prendrons tout membre d'équipage dont vous n'avez plus besoin pour la science."
-        }
-      },
-      "deepl": "",
-      "machine": "",
-      "done": false
-    },
-    "\"Renegades really aren't all they're cracked up to be, are they? Oh well, have Ashley over there, we're done with them.\"": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "\"Les renégats ne sont vraiment pas tout ce qu'on dit, n'est-ce pas ? Eh bien, prenez Ashley là-bas, nous en avons fini avec eux.\""
-        }
-      },
-      "deepl": "",
-      "machine": "",
-      "done": false
-    },
-    "Ashley": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "Ashley"
-        }
-      },
-      "deepl": "",
-      "machine": "",
-      "done": false
-    },
-    "\"Oh you actually made it? Errr- I mean great fighting there! Well. I guess you get to pick your upgrade now.\"": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "\"Oh, vous avez réussi ? Euh... je veux dire, super combat là-bas ! Eh bien. Je suppose que vous pouvez choisir votre amélioration maintenant.\""
-        }
-      },
-      "deepl": "",
-      "machine": "",
-      "done": false
-    },
-    "Increase system limit by 1.": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "Augmenter la limite de systèmes de 1."
-        }
-      },
-      "deepl": "",
-      "machine": "",
-      "done": false
-    },
-    "Increase crew limit by 2.": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "Augmenter la limite d'équipage de 2."
         }
       },
       "deepl": "",
@@ -11231,6 +11388,18 @@
       "machine": "",
       "done": false
     },
+    "Ask Defromorius about this.": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "\"==NEW OBJECTIVE== Calculate the worth of multiversal travel...\n\t\t-ERROR- Does not compute. \n\t\t==APPROXIMATE METHOD== Are means of travel to destroy the Harmony of other universes valuable?...\n\t\tYes. \n\t\tRESULTING RECOMMENDATION: Controlled disassembly of explosive device.\n\t\tHave a nice cycle.\"": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
     "All of a sudden, the enemy fully restores their Supershields! This is probably a one-off.": {
       "advanced": {
         "12": {
@@ -11247,6 +11416,34 @@
         "12": {
           "model": "gemini-3.1-flash-lite",
           "text": "Le vaisseau est détruit. Les autres gardiens font un signe de tête solennel. \"Quiconque vous a transmis nos coordonnées a fait un bon choix, tout comme vous en venant ici. Vous êtes libre de partir ! Prenez aussi quelques réparations gratuites.\""
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "(Bada beam) Your RK gear is detecting its own upgrade kit.": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "You extract the upgrade kit and get away.\n\t\t\t\t\tYou immediately apply it to your gear...": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Vous extrayez le kit d'amélioration et vous vous échappez.\n\t\t\t\t\tVous l'appliquez immédiatement à votre équipement..."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "There's also a weapon that didn't blow up!": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Il y a aussi une arme qui n'a pas explosé !"
         }
       },
       "deepl": "",
@@ -11275,28 +11472,6 @@
       "machine": "",
       "done": false
     },
-    "You extract the upgrade kit and get away.\n\t\t\t\t\tYou immediately apply it to your gear...": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "Vous extrayez le kit d'amélioration et vous vous échappez.\n\t\t\t\t\tVous l'appliquez immédiatement à votre équipement..."
-        }
-      },
-      "deepl": "",
-      "machine": "",
-      "done": false
-    },
-    "There's also a weapon that didn't blow up!": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "Il y a aussi une arme qui n'a pas explosé !"
-        }
-      },
-      "deepl": "",
-      "machine": "",
-      "done": false
-    },
     "Now that you've passed the test, the other gatekeepers allow you out of the sector, and hint that since you even managed to leave the ship in one piece, you may retrieve a special cruiser blueprint from the wreck!": {
       "advanced": {
         "12": {
@@ -11319,13 +11494,8 @@
       "machine": "",
       "done": false
     },
-    "From nowhere, you hear a voice speaking to you. \"The Boon... of the RadiKal Punk. Your RadiKal crew will gain... 40% faster healing and cloning. You may... thank the previous challenger. Or maybe you... do not? Who can say...\"": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "De nulle part, vous entendez une voix vous parler. \"La Faveur... du RadiKal Punk. Votre équipage RadiKal gagnera... 40 % de soin et de clonage plus rapide. Vous pouvez... remercier le précédent challenger. Ou peut-être que... non ? Qui peut le dire...\""
-        }
-      },
+    "From nowhere, you hear a voice speaking to you. \"The Boon... of the RadiKal Punk. Your RadiKal crew will gain... 35% faster repairs, healing and cloning. You may... thank the previous challenger. Or maybe you... do not? Who can say...\"": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -11936,13 +12106,8 @@
       "machine": "",
       "done": false
     },
-    "RK: RadiKal Track": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "RK : Piste RadiKal"
-        }
-      },
+    "[style[color:ff3377]]RK: RadiKal Track[[/style]]\n\t\t\tComposed by: Lizzard": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -11958,13 +12123,8 @@
       "machine": "",
       "done": false
     },
-    "Name: RadiKal Sector\n\tType: Neutral\n\tDominant Faction: RK Bam, RK Punk, RK Scorch\n\tRebel Threat Level: Very Low\n\tLocations of Interest: RK Labs, Scorch BIL, Pirate Trinity, Hideout\n\t\n\tThe [style[color:ff3377]]dangerous[[/style]] sector where RadiKal subfactions develop illegal equipment. Specialists from everywhere secretly come to keep up with the tech, regulate its trade or steal it. Mind whatever Radikal (RK) equipment you have in there!\n\t[Feedback? @Dj0z on discord.]": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "Nom : Secteur RadiKal\n\tType : Neutre\n\tFaction dominante : RK Bam, RK Punk, RK Scorch\n\tNiveau de menace rebelle : Très bas\n\tEmplacements d'intérêt : Labos RK, BIL Scorch, Trinité Pirate, Repaire\n\t\n\tLe secteur [style[color:ff3377]]dangereux[[/style]] où les sous-factions RadiKal développent de l'équipement illégal. Des spécialistes venus de partout viennent secrètement suivre la technologie, réguler son commerce ou la voler.\n\tFaites attention à tout équipement Radikal (RK) que vous avez là-dedans !\n\t[Retour ? @Dj0z sur discord.]"
-        }
-      },
+    "Name: RadiKal Sector\n\tType: Neutral\n\tDominant Faction: RK Bam, RK Punk, RK Scorch\n\tRebel Threat Level: Very Low\n\tLocations of Interest: RK Labs, RK B.I.G.s, Pirate Trinity, Hideout\n\t\n\tThe [style[color:ff3377]]dangerous[[/style]] sector where RadiKal subfactions develop illegal equipment. Specialists from everywhere secretly come to keep up with the tech, regulate its trade or steal it. Mind whatever Radikal (RK) equipment you have in there!\n\t[Feedback? @Dj0z on discord.]": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -12024,13 +12184,8 @@
       "machine": "",
       "done": false
     },
-    "You are about to reroute. Below is the Atlas entry for this sector.\n\tName: RadiKal Sector\n\tType: Neutral\n\tDominant Faction: RK Bam, RK Punk, RK Scorch\n\tRebel Threat Level: Very Low\n\tLocations of Interest: RK Labs, Scorch BIL, Pirate Trinity, Hideout\n\t\n\tThe [style[color:ff3377]]dangerous[[/style]] sector where RadiKal subfactions develop illegal equipment. Rumors say eldritch forces might be involved. Still, specialists from everywhere secretly come to keep up with the tech, attempt to regulate its trade, or steal it.\n\tMind whatever Radikal (RK) equipment you have in there!\n\t[Feedback? @Dj0z on discord.]": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "Vous êtes sur le point de changer d'itinéraire. Vous trouverez ci-dessous l'entrée de l'Atlas pour ce secteur.\n\tNom : Secteur RadiKal\n\tType : Neutre\n\tFaction dominante : RK Bam, RK Punk, RK Scorch\n\tNiveau de menace rebelle : Très bas\n\tEmplacements d'intérêt : Labos RK, BIL Scorch, Trinité Pirate, Repaire\n\t\n\tLe secteur [style[color:ff3377]]dangereux[[/style]] où les sous-factions RadiKal développent de l'équipement illégal. Des rumeurs disent que des forces surnaturelles pourraient être impliquées. Pourtant, des spécialistes venus de partout viennent secrètement suivre la technologie, tenter de réguler son commerce ou la voler.\n\tFaites attention à tout équipement Radikal (RK) que vous avez là-dedans !\n\t[Retour ? @Dj0z sur discord.]"
-        }
-      },
+    "You are about to reroute. Below is the Atlas entry for this sector.\n\tName: RadiKal Sector\n\tType: Neutral\n\tDominant Faction: RK Bam, RK Punk, RK Scorch\n\tRebel Threat Level: Very Low\n\tLocations of Interest: RK Labs, RK B.I.G.s, Pirate Trinity, Hideout\n\t\n\tThe [style[color:ff3377]]dangerous[[/style]] sector where RadiKal subfactions develop illegal equipment. Rumors say eldritch forces might be involved. Still, specialists from everywhere secretly come to keep up with the tech, attempt to regulate its trade, or steal it.\n\tMind whatever Radikal (RK) equipment you have in there!\n\t[Feedback? @Dj0z on discord.]": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -13573,11 +13728,11 @@
       "machine": "",
       "done": false
     },
-    "Your ship does not have an Arm.": {
+    "Your ship does not have an appropriate Arm.": {
       "advanced": {
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Votre vaisseau n'a pas de Bras."
+          "text": "Votre vaisseau n'a pas de Bras approprié."
         }
       },
       "deepl": "",
@@ -13963,17 +14118,6 @@
         "12": {
           "model": "gemini-3.1-flash-lite",
           "text": "(Bras de vaisseau approprié) Attrapez-les avec un lasso de fortune !"
-        }
-      },
-      "deepl": "",
-      "machine": "",
-      "done": false
-    },
-    "Your ship does not have an appropriate Arm.": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "Votre vaisseau n'a pas de Bras approprié."
         }
       },
       "deepl": "",
@@ -16344,6 +16488,18 @@
       "machine": "",
       "done": false
     },
+    "Beam Destabilizer [Installed]": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Beam Destabilizer [Not Installed]": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
     "Demicloners [Installed]": {
       "advanced": {
         "12": {
@@ -16384,6 +16540,18 @@
           "text": "Refroidisseur mental [Non installé]"
         }
       },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Beforeburner [Installed]": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Beforeburner [Not Installed]": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -16471,46 +16639,38 @@
       "machine": "",
       "done": false
     },
-    "RK Bam \"Choking F.I.N.E.\": Your crew take 0.75x suffocation damage.\n\t\tWhile suffocating, they move, sabotage, repair and fight 1.4x better. Does not affect suffocation immune crew. [ALREADY INSTALLED]": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "Choking F.I.N.E. RK Bam : Votre équipage subit 0,75x les dégâts de suffocation.\nEn suffoquant, ils se déplacent, sabotent, réparent et combattent 1,4x mieux. N'affecte pas l'équipage immunisé contre la suffocation. [DÉJÀ INSTALLÉ]"
-        }
-      },
+    "RK Bam \"Choking F.I.N.E.\": Your crew take 0.75x suffocation damage.\n\t\tWhile suffocating, they move, sabotage, repair and fight 1.4x better.\n\t\tDoes not affect suffocation immune crew. [ALREADY INSTALLED]": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
     },
-    "[RK Bam] Choking F.I.N.E. [Cost: 55~, 1}, 1|]": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "[RK Bam] Choking F.I.N.E. [Coût : 55~, 1}, 1|]"
-        }
-      },
+    "[RK Bam] Choking F.I.N.E. [Cost: 45~, 1}, 1|]": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
     },
-    "RK Punk \"Demicloners\": With no Clonebay, your dying crew resurrect as a lesser version (Soldier = default Human, etc.)\n\t\t\tIf none exists, they become Morphs. When Morphs die, nothing happens. Does not work for event deaths. [ALREADY INSTALLED]": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "Demicloneurs RK Punk : Sans salle des clones, votre équipage mourant ressuscite sous une version inférieure (Soldat = Humain par défaut, etc.)\nSi aucune n'existe, ils deviennent des Morphes. Quand les Morphes meurent, rien ne se passe. Ne fonctionne pas pour les morts d'événements. [DÉJÀ INSTALLÉ]"
-        }
-      },
+    "RK Punk \"Beam Destabilizer\": Enemy beam and pinpoint weapons (and artilleries) charge 2 seconds slower for each Shield Piercing they have, and 1 second slower for each Hull Damage they can do (up to +10 seconds)..": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
     },
-    "[RK Punk] Demicloners. [Cost: 35~, 2|]": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "[RK Punk] Demicloneurs. [Coût : 35~, 2|]"
-        }
-      },
+    "[RK Punk] Beam Destabilizer. [Cost: 35~, 2{ 2|]": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "RK Punk \"Demicloners\": With no Clonebay, your dying crew resurrect as a lesser version (Soldier = default Human, etc.)\n\t\t\tIf none exists, they become Morphs. When Morphs die, nothing happens. Does not work in events or when affected by Madness. [ALREADY INSTALLED]": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "[RK Punk] Demicloners. [Cost: 33~, 1|]": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -16526,13 +16686,20 @@
       "machine": "",
       "done": false
     },
-    "[RK Punk] Mind Cooler. [Cost: 30~, 1|]": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "[RK Punk] Refroidisseur mental. [Coût : 30~, 1|]"
-        }
-      },
+    "[RK Punk] Mind Cooler. [Cost: 15~, 3|]": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "RK Scorch \"Beforeburner\": While your Engines room is on fire, your ship has +10% evasion. [ALREADY INSTALLED]": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "[RK Scorch] Beforeburner. [Cost: 20~, 3{, 2}]": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -16632,24 +16799,14 @@
       "machine": "",
       "done": true
     },
-    "Perform the upgrade. [Cost: 55~, 1}, 1|]": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "Effectuer l'amélioration. [Coût : 55~, 1}, 1|]"
-        }
-      },
+    "Perform the upgrade. [Cost: 45~, 1}, 1|]": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
     },
-    "You are about to install the Demicloners upgrade.\n\t[Effects: The RadiKal Punk infused these backpack-clonebay prototypes with dark energies. These try to resurrect your crew if they die (not in events) when you don't have a real Clonebay.\n\t\tAt best, crew resurrect as their own lesser version (Soldier = default Human, etc.) If no lesser version exists, they become Morphs. When Morphs die, nothing happens.]": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "Vous êtes sur le point d'installer l'amélioration Demicloneurs.\n[Effets : Les RadiKal Punk ont infusé ces prototypes de sac à dos salle des clones avec des énergies sombres. Ils essaient de ressusciter votre équipage s'il meurt (pas dans les événements) quand vous n'avez pas de vraie Salle des clones.\nAu mieux, l'équipage ressuscite sous sa propre version inférieure (Soldat = Humain par défaut, etc.) Si aucune version inférieure n'existe, ils deviennent des Morphes. Quand les Morphes meurent, rien ne se passe.]"
-        }
-      },
+    "You are about to install the Beam Destabilizer upgrade.\n\t[Effects: Enemy beam and pinpoint weapons (and artilleries) charge 2 seconds slower for each Shield Piercing they have, and 1 second slower for each Hull Damage they can do (up to +10 seconds).]": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -16665,7 +16822,24 @@
       "machine": "",
       "done": false
     },
-    "Perform the upgrade. [Cost: 35~, 2|]": {
+    "Perform the upgrade. [Cost: 35~, 2{, 2|]": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": true
+    },
+    "You are about to install the Demicloners upgrade.\n\t[Effects: The RadiKal Punk infused these backpack-clonebay prototypes with dark energies. These try to resurrect your crew if they die (not in events) when you don't have a real Clonebay.\n\t\tAt best, crew resurrect as their own lesser version (Soldier = default Human, etc.) If no lesser version exists, they become Morphs. When Morphs die, nothing happens.]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Vous êtes sur le point d'installer l'amélioration Demicloneurs.\n[Effets : Les RadiKal Punk ont infusé ces prototypes de sac à dos salle des clones avec des énergies sombres. Ils essaient de ressusciter votre équipage s'il meurt (pas dans les événements) quand vous n'avez pas de vraie Salle des clones.\nAu mieux, l'équipage ressuscite sous sa propre version inférieure (Soldat = Humain par défaut, etc.) Si aucune version inférieure n'existe, ils deviennent des Morphes. Quand les Morphes meurent, rien ne se passe.]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Perform the upgrade. [Cost: 33~, 1|]": {
       "advanced": {},
       "deepl": "",
       "machine": "",
@@ -16682,19 +16856,14 @@
       "machine": "",
       "done": false
     },
-    "Perform the upgrade. [Cost: 30~, 1|]": {
+    "Perform the upgrade. [Cost: 15~, 3|]": {
       "advanced": {},
       "deepl": "",
       "machine": "",
       "done": true
     },
-    "You are about to install the Hellion Wraps upgrade.\n\t[Effects: In fire, your crew have 1.75x movement and sabotage speed, and deal 1.75x combat and door damage, on both ships.]": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "Vous êtes sur le point d'installer l'amélioration Wraps Hellion.\n[Effets : Dans le feu, votre équipage a 1,75x la vitesse de déplacement et de sabotage, et inflige 1,75x les dégâts de combat et de porte, sur les deux vaisseaux.]"
-        }
-      },
+    "You are about to install the Beforeburner upgrade.\n\t[Effects: While your Engines room is on fire, your ship has +10% evasion.]": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -16704,6 +16873,23 @@
         "12": {
           "model": "gemini-3.1-flash-lite",
           "text": "Cette amélioration n'est pas disponible. Vous avez besoin d'une arme/augmentation/équipage/vaisseau RadiKal Scorch (ou BPS)."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Perform the upgrade. [Cost: 20~, 3{, 2}]": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "You are about to install the Hellion Wraps upgrade.\n\t[Effects: In fire, your crew have 1.75x movement and sabotage speed, and deal 1.75x combat and door damage, on both ships.]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Vous êtes sur le point d'installer l'amélioration Wraps Hellion.\n[Effets : Dans le feu, votre équipage a 1,75x la vitesse de déplacement et de sabotage, et inflige 1,75x les dégâts de combat et de porte, sur les deux vaisseaux.]"
         }
       },
       "deepl": "",
@@ -16754,46 +16940,26 @@
       "machine": "",
       "done": false
     },
-    "Bomb-A": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "Bombe-A"
-        }
-      },
+    "Bomb-AS5": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
     },
-    "Bomb-B": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "Bombe-B"
-        }
-      },
+    "Bomb-Bee": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
     },
-    "Bomb-C": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "Bombe-C"
-        }
-      },
+    "Bomb-Chik": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
     },
-    "Bomb-D": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "Bombe-D"
-        }
-      },
+    "Bomb-Dah": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -16871,6 +17037,24 @@
           "text": "GMdHC"
         }
       },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Trollski": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "TK-Dir": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "TK-Kil": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -17106,13 +17290,8 @@
       "machine": "",
       "done": false
     },
-    "CHARGED BELTS:\n\t\t\tThis ship's crew have [style[color:ff3377]]10% reduced HP[[/style]] and explode when they die, causing a fire and dealing damage to the room and ship they're in, with extra damage in systemless rooms. [style[color:ff3377]]Has friendly fire.[[/style]]\n\t\t\tStacks upon already existing death effects": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "CEINTURES CHARGÉES :\nL'équipage de ce vaisseau a [style[color:ff3377]]10% de PV réduits[[/style]] et explose quand ils meurent, provoquant un incendie et infligeant des dégâts à la salle et au vaisseau dans lequel ils se trouvent, avec des dégâts supplémentaires dans les salles sans système. [style[color:ff3377]]Possède le tir ami.[[/style]]\nSe cumule avec les effets de mort déjà existants"
-        }
-      },
+    "RK CHARGED BELTS:\n\t\t\tThis ship's crew have [style[color:ff3377]]10% reduced HP[[/style]] and explode when they die, causing a fire and dealing damage to the room and ship they're in, with extra damage in systemless rooms. [style[color:ff3377]]Has friendly fire.[[/style]]\n\t\t\tStacks upon already existing death effects": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -17128,211 +17307,122 @@
       "machine": "",
       "done": false
     },
-    "PERSISTENCE SHIELD:\n\t\t\tThis enemy is protected by an Energy Shield. Hacking, Mind Control, Teleportation, Boarding Drones, and all hull-damaging or ion weapons will all be blocked until disabled.\n\t\t\tThis specific shield also increased shield recharge rate, and the enemy is capable of regenerating their Energy Shield once!": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "BOUCLIER DE PERSISTANCE :\nCet ennemi est protégé par un Bouclier d'énergie. Le Piratage, le Contrôle mental, la Téléportation, les Drones d'abordage, et toutes les armes infligeant des dégâts à la coque ou ioniques seront tous bloqués jusqu'à ce qu'il soit désactivé.\nCe bouclier spécifique augmente également le taux de recharge des boucliers, et l'ennemi est capable de régénérer son Bouclier d'énergie une fois !"
-        }
-      },
+    "RK PERSISTENCE SHIELD:\n\t\t\tThis enemy is protected by an Energy Shield. Hacking, Mind Control, Teleportation, Boarding Drones, and all hull-damaging or ion weapons will all be blocked until disabled.\n\t\t\tThis specific shield also increased shield recharge rate, and the enemy is capable of regenerating their Energy Shield once!": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
     },
-    "THICKER HULL:\n\t\t\t[style[color:ff3377]]Reduces this ship's weapon charge speed by 5%.[[/style]]\n\t\t\tImpacts on this ship that deal 1 damage have a 40% chance to be negated, and all other damage is reduced by 1.": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "COQUE PLUS ÉPAISSE :\n[style[color:ff3377]]Réduit la vitesse de charge des armes de ce vaisseau de 5%.[[/style]]\nLes impacts sur ce vaisseau qui infligent 1 dégât ont 40% de chance d'être annulés, et tous les autres dégâts sont réduits de 1."
-        }
-      },
+    "RK THICKER HULL:\n\t\t\t[style[color:ff3377]]Reduces this ship's weapon charge speed by 5%.[[/style]]\n\t\t\tImpacts on this ship that deal 1 damage have a 40% chance to be negated, and all other damage is reduced by 1.\n\t\t\tPrevents all self-damage from Heavy Popper weapons.": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
     },
-    "CALIBRATOR:\n\t\t\tThis ship's weapons have +10% accuracy and 4% increased fire rate.": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "CALIBREUR :\nLes armes de ce vaisseau ont +10% de précision et 4% de cadence de tir accrue."
-        }
-      },
+    "RK CALIBRATOR:\n\t\t\tThis ship's weapons have +10% accuracy and 4% increased fire rate.": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
     },
-    "CHOKING F.I.N.E.:\n\t\t\tThis ship's crew take 0.75x suffocation damage.\n\t\t\tWhile suffocating, they move, sabotage, repair and fight 1.4x better.\n\t\t\tDoes not affect suffocation immune crew.": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "CHOKING F.I.N.E. :\nL'équipage de ce vaisseau subit 0,75x les dégâts de suffocation.\nEn suffoquant, ils se déplacent, sabotent, réparent et combattent 1,4x mieux.\nN'affecte pas l'équipage immunisé contre la suffocation."
-        }
-      },
+    "RK CHOKING F.I.N.E.:\n\t\t\tThis ship's crew take 0.75x suffocation damage.\n\t\t\tWhile suffocating, they move, sabotage, repair and fight 1.4x better.\n\t\t\tDoes not affect suffocation immune crew.": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
     },
-    "ARROGANCE SHIELD:\n\t\t\tThis enemy is protected by an Energy Shield. Hacking, Mind Control, Teleportation, Boarding Drones, and all hull-damaging or ion weapons will all be blocked until disabled.\n\t\t\tThis specific shield also makes shield recharge and weapon charge worse, but heals friendly drones and damages enemy drones.": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "BOUCLIER D'ARROGANCE :\nCet ennemi est protégé par un Bouclier d'énergie. Le Piratage, le Contrôle mental, la Téléportation, les Drones d'abordage, et toutes les armes infligeant des dégâts à la coque ou ioniques seront tous bloqués jusqu'à ce qu'il soit désactivé.\nCe bouclier spécifique rend la recharge des boucliers et la charge des armes plus mauvaises, mais soigne les drones alliés et endommage les drones ennemis."
-        }
-      },
+    "RK ARROGANCE SHIELD:\n\t\t\tThis enemy is protected by an Energy Shield. Hacking, Mind Control, Teleportation, Boarding Drones, and all hull-damaging or ion weapons will all be blocked until disabled.\n\t\t\tThis specific shield also makes shield recharge and weapon charge worse, but heals friendly drones and damages enemy drones.": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
     },
-    "DREAD DECK:\n\t\t\tEnemies invading this ship take 1.7x damage from everything.\n\t\t\tThis ship's crew have 2.5x healing from most sources, 2x cloning speed, and lose no skills from cloning.\n\t\t\t[style[color:ff3377]]WARNING: All crew in the same room as any of this ship's crew has 0.5x healing (does not stack) and cannot be cloned![[/style]] [This debuff is purple smoke]": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "PONT DE L'EFFROI :\nLes ennemis envahissant ce vaisseau subissent 1,7x dégâts de tout.\nL'équipage de ce vaisseau a 2,5x guérison de la plupart des sources, 2x vitesse de clonage, et ne perd aucune compétence lors du clonage.\n[style[color:ff3377]]ATTENTION : Tout équipage dans la même pièce qu'un membre d'équipage de ce vaisseau a 0,5x guérison (ne se cumule pas) et ne peut pas être cloné ![[/style]] [Ce malus est une fumée violette]"
-        }
-      },
+    "RK DREAD DECK:\n\t\t\tEnemies invading this ship take 1.7x damage from everything.\n\t\t\tThis ship's crew have 2.5x healing from most sources, 2x cloning speed, and lose no skills from cloning.\n\t\t\t[style[color:ff3377]]WARNING: All crew in the same room as any of this ship's crew has 0.5x healing (does not stack) and cannot be cloned![[/style]] [This debuff is purple smoke]": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
     },
-    "PUNK HARMONY:\n\t\t\tThis ship's Engis are more resistant and immune to Mind Control.\n\t\t\tThey're also exponentially better at repairs, faster and stronger for each active level of Hacking and Mind Control on their ship!": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "HARMONIE PUNK :\nLes Engis de ce vaisseau sont plus résistants et immunisés contre le Contrôle mental.\nIls sont aussi exponentiellement meilleurs en réparations, plus rapides et plus forts pour chaque niveau actif de Piratage et de Contrôle mental sur leur vaisseau !"
-        }
-      },
+    "RK PUNK HARMONY:\n\t\t\tThis ship's Engis are more resistant and immune to Mind Control.\n\t\t\tThey're also exponentially better at repairs, faster and stronger for each active level of Hacking and Mind Control on their ship!": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
     },
-    "DEFENSE KITS:\n\t\t\tOn their ship, this ship's crew resist combat damage, repair and move faster, and heal over time if they are idle (and not manning).": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "KITS DE DÉFENSE :\nSur leur vaisseau, l'équipage de ce vaisseau résiste aux dégâts de combat, répare et se déplace plus rapidement, et guérit avec le temps s'ils sont inactifs (et ne pilotent pas)."
-        }
-      },
+    "RK DEFENSE KITS:\n\t\t\tOn their ship, this ship's crew resist combat damage, repair and move faster, and heal over time if they are idle (and not manning).": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
     },
-    "DEMICLONERS:\n\t\t\tDark energies try to resurrect this ship's crew if they die (not in events) without a real Clonebay.\n\t\t\tAt best, they become their own lesser version (Soldier = default Human, etc.) If no lesser version exists, they become Morphs. When Morphs die, nothing happens.": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "DEMICLONEURS :\nDes énergies sombres essaient de ressusciter l'équipage de ce vaisseau s'ils meurent (pas dans les événements) sans une vraie Salle des clones.\nAu mieux, ils deviennent leur propre version inférieure (Soldat = Humain par défaut, etc.) Si aucune version inférieure n'existe, ils deviennent des Morphes. Quand les Morphes meurent, rien ne se passe."
-        }
-      },
+    "RK BEAM DESTABILIZER:\n\t\t\tOn enemies of this ship, beam and pinpoint weapons (and artilleries) charge 2.5 seconds slower for each Shield Piercing they have, and 1.5 second slower for each Hull Damage they can do (up to +10 seconds).": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
     },
-    "MIND COOLER:\n\t\t\tWhen under the effects of Mind Control, this ship's crew cannot fight, sabotage, use abilities, or teleport away. Works on both ships.": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "REFROIDISSEUR MENTAL :\nLorsqu'ils sont sous l'effet du Contrôle mental, l'équipage de ce vaisseau ne peut pas combattre, saboter, utiliser des capacités ou se téléporter. Fonctionne sur les deux vaisseaux."
-        }
-      },
+    "RK DEMICLONERS:\n\t\t\tDark energies try to resurrect this ship's crew if they die without a Clonebay (not in events, or when affected by Madness).\n\t\t\tAt best, they become their own lesser version (Soldier = default Human, etc.) If no lesser version exists, they become Morphs. When Morphs die, nothing happens.": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
     },
-    "PLASMA TELEPORTER:\n\t\t\tThis ship can instantly set its enemy on fire when a fight starts!": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "TÉLÉPORTEUR PLASMATIQUE :\nCe vaisseau peut instantanément mettre son ennemi en feu au début d'un combat !"
-        }
-      },
+    "RK MIND COOLER:\n\t\t\tWhen under the effects of Mind Control, this ship's crew cannot fight, sabotage, use abilities, or teleport away. Works on both ships.": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
     },
-    "SCORCH PRE-IGNITER:\n\t\t\tThis ship's weapons are made immediately available after an FTL jump but they light a fire in the Weapons room every time they shoot a projectile or beam!": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "PRÉ-CHARGEUR SCORCH :\nLes armes de ce vaisseau sont immédiatement disponibles après un saut SPL mais elles allument un feu dans la salle des Armes à chaque fois qu'elles tirent un projectile ou un rayon !"
-        }
-      },
+    "RK PLASMA TELEPORTER:\n\t\t\tThis ship can instantly set its enemy on fire when a fight starts!": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
     },
-    "SCORCHED EARTH:\n\t\t\tThis ship's crew resists fire, and heals while extinguishing.": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "TERRE CALCINÉE :\nL'équipage de ce vaisseau résiste au feu, et guérit en éteignant."
-        }
-      },
+    "RK SCORCH PRE-IGNITER:\n\t\t\tThis ship's weapons are made immediately available after an FTL jump but they light a fire in the Weapons room every time they shoot a projectile or beam!": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
     },
-    "BLAZING EARTH:\n\t\t\tThis ship's crew resists fire, is boosted in it and generates O2 in fire, and heals while extinguishing.": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "TERRE DU BRASIER :\nL'équipage de ce vaisseau résiste au feu, est boosté par celui-ci et génère de l'O2 dans le feu, et guérit en éteignant."
-        }
-      },
+    "RK SCORCHED EARTH:\n\t\t\tThis ship's crew resists fire, and heals while extinguishing.": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
     },
-    "ERUPTING EARTH:\n\t\t\tThis ship's crew resists fire, is boosted in it and generates much O2 in fire, and heals while extinguishing.": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "TERRE EN ÉRUPTION :\nL'équipage de ce vaisseau résiste au feu, est boosté par celui-ci et génère beaucoup d'O2 dans le feu, et guérit en éteignant."
-        }
-      },
+    "RK BLAZING EARTH:\n\t\t\tThis ship's crew resists fire, is boosted in it and generates O2 in fire, and heals while extinguishing.": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
     },
-    "FLAMMABILIZER-I:\n\t\t\tYour crew's fire immunity, resistance or direct healing from fire (not extinguishing) are removed! Your crew also move slower in fire, even more for each active level of Life Support (O2) on this ship!": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "FLAMMABILISATEUR-I :\nL'immunité au feu, la résistance ou la guérison directe du feu (hors extinction) de votre équipage sont supprimées ! Votre équipage se déplace aussi plus lentement dans le feu, encore plus pour chaque niveau actif de Système de survie (O2) sur ce vaisseau !"
-        }
-      },
+    "RK ERUPTING EARTH:\n\t\t\tThis ship's crew resists fire, is boosted in it and generates much O2 in fire, and heals while extinguishing.": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
     },
-    "FLAMMABILIZER-D:\n\t\t\tYour crew takes more fire damage and move slower in fire. These effects are stronger for each active level of Life Support (O2) on this ship!": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "FLAMMABILISATEUR-D :\nVotre équipage subit plus de dégâts de feu et se déplace plus lentement dans le feu. Ces effets sont plus forts pour chaque niveau actif de Système de survie (O2) sur ce vaisseau !"
-        }
-      },
+    "RK FLAMMABILIZER-I:\n\t\t\tYour crew's fire immunity, resistance or direct healing from fire (not extinguishing) are removed! Your crew also move slower in fire, even more for each active level of Life Support (O2) on this ship!": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
     },
-    "WEAPONS ON FIRE:\n\t\t\tThe fire rate of this ship's Weapons and Artilleries is improved by 25%. It gains an extra 1% fire rate every time they shoot a projectile or beam (up to 10%), but at the same time there's a 10% chance to light a fire in the Weapon Control and any Artillery rooms.\n\t\t\tCOMBO: Scorch Preigniter increases max extra bonus to 20%.": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "ARMES EN FEU :\nLa cadence de tir des Armes et Artilleries de ce vaisseau est améliorée de 25%. Il gagne 1% de cadence de tir supplémentaire à chaque fois qu'ils tirent un projectile ou un rayon (jusqu'à 10%), mais en même temps il y a 10% de chance d'allumer un feu dans le Contrôle des armes et toute salle d'Artillerie.\nCOMBO : Le Pré-chargeur Scorch augmente le bonus supplémentaire maximal à 20%."
-        }
-      },
+    "RK FLAMMABILIZER-D:\n\t\t\tYour crew takes more fire damage and move slower in fire. These effects are stronger for each active level of Life Support (O2) on this ship!": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
     },
-    "HELLION WRAPS:\n\t\t\tIn fire, this ship's crew have 1.75x movement and sabotage speed, and deal 1.75x combat and door damage, on both ships.": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "WRAPS HELLION :\nDans le feu, l'équipage de ce vaisseau a 1,75x la vitesse de déplacement et de sabotage, et inflige 1,75x les dégâts de combat et de porte, sur les deux vaisseaux."
-        }
-      },
+    "RK WEAPONS ON FIRE:\n\t\t\tThe fire rate of this ship's Weapons and Artilleries is improved by 25%. It gains an extra 1% fire rate every time they shoot a projectile or beam (up to 10%), but at the same time there's a 10% chance to light a fire in the Weapon Control and any Artillery rooms.\n\t\t\tCOMBO: Scorch Preigniter increases max extra bonus to 20%.": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "RK HELLION WRAPS:\n\t\t\tIn fire, this ship's crew have 1.75x movement and sabotage speed, and deal 1.75x combat and door damage, on both ships.": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -17414,6 +17504,30 @@
       "machine": "",
       "done": false
     },
+    "REGRET": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "[COOLDOWN:20s  DURATION:5s]\n\t\t\t\tInflicts Madness on [style[color:ff3377]]everyone[[/style]] in the room. Enemies targeting this crew also lose 6 HP/second (non stacking)": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "REMAKE": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Auto: Remaking itself after death. Will deal 1 hull damage.": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
     "DECUBITUS": {
       "advanced": {
         "12": {
@@ -17425,13 +17539,26 @@
       "machine": "",
       "done": false
     },
-    "[COOLDOWN:10s  DURATION:10s]\n\t\t\t\tAllied crew in the same ship including Defromorius take 0.7x damage from everything, and deal 1.5x damage.": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "[TEMPS DE RECHARGE : 10s DURÉE : 10s]\nL'équipage allié dans le même vaisseau, y compris Defromorius, subit 0,7x les dégâts de tout, et inflige 1,5x les dégâts."
-        }
-      },
+    "[COOLDOWN:10s  DURATION:10s]\n\t\t\t\tAllied crew on the same ship including Defromorius only take 0.7x damage from everything, and get 1.4x damage and movement speed.": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "ROOM F RES": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "SHOULD NEVER BE SEEN, this system is protected from fire.": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "SHOULD NEVER BE SEEN, this system takes more fire damage.": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -17702,6 +17829,12 @@
       "machine": "",
       "done": false
     },
+    "GUNS WE LIKE": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
     "RK BAM ASSOCIATES": {
       "advanced": {
         "12": {
@@ -17775,6 +17908,12 @@
           "text": "ASSOCIÉS RK PUNK"
         }
       },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "RK PUNK DECKHANDS": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -17951,6 +18090,12 @@
           "text": "Demiclone"
         }
       },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "l]3m*l\\lCL0n€": {
+      "advanced": {},
       "deepl": "",
       "machine": "",
       "done": false
@@ -18336,22 +18481,17 @@
       "machine": "",
       "done": false
     },
-    "Win with the RadiKal Punk Cruiser layout B (\"NuH4RM0NY\").": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "Gagnez avec la disposition B du Croiseur RadiKal Punk (\"NuH4RM0NY\")."
-        }
-      },
-      "deepl": "",
-      "machine": "",
-      "done": false
-    },
     "Win with the type B.": {
       "advanced": {},
       "deepl": "",
       "machine": "",
       "done": true
+    },
+    "Win with the RadiKal Punk Cruiser layout C (\"Techno Bulwark\").": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
     },
     "Crewkill the Scorch Gatekeeper at the end of the RadiKal Sector to unlock this ship.": {
       "advanced": {
@@ -18606,6 +18746,12 @@
       "machine": "",
       "done": false
     },
+    "Quality stamp: \"IMAGINE telling the enemy's FAMILY that they died to a DUMPSTER FIRE\"": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
     "Quality stamp: \"Many declared this a 'HEINOUS WARCRIME'. Others, mostly Rockmen, married theirs!\"": {
       "advanced": {
         "12": {
@@ -18689,7 +18835,7 @@
       "machine": "",
       "done": true
     },
-    "(Patching order:\n-Judge Blue Options above RK because it's already built-in\n-Forgotten Races above RK to avoid populating their stores.)\nUse the latest version of Hyperspace (v1.23.1 as of writing this)\n\nAn add-on for FTL: Multiverse v5.5.1, which adds a secret sector, multiple spicy augments (multi-ramming, extensive fire effects, special hacking, repair, internal...), including upgrades and combos!\nAlso features a few weapons and 9 ships (8 unlockable) with specific gimmicks, and judge boons.\nThe general theme is powerful but potentially dangerous (to you) experimental tech. More content coming soon!\n\n****** CONTENT ******\n\t\nThe secret RadiKal Sector:\n-Weapons, augments and some other things are rarely accessible from the outside.\n-Get coordinates rarely during normal play or from double agents in stores, then reroute. There might be other ways too.\n-Original content, events, enemies, quests and specialized shops.\n-A player Hideout you can build over multiple runs for permanent benefits!\n-Danger everywhere. You might trade crew, gear, reputation or something else for even better things. Will you dare?\n\nResource-hungry Combat Augments:\n-Shipvore Ram: recklessly throw your ship at the enemy for heavy damage and repairs, risking your resources and more.\nKeep the risks under control with experience, or intuition! Combos with Fuel Conserver and Emergency Generator.\n-Offense Disabler makes the enemy harmless for a few seconds, progressively restoring their power afterwards.\n-Vulnerabilizer: slowly remove the enemy's defenses, with some randomness.\n-Plasma Teleporter: Light many fires on the enemy ship instantly!\nHas safe and risky deployment methods. Combos with other augments.\n\nOther offensive Augments:\n-Charged Belts adds on-death damage and fire to your crew, stacking with similar effects. Has combo.\n-Flammabilizer: deal with fireproof and resistant enemies or eradicate vulnerable ones!\n-Scorch Pre-Igniter: like the original but more accessible, with flaws that the Scorch tolerate.\n-Weapons On Fire: great, ramping fire rate increase, but with fiery side effects.\n\nOther defensive augments:\n-Persistence Shield gives Super Shields, a way to recharge them instantly, and regular shield recharge speed!\n-Thicker Hull can negate low damage hits, and always reduces high damage ones, with a drawback.\n-Arrogance Shield: high Super Shields, but reduced shield recharge rate. Also influences drones on your ship.\n-Punk Harmony uses a bootleg Harmony to automate and empower your Engi, scaling with Mind Control and Hacking.\n-Dread deck: indirectly makes your ship much deadlier to invaders while making your crew antisocials clinging to life.\n-Defense Kits make your crew much sturdier on your ship.\n-A.E.R.A. Second Wind can automatically save your ship, once per purchase.\n\nUtility augments:\n-Lead Titans: make specific races stronger and heavier, maybe too much for your ship.\nOthers get repair and movement bonuses.\n-Enigmashin: gamble with fleet delays through brief special hacking, maybe with consequences...\n-Oxygenizer: spawn an atmosphere at the start of fights.\n-Scorched Earth lets you set your rooms or ship on fire and benefit from it.\nUpgradable. Combo with Plasma Teleporter.\n-Surveyor: deep-search empty beacons for random loot.\n\nInternal augments:\n-Calibrator: increases the accuracy and fire rate of all of your weapons!\n-Choking F.I.N.E.: mitigates suffocation and gives boosts while suffocating.\n-Demicloners: provides a semblance of cloning when your crew dies without a Clonebay.\n-Mind Cooler: immensely reduces the impact of having your crew mind controlled.\n-Hellion Wraps: in fire, your crew is combat boosted!\n-Mind Heater: in fire, makes your crew resist Mind Control and Stun, and also reveal adjacent rooms.\n\nEfficient weapons:\n-'Bada' fissure beam can deal massive damage to large systems, or blow up ships!\n-Three 'Heavy Popper' lasers with shield-popping superheavy projectiles, risky for your systems.\n-'Unloader' can quickly throw your whole stock of missiles at the enemy.\n-'Gravespred' radiation beam can be lethal including on your ship.\n-'Battery Artemis' reworks the classic design to power the next weapon.\n-'Radiation Repair Bomb' is multi-purpose.\n-'Shotphaser' shotguns accelerated phase ions with high stun chance.\n-'Rain of Ions' shoots all kinds of ions at once!\n-'Chimney' missile launcher starts strong fires and sustains them with oxygen!\n-'Hot Poker' fireblast beam can destroy enemy systems while spreading fire all around!\n-'Oxygen-Bomb' refills oxygen on any ship. Can detonate for a little damage and fire.\n-'Rain of Fire' can eventually maintain full strength fires anywhere!\n-'BPS Letter' pinpoint can cause mayhem approved by all RadiKals.\n-'BPS Messenger' heavy laser combines the strengths of all 3 RK subfactions.\n-'Decency' is a police laser with +damage against ships with RK weapons.\n-'Measure' is a police missile launcher with similar extra effects.\n\nDrones:\n-'Shotphaser drone' shoots phase ions through shields!\n-'Oxygen Bomber drone' can distract enemy crew and fill enemies with O2 and fire!\n\nNew crew:\n-Vexopaths are RK Bam modified Technopaths specialized in destruction.\n-Uptors are made out of Alpha Gouls to fit the fiery needs of the RK Scorch.\n-Unique crew!\n\nPlayer ships with unique gimmicks:\n-Embark on a wild ride with the Rammer, boasting a superior locked version of the Shipvore Ram.\n-The Punker plays around its massive reactor, particle accelerator, and special hacking.\n-The Scorcher is outfitted with what you need to burn down enemies with blazing speed.\n\nPlus a few secrets!\n\n\n************ Changelog ******************\nCHANGELOG RadiKal Sector v6.29\n\n-Improved some texts.\n\n* Weapons\n-Fixed bug where Punk Elite weapons could now spawn in normal Pirate stores. <credit: Mr. Do>\n\n* Drones\n-New RK Punk \"Shotphaser Drone\"! Shoots 2 phase ions in a radius. Moves slowly.\n\n* Sectors\n-Sylvan RK store: fixed the discount on \"Oxygen-Bomber\" drone being different from the discount on the rest of the store.\n\n* The RadiKal Sector\n-General RK store: fixed \"Drones\" section's 3rd slot selling a non-existent drone for 0 scrap, instead of the Oxygen Bomber drone. <credit: Mr. Do>\n\n\nSpecial thanks to (in no particular order) Gabriel Cooper, scalarmotion, Cgoober, TehNecr0, TheVaninator, Limrix, Sequestrator of Bases and Memes, Argentum, Wooden Bench Acolyte, Mr Do, Waffle, Cerebralcloud92, dirt block, aktoja, Harmony, Fajdek, Aleev, Zuggo, LoudMute, Arc, Lizzard, codyfun, Qaser7, bamalf, Dr. Nauter, Witherbottom, Chooseche, Eschaton, Pepper, Untitled, Pupi, vertaalfout, Dalvest, Alder, Kix, [Enchanter], Pedrosian96, Royal Slime, [yenlo]R4V3-0N, robinthedragon2, Ehtya (Laythe), Blizz/mr_easy_money, Skye[NikoMaster], Julk, Felipe, marcrusian, Abstrusity and other people who helped on the FTL:MV Discord, for streaming the mod, and valuable information on balance, modding, coding and art.\n\nFeedback? Questions? @Dj0z in the Multiverse server on Discord\n\nGood luck and have fun!": {
+    "(Patching order:\n-Judge Blue Options above RK because it's already built-in\n-ArsenalPlus Lite below RK to avoid duplicated crew bug.)\nUse the latest version of Hyperspace (v1.23.1 as of writing this)\n\nAn add-on for FTL: Multiverse v5.5.1, which adds a secret sector, multiple spicy augments (multi-ramming, extensive fire effects, special hacking, repair, internal...), including upgrades and combos!\nAlso features a few weapons and 11 ships (10 unlockable) with specific gimmicks, and judge boons.\nThe general theme is powerful but potentially dangerous (to you) experimental tech. More content coming soon!\n\n****** CONTENT ******\n\t\nThe secret RadiKal Sector:\n-Weapons, augments and some other things are rarely accessible from the outside.\n-Get coordinates rarely during normal play or from double agents in stores, then reroute. There might be other ways too.\n-Original content, events, enemies, quests and specialized shops.\n-A player Hideout you can build over multiple runs for permanent benefits!\n-Danger everywhere. You might trade crew, gear, reputation or something else for even better things. Will you dare?\n\nResource-hungry Combat Augments:\n-Shipvore Ram: recklessly throw your ship at the enemy for heavy damage and repairs, risking your resources and more.\nKeep the risks under control with experience, or intuition! Combos with Fuel Conserver and Emergency Generator.\n-Offense Disabler makes the enemy harmless for a few seconds, progressively restoring their power afterwards.\n-Vulnerabilizer: slowly remove the enemy's defenses, with some randomness.\n-Plasma Teleporter: Light many fires on the enemy ship instantly!\nHas safe and risky deployment methods. Combos with other augments.\n\nOther offensive Augments:\n-Charged Belts adds on-death damage and fire to your crew, stacking with similar effects. Has combo.\n-Flammabilizer: deal with fireproof and resistant enemies or eradicate vulnerable ones!\n-Scorch Pre-Igniter: like the original but more accessible, with flaws that the Scorch tolerate.\n-Weapons On Fire: great, ramping fire rate increase, but with fiery side effects.\n\nOther defensive augments:\n-Persistence Shield gives Super Shields, a way to recharge them instantly, and regular shield recharge speed!\n-Thicker Hull can negate low damage hits, and always reduces high damage ones, with a drawback.\n-Arrogance Shield: high Super Shields, but reduced shield recharge rate. Also influences drones on your ship.\n-Punk Harmony uses a bootleg Harmony to automate and empower your Engi, scaling with Mind Control and Hacking.\n-Dread deck: indirectly makes your ship much deadlier to invaders while making your crew antisocials clinging to life.\n-Defense Kits make your crew much sturdier on your ship.\n-A.E.R.A. Second Wind can automatically save your ship, once per purchase.\n\nUtility augments:\n-Lead Titans: make specific races stronger and heavier, maybe too much for your ship.\nOthers get repair and movement bonuses.\n-Enigmashin: gamble with fleet delays through brief special hacking, maybe with consequences...\n-Oxygenizer: spawn an atmosphere at the start of fights.\n-Scorched Earth lets you set your rooms or ship on fire and benefit from it.\nUpgradable. Combo with Plasma Teleporter.\n-Surveyor: deep-search empty beacons for random loot.\n\nInternal augments:\n-Calibrator: increases the accuracy and fire rate of all of your weapons!\n-Choking F.I.N.E.: mitigates suffocation and gives boosts while suffocating.\n-Beam Destabilizer: slows enemy beam charge more the more dangerous they are!\n-Demicloners: gives a semblance of cloning when your crew dies without a Clonebay.\n-Mind Cooler: immensely reduces the impact of having your crew mind controlled.\n-Beforeburner: you evade better when your Engines are on fire!\n-Hellion Wraps: in fire, your crew is combat boosted.\n-Mind Heater: in fire, your crew resists Mind Control and Stun, and reveals adjacent rooms!\n\nEfficient weapons:\n-'Bada' fissure beam can deal massive damage to large systems, or blow up ships!\n-Three 'Heavy Popper' lasers with shield-popping superheavy projectiles, risky for your systems.\n-'Unloader' can quickly throw your whole stock of missiles at the enemy.\n-'Gravespred' radiation beam can be lethal including on your ship.\n-'Battery Artemis' reworks the classic design to power the next weapon.\n-'Radiation Repair Bomb' is multi-purpose.\n-'Shotphaser' shotguns accelerated phase ions with high stun chance.\n-'Rain of Ions' shoots all kinds of ions at once!\n-'Chimney' missile launcher starts strong fires and sustains them with oxygen!\n-'Hot Poker' fireblast beam can destroy enemy systems while spreading fire all around!\n-'Oxygen-Bomb' refills oxygen on any ship. Can detonate for a little damage and fire.\n-'Rain of Fire' can eventually maintain full strength fires on any enemy ship!\n-'BPS Letter' pinpoint can cause mayhem approved by all RadiKals.\n-'BPS Messenger' heavy laser combines the strengths of all 3 RK subfactions.\n-'Decency' is a police laser with +damage against ships with RK gear.\n-'Measure' is a police missile launcher with similar extra effects.\n\nDrones:\n-'Shotphaser drone' shoots phase ions through shields!\n-'Oxygen Bomber drone' can distract enemy crew and fill enemies with O2 and fire!\n\nNew crew:\n-Vexopaths are RK Bam modified Technopaths specialized in destruction.\n-Stab-holos have a cycle of death and resurrection to outlast the enemy.\n-Uptors are made out of Alpha Gouls to fit the fiery needs of the RK Scorch.\n-Unique crew!\n\nPlayer ships with unique gimmicks:\n-Embark on a wild ride with the Rammers, boasting a superior locked version of the Shipvore Ram.\n-The Punkers play around their massive reactor, particle accelerator, and special hacking.\n-The Scorchers are outfitted with what you need to burn down enemies with blazing speed.\n\nPlus a few secrets!\n\n\n************ Changelog ******************\nCHANGELOG RadiKal Sector v6.35b\n\n-Improved some texts.\n\n* Weapons\n-New Scorch flak weapon \"Emberspray\"!\n\n* Sectors\n-First possible ARKSS encounter: Weapons minimum power reduced to 1 (was 2), Shields max power reduced to 5 (was 6). Event system damage no longer breaches.\n-Second possible ARKSS ship: Engines, Shields and Weapons maximum power reduced by 1.  Event system damage reduced to 1 (was 2).\n-Third possible ARKSS ship: Shields maximum power reduced by 1, Drones maximum power increased to 6 (was 5), droneparts reduced to 8 (was 12), Hull reduced to 20 (was 22). Event system damage reduced to 2 (was 3).\n-All ARKSS Police encounters: the strongest surprise combat help from having surrendered RK gear now happens starting at 2 pieces surrendered (was 3).\n\n* The RadiKal Sector\n-Both Garages: scrap cost of the big improvement reduced by around 20%.\n\n\nSpecial thanks to (in no particular order) Gabriel Cooper, scalarmotion, Cgoober, TehNecr0, TheVaninator, Limrix, Sequestrator of Bases and Memes, Argentum, Wooden Bench Acolyte, Mr Do, Waffle, Cerebralcloud92, dirt block, aktoja, Harmony, Fajdek, Aleev, Zuggo, LoudMute, Arc, Lizzard, codyfun, Qaser7, bamalf, Dr. Nauter, Witherbottom, Chooseche, Eschaton, Pepper, Untitled, Pupi, vertaalfout, Dalvest, Alder, Kix, [Enchanter], Pedrosian96, Royal Slime, [yenlo]R4V3-0N, robinthedragon2, Ehtya (Laythe), Blizz/mr_easy_money, Skye[NikoMaster], Julk, Felipe, marcrusian, Abstrusity and other people who helped on the FTL:MV Discord, for streaming the mod, and valuable information on balance, modding, coding and art.\n\nFeedback? Questions? @Dj0z in the Multiverse server on Discord\n\nGood luck and have fun!": {
       "advanced": {},
       "deepl": "",
       "machine": "",

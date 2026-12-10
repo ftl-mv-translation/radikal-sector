@@ -4,14 +4,6 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: 2026-12-10 18:46+0000\n"
-"Last-Translator: Aleev <aleev1414@gmail.com>\n"
-"Language-Team: Russian <https://weblate.hyperq.be/projects/radikal-sector/"
-"dataevents_special_storagexmlappend/ru/>\n"
-"Language: ru\n"
-"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
-"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 2026.12.1\n"
 
 #: src-en/data/events_special_storage.xml.append:396
 msgid ""
@@ -74,8 +66,8 @@ msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/mod:findName[8]/mod-"
 "append:choice/text"
 msgstr ""
-"(Заряженные пояса) Включить. [style[color:ff3377]][Невозможно выключить!][[/"
-"style]] [Текущий режим: Выключено]"
+"(Заряженные пояса) Включить. [style[color:ff3377]][Невозможно "
+"выключить!][[/style]] [Текущий режим: Выключено]"
 
 #: src-en/data/events_special_storage.xml.append:500
 msgid ""
@@ -132,8 +124,7 @@ msgstr "(Щит стойкости) Восстановить свои супер
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/mod:findName[15]/mod-"
 "append:choice/text"
-msgstr ""
-"(Серия \"Выжженная земля\") Выберите, какую часть своего корабля поджечь!"
+msgstr "(Серия \"Выжженная земля\") Выберите, какую часть своего корабля поджечь!"
 
 #: src-en/data/events_special_storage.xml.append:571
 msgid ""
@@ -171,7 +162,8 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"TOGGLEMENU_RK_SHIPVORE_RAM\"]/choice[@req=\"engines\""
 " and @lvl=\"4\"]/text"
-msgstr "(Двигатели 4-го уровня) Минимальный урон +1. Минимальный урон на ПМ +1."
+msgstr ""
+"(Двигатели 4-го уровня) Минимальный урон +1. Минимальный урон на ПМ +1."
 
 #: src-en/data/events_special_storage.xml.append:597
 msgid ""
@@ -300,8 +292,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_CHECK_SHIPVORE_RAM\"]/text"
 msgstr ""
 "Вы уверены, что хотите это сделать?\n"
-"\t[Протаранить вражеский корабль - высокая вероятность ремонта вашего "
-"корабля. \n"
+"\t[Протаранить вражеский корабль - высокая вероятность ремонта вашего корабля. \n"
 "\tВНИМАНИЕ: может не получиться!]"
 
 #: src-en/data/events_special_storage.xml.append:797
@@ -334,9 +325,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_CHECK_SHIPVORE_RAM\"]/choice[@req=\"DJMOD_COMBAT_SHIPVORE_RAM_REINFORCED\"]/text"
 msgstr ""
 "(Укрепленный Кораблепожиратель) Да, на полную мощность!\n"
-"\t\t[Вы [style[color:ff3377]]потеряете укрепление[[/style]]. "
-"[style[color:ff3377]]. [style[color:ff3377]]Не сможете таранить снова[[/"
-"style]] до следующего прыжка. Требуется 7 секунд]"
+"\t\t[Вы [style[color:ff3377]]потеряете укрепление[[/style]]. [style[color:ff3377]]. [style[color:ff3377]]Не сможете таранить снова[[/style]] до следующего прыжка. Требуется 7 секунд]"
 
 #: src-en/data/events_special_storage.xml.append:825
 msgid ""
@@ -406,7 +395,8 @@ msgstr "За это время вы будете готовы протарани
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_SHIPVORE_RAM_TIMER_START_FULL_POWER\"]/triggeredEvent/triggeredEventBox/tooltip"
 msgstr ""
-"За это время вы полностью зарядитесь и сможете протаранить вражеский корабль."
+"За это время вы полностью зарядитесь и сможете протаранить вражеский "
+"корабль."
 
 #: src-en/data/events_special_storage.xml.append:925
 msgid ""
@@ -521,12 +511,14 @@ msgstr "...тоже самое происходит и на вашем кора�
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_ATTACK_3DMG_BREACH\"]/text"
 msgstr ""
-"Вы разрушаете небольшой участок вражеского корабля, нанося 3 единицы урона..."
+"Вы разрушаете небольшой участок вражеского корабля, нанося 3 единицы "
+"урона..."
 
 #: src-en/data/events_special_storage.xml.append:1131
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_ATTACK_3DMG_BREACH\"]/choice/text"
-msgstr "...тоже самое происходит и на вашем корабле (вероятность успеха 75%)..."
+msgstr ""
+"...тоже самое происходит и на вашем корабле (вероятность успеха 75%)..."
 
 #: src-en/data/events_special_storage.xml.append:1136
 msgid ""
@@ -541,7 +533,8 @@ msgstr "...тоже самое происходит и на вашем кора�
 #: src-en/data/events_special_storage.xml.append:1145
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_ATTACK_5DMG_BREACH\"]/text"
-msgstr "Вы врезаетесь в корпус вражеского корабля, нанося ему 5 единиц урона..."
+msgstr ""
+"Вы врезаетесь в корпус вражеского корабля, нанося ему 5 единиц урона..."
 
 #: src-en/data/events_special_storage.xml.append:1149
 msgid ""
@@ -807,8 +800,8 @@ msgstr "Хватит."
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_HULL_2\"]/text"
 msgstr ""
-"Этот удар был настолько сильным, что, возможно, мы нанесли нашему кораблю не "
-"меньший ущерб, чем кораблю противника."
+"Этот удар был настолько сильным, что, возможно, мы нанесли нашему кораблю не"
+" меньший ущерб, чем кораблю противника."
 
 #: src-en/data/events_special_storage.xml.append:1520
 msgid ""
@@ -936,7 +929,8 @@ msgstr "Ваша система двигателей слишком слабая
 #: src-en/data/events_special_storage.xml.append:1627
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_CREW\"]/choice[7]/text"
-msgstr "(Доктор-дрон) Быстрее, провести спасительную операцию с помощью дрона!"
+msgstr ""
+"(Доктор-дрон) Быстрее, провести спасительную операцию с помощью дрона!"
 
 #: src-en/data/events_special_storage.xml.append:1629
 msgid ""
@@ -1066,8 +1060,7 @@ msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_BREACHES\"]/text"
 msgstr ""
 "Мы пробили корпус острым обломком!\n"
-"\tПовреждение поверхностное, но экипаж теперь очень боится, что его выбросит "
-"в космос через пробоину..."
+"\tПовреждение поверхностное, но экипаж теперь очень боится, что его выбросит в космос через пробоину..."
 
 #: src-en/data/events_special_storage.xml.append:1728
 msgid ""
@@ -1099,8 +1092,7 @@ msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_GETSCRAP_2\"]/text"
 msgstr ""
 "Плохая новость: нам не удалось ничего починить.\n"
-"\tХорошая новость: мы открыли огромный ящик с ломом!! Результат просто "
-"фантастический, хотя часть лома и затерялась в космосе."
+"\tХорошая новость: мы открыли огромный ящик с ломом!! Результат просто фантастический, хотя часть лома и затерялась в космосе."
 
 #: src-en/data/events_special_storage.xml.append:1880
 msgid ""
@@ -1321,7 +1313,8 @@ msgstr "Ваша система двигателей слишком слабая
 #: src-en/data/events_special_storage.xml.append:2103
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_BAD_TRAITOR\"]/choice[7]/text"
-msgstr "(Доктор-дрон) Быстрее, провести спасительную операцию с помощью дрона!"
+msgstr ""
+"(Доктор-дрон) Быстрее, провести спасительную операцию с помощью дрона!"
 
 #: src-en/data/events_special_storage.xml.append:2105
 msgid ""
@@ -1418,8 +1411,7 @@ msgid ""
 " and @lvl=\"1\"]/event/text"
 msgstr ""
 "Более того, друг жертвы полностью утратил к вам доверие!\n"
-"\t\t\t\t\tВсе могло бы обернуться гораздо хуже, но ваша система «Контроля "
-"разума предотвратила измену."
+"\t\t\t\t\tВсе могло бы обернуться гораздо хуже, но ваша система «Контроля разума предотвратила измену."
 
 #: src-en/data/events_special_storage.xml.append:2172
 msgid ""
@@ -1438,10 +1430,8 @@ msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_BAD_TRAITOR\"]/choice[13]/event/choice[@req=\"mind\""
 " and @lvl=\"0\"]/event/text"
 msgstr ""
-"Более того, друг жертвы, разгорячившись от ярости и адреналина, прибегает к "
-"насилию!\n"
-"\t\t\t\t\tВероятно, этого можно было бы избежать с помощью надлежащей "
-"системы контроля..."
+"Более того, друг жертвы, разгорячившись от ярости и адреналина, прибегает к насилию!\n"
+"\t\t\t\t\tВероятно, этого можно было бы избежать с помощью надлежащей системы контроля..."
 
 #: src-en/data/events_special_storage.xml.append:2187
 msgid ""
@@ -1454,8 +1444,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_SHIPVORE_RAM_REPEAT\"]/text"
 msgstr ""
 "Готовы к новому тарану?\n"
-"\t[При таране вражеского корабля есть высокий шанс починить свой "
-"собственный.\n"
+"\t[При таране вражеского корабля есть высокий шанс починить свой собственный.\n"
 "\tВнимание: может не получиться!]"
 
 #: src-en/data/events_special_storage.xml.append:2244
@@ -1483,8 +1472,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_SHIPVORE_RAM_REPEAT\"]/choice[@req=\"DJMOD_COMBAT_SHIPVORE_RAM_REINFORCED\"]/text"
 msgstr ""
 "(Укрепленный Кораблепожиратель) Да, на полной мощности!\n"
-"\t\t[Вы потеряете укрепление. Не сможете таранить снова до следующего "
-"прыжка. Требуется 7 секунд]"
+"\t\t[Вы потеряете укрепление. Не сможете таранить снова до следующего прыжка. Требуется 7 секунд]"
 
 #: src-en/data/events_special_storage.xml.append:2271
 msgid ""
@@ -1518,8 +1506,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_SHIPVORE_RAM_REPEAT\"]/choice[@req=\"LOCKED_DJMOD_COMBAT_SHIPVORE_RAM\"]/text"
 msgstr ""
 "Да, на полную мощность!\n"
-"\t\t [[style[color:ff3377]]Невозможно повторить таран снова[[/style]] до "
-"следующего прыжка. Требуется 7 секунд]"
+"\t\t [[style[color:ff3377]]Невозможно повторить таран снова[[/style]] до следующего прыжка. Требуется 7 секунд]"
 
 #: src-en/data/events_special_storage.xml.append:2309
 msgid ""
@@ -1551,8 +1538,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_SHIPVORE_RAM_REINFORCE\"]/text"
 msgstr ""
 "Вы уверены, что хотите укрепить этот модуль?\n"
-"\t[При выборе удара \"Полная мощность\" вместо модуля будет утрачено "
-"укрепление.\n"
+"\t[При выборе удара \"Полная мощность\" вместо модуля будет утрачено укрепление.\n"
 "\t\n"
 "\tПосле этого вы все равно сможете что-то сделать у пустого маяка]"
 
@@ -1590,8 +1576,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_PERSISTENCE_SHIELD_REBUILD_CAPACITOR\"]/text"
 msgstr ""
 "Вы уверены, что хотите перестроить конденсатор Щита стойкости?\n"
-"\t[Это позволит вам снова использовать его активную способность из меню "
-"переключения.\n"
+"\t[Это позволит вам снова использовать его активную способность из меню переключения.\n"
 "\t\n"
 "\tПосле этого вы сможете продолжить действия у пустого маяка]"
 
@@ -1611,7 +1596,8 @@ msgstr "Да"
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_PERSISTENCE_SHIELD_REBUILD_CAPACITOR\"]/choice[@req=\"rk_persistence_shield_capacitorneed\""
 " and @lvl=\"1\"]/event/text"
-msgstr "Вы перестраиваете конденсатор, восстанавливая работоспособность модуля."
+msgstr ""
+"Вы перестраиваете конденсатор, восстанавливая работоспособность модуля."
 
 #: src-en/data/events_special_storage.xml.append:2402
 msgid ""
@@ -1629,8 +1615,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"TOGGLEMENU_RK_PERSISTENCE_SHIELD\"]/text"
 msgstr ""
 "Вы уверены, что хотите это сделать?\n"
-"\t[Восстанавливает все свои суперщиты. Эту операцию можно повторить только "
-"после перестройки конденсатора у пустого маяка]"
+"\t[Восстанавливает все свои суперщиты. Эту операцию можно повторить только после перестройки конденсатора у пустого маяка]"
 
 #: src-en/data/events_special_storage.xml.append:2419
 msgid ""
@@ -1872,8 +1857,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_SCORCH_SELF_UPGRADE\"]/text"
 msgstr ""
 "Вы уверены, что хотите улучшить этот модуль?\n"
-"\t[Повышенная огнестойкость. В условиях пожара ваш экипаж производит "
-"кислород, как 1 орхидея]"
+"\t[Повышенная огнестойкость. В условиях пожара ваш экипаж производит кислород, как 1 орхидея]"
 
 #: src-en/data/events_special_storage.xml.append:4023
 msgid ""
@@ -1910,8 +1894,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_SCORCH_SELF_UPGRADE_2\"]/text"
 msgstr ""
 "Вы уверены, что хотите улучшить этот модуль?\n"
-"\t[Повышенная огнестойкость. В условиях пожара ваш экипаж производит "
-"кислород, как 3 орхидеи]"
+"\t[Повышенная огнестойкость. В условиях пожара ваш экипаж производит кислород, как 3 орхидеи]"
 
 #: src-en/data/events_special_storage.xml.append:4057
 msgid ""
@@ -1948,16 +1931,14 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_RK_COMBAT_SCORCH_ENEMY\"]/text"
 msgstr ""
 "Вы уверены, что хотите это сделать? (Требуется источник огня)\n"
-"\t[Разжигает пожар в отсеке жизнеобеспечения (O2), если он у вас есть, а "
-"также несколько случайных пожаров на вражеском корабле (в основном в "
-"системах). Использует {]"
+"\t[Разжигает пожар в отсеке жизнеобеспечения (O2), если он у вас есть, а также несколько случайных пожаров на вражеском корабле (в основном в системах). Использует {]"
 
 #: src-en/data/events_special_storage.xml.append:4105
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_RK_COMBAT_SCORCH_ENEMY\"]/choice[@req=\"DJMOD_COMBAT_SELF_FIRE_ANY\"]/text"
 msgstr ""
-"У вас нет ни одного уровня модуля Выжженная земля, доступного для бесплатной "
-"активации."
+"У вас нет ни одного уровня модуля Выжженная земля, доступного для бесплатной"
+" активации."
 
 #: src-en/data/events_special_storage.xml.append:4110
 msgid ""
@@ -2105,7 +2086,8 @@ msgstr "Случайный Коммандос Затерянного солнц�
 #: src-en/data/events_special_storage.xml.append:4265
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW\"]/choice[@req=\"rock_commando\"]/event/text"
-msgstr "Член экипажа жертвует собой ради общего блага, мощно активируя модуль!"
+msgstr ""
+"Член экипажа жертвует собой ради общего блага, мощно активируя модуль!"
 
 #: src-en/data/events_special_storage.xml.append:4272
 msgid ""
@@ -2125,7 +2107,8 @@ msgstr "Случайный Гуль"
 #: src-en/data/events_special_storage.xml.append:4285
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW\"]/choice[@req=\"phantom_goul\"]/event/text"
-msgstr "Член экипажа жертвует собой ради общего блага, мощно активируя модуль!"
+msgstr ""
+"Член экипажа жертвует собой ради общего блага, мощно активируя модуль!"
 
 #: src-en/data/events_special_storage.xml.append:4292
 msgid ""
@@ -2145,7 +2128,8 @@ msgstr "Случайный Альфа-Гуль."
 #: src-en/data/events_special_storage.xml.append:4305
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW\"]/choice[@req=\"phantom_goul_alpha\"]/event/text"
-msgstr "Член экипажа жертвует собой ради общего блага, мощно активируя модуль!"
+msgstr ""
+"Член экипажа жертвует собой ради общего блага, мощно активируя модуль!"
 
 #: src-en/data/events_special_storage.xml.append:4312
 msgid ""
@@ -2215,7 +2199,8 @@ msgstr "Случайная обычная ракушка"
 #: src-en/data/events_special_storage.xml.append:4371
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_SHELLS\"]/choice[@req=\"shell\"]/event/text"
-msgstr "Член экипажа жертвует собой ради общего блага, мощно активируя модуль!"
+msgstr ""
+"Член экипажа жертвует собой ради общего блага, мощно активируя модуль!"
 
 #: src-en/data/events_special_storage.xml.append:4378
 msgid ""
@@ -2235,7 +2220,8 @@ msgstr "Случайная ракушка-Механик"
 #: src-en/data/events_special_storage.xml.append:4390
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_SHELLS\"]/choice[@req=\"shell_mechanic\"]/event/text"
-msgstr "Член экипажа жертвует собой ради общего блага, мощно активируя модуль!"
+msgstr ""
+"Член экипажа жертвует собой ради общего блага, мощно активируя модуль!"
 
 #: src-en/data/events_special_storage.xml.append:4397
 msgid ""
@@ -2255,7 +2241,8 @@ msgstr "Случайная ракушка-Ученый"
 #: src-en/data/events_special_storage.xml.append:4409
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_SHELLS\"]/choice[@req=\"shell_scientist\"]/event/text"
-msgstr "Член экипажа жертвует собой ради общего блага, мощно активируя модуль!"
+msgstr ""
+"Член экипажа жертвует собой ради общего блага, мощно активируя модуль!"
 
 #: src-en/data/events_special_storage.xml.append:4416
 msgid ""
@@ -2275,7 +2262,8 @@ msgstr "Случайная ракушка-Страж"
 #: src-en/data/events_special_storage.xml.append:4428
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_SHELLS\"]/choice[@req=\"shell_guardian\"]/event/text"
-msgstr "Член экипажа жертвует собой ради общего блага, мощно активируя модуль!"
+msgstr ""
+"Член экипажа жертвует собой ради общего блага, мощно активируя модуль!"
 
 #: src-en/data/events_special_storage.xml.append:4435
 msgid ""
@@ -2295,7 +2283,8 @@ msgstr "Случайная Лучезарная ракушка"
 #: src-en/data/events_special_storage.xml.append:4447
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_SHELLS\"]/choice[@req=\"shell_radiant\"]/event/text"
-msgstr "Член экипажа жертвует собой ради общего блага, мощно активируя модуль!"
+msgstr ""
+"Член экипажа жертвует собой ради общего блага, мощно активируя модуль!"
 
 #: src-en/data/events_special_storage.xml.append:4454
 msgid ""
@@ -2316,8 +2305,8 @@ msgstr "Алькали"
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_SHELLS\"]/choice[@req=\"unique_alkali\"]/event/text"
 msgstr ""
-"Алькали с неохотой приносит себя в жертву ради общего блага, мощно активируя "
-"модуль!"
+"Алькали с неохотой приносит себя в жертву ради общего блага, мощно активируя"
+" модуль!"
 
 #: src-en/data/events_special_storage.xml.append:4473
 msgid ""
@@ -2347,7 +2336,8 @@ msgstr "Обычный золтан, выбранный случайным об�
 #: src-en/data/events_special_storage.xml.append:4495
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_ZOLTANS\"]/choice[@req=\"zoltan\"]/event/text"
-msgstr "Член экипажа жертвует собой ради общего блага, мощно активируя модуль!"
+msgstr ""
+"Член экипажа жертвует собой ради общего блага, мощно активируя модуль!"
 
 #: src-en/data/events_special_storage.xml.append:4502
 msgid ""
@@ -2389,7 +2379,8 @@ msgstr "Случайный золтан-Миротворец"
 #: src-en/data/events_special_storage.xml.append:4533
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_ZOLTANS\"]/choice[@req=\"zoltan_peacekeeper\"]/event/text"
-msgstr "Член экипажа жертвует собой ради общего блага, мощно активируя модуль!"
+msgstr ""
+"Член экипажа жертвует собой ради общего блага, мощно активируя модуль!"
 
 #: src-en/data/events_special_storage.xml.append:4540
 msgid ""
@@ -2476,8 +2467,8 @@ msgstr "Деворак"
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_ZOLTANS\"]/choice[@req=\"unique_devorak\"]/event/text"
 msgstr ""
-"Деворак с радостью приносит себя в жертву ради общего блага, мощно активируя "
-"модуль!"
+"Деворак с радостью приносит себя в жертву ради общего блага, мощно активируя"
+" модуль!"
 
 #: src-en/data/events_special_storage.xml.append:4616
 msgid ""
@@ -2529,7 +2520,8 @@ msgstr "Случайный обычный воспламеняемый."
 #: src-en/data/events_special_storage.xml.append:4657
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_LANIUS_FIRE\"]/choice[@req=\"solar_lanius\"]/event/text"
-msgstr "Член экипажа жертвует собой ради общего блага, мощно активируя модуль!"
+msgstr ""
+"Член экипажа жертвует собой ради общего блага, мощно активируя модуль!"
 
 #: src-en/data/events_special_storage.xml.append:4664
 msgid ""
@@ -2549,7 +2541,8 @@ msgstr "Случайный Светящийся."
 #: src-en/data/events_special_storage.xml.append:4678
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_LANIUS_FIRE\"]/choice[@req=\"midnight_lanius\"]/event/text"
-msgstr "Член экипажа жертвует собой ради общего блага, мощно активируя модуль!"
+msgstr ""
+"Член экипажа жертвует собой ради общего блага, мощно активируя модуль!"
 
 #: src-en/data/events_special_storage.xml.append:4685
 msgid ""
@@ -2569,7 +2562,8 @@ msgstr "Случайный Светящийся."
 #: src-en/data/events_special_storage.xml.append:4697
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_LANIUS_FIRE\"]/choice[@req=\"midnight_lantern\"]/event/text"
-msgstr "Член экипажа жертвует собой ради общего блага, мощно активируя модуль!"
+msgstr ""
+"Член экипажа жертвует собой ради общего блага, мощно активируя модуль!"
 
 #: src-en/data/events_special_storage.xml.append:4704
 msgid ""
@@ -2635,9 +2629,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_OXYGENIZER_ACTIVATE\"]/text"
 msgstr ""
 "Вы уверены, что хотите это сделать?\n"
-"\t[Оба корабля будут окружены кислородной атмосферой, что защитит пожар от "
-"затухания при пробоинах или открытии шлюзов, а экипаж не сможет задохнуться. "
-"Цена: 2}]"
+"\t[Оба корабля будут окружены кислородной атмосферой, что защитит пожар от затухания при пробоинах или открытии шлюзов, а экипаж не сможет задохнуться. Цена: 2}]"
 
 #: src-en/data/events_special_storage.xml.append:4875
 msgid ""
@@ -2651,8 +2643,8 @@ msgid ""
 " and @lvl=\"0\"]/event/text"
 msgstr ""
 "Вы запускаете сверхкомпрессированные кислородные гранаты с моментальным "
-"срабатыванием, наполняя всю зону атмосферой, которой хватит, чтобы дышать... "
-"или поддерживать огонь!"
+"срабатыванием, наполняя всю зону атмосферой, которой хватит, чтобы дышать..."
+" или поддерживать огонь!"
 
 #: src-en/data/events_special_storage.xml.append:4887
 msgid ""
@@ -2681,9 +2673,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_OXYGENIZER_ACTIVATE_IN_EMPTY\"]/text"
 msgstr ""
 "Вы уверены, что хотите это сделать?\n"
-"\t[Ваш корабль будет окружен кислородной атмосферой, что защитит пожар от "
-"затухания при пробоинах или открытии шлюзов, а экипаж не сможет задохнуться. "
-"Цена: 1}]"
+"\t[Ваш корабль будет окружен кислородной атмосферой, что защитит пожар от затухания при пробоинах или открытии шлюзов, а экипаж не сможет задохнуться. Цена: 1}]"
 
 #: src-en/data/events_special_storage.xml.append:4939
 msgid ""
@@ -2697,8 +2687,8 @@ msgid ""
 " and @lvl=\"0\"]/event/text"
 msgstr ""
 "Вы запускаете сверхкомпрессированные кислородные гранаты с моментальным "
-"срабатыванием, наполняя всю зону атмосферой, которой хватит, чтобы дышать... "
-"или поддерживать огонь!"
+"срабатыванием, наполняя всю зону атмосферой, которой хватит, чтобы дышать..."
+" или поддерживать огонь!"
 
 #: src-en/data/events_special_storage.xml.append:4951
 msgid ""
@@ -2722,9 +2712,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_CHECK_AUTO_SYS_REPAIR\"]/text"
 msgstr ""
 "Вы уверены, что хотите это сделать?\n"
-"\t[Если прочность корпуса достигнет 9 или меньше, будет выполнен полный "
-"ремонт систем, восстановлено 15 единиц прочности корпуса и уничтожен модуль "
-"Требуется 1 энергия]"
+"\t[Если прочность корпуса достигнет 9 или меньше, будет выполнен полный ремонт систем, восстановлено 15 единиц прочности корпуса и уничтожен модуль Требуется 1 энергия]"
 
 #: src-en/data/events_special_storage.xml.append:4983
 msgid ""
@@ -2788,8 +2776,8 @@ msgstr "Это хорошо."
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"RK_COMBAT_AUTO_SYS_REPAIR_TRIGGERED_SUCCESS\"]/choice[@req=\"pilot\"]/event/text"
 msgstr ""
-"Остальные наномашины спешно заделывают пробоины в корпусе, а затем перестают "
-"функционировать."
+"Остальные наномашины спешно заделывают пробоины в корпусе, а затем перестают"
+" функционировать."
 
 #: src-en/data/events_special_storage.xml.append:5061
 msgid ""
@@ -2910,8 +2898,8 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_HACK_FLEET_TIMER_START\"]/triggeredEvent/triggeredEventBox/tooltip"
 msgstr ""
-"За это время хак, задерживающий флот, либо срабатывает, либо терпит неудачу. "
-"Отменяется, если вы победите противника."
+"За это время хак, задерживающий флот, либо срабатывает, либо терпит неудачу."
+" Отменяется, если вы победите противника."
 
 #: src-en/data/events_special_storage.xml.append:5195
 msgid ""
@@ -2939,8 +2927,8 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_HACK_FLEET_TIMER_START_BONUS1\"]/triggeredEvent/triggeredEventBox/tooltip"
 msgstr ""
-"За это время хак, задерживающий флот, либо срабатывает, либо терпит неудачу. "
-"Отменяется, если вы победите противника."
+"За это время хак, задерживающий флот, либо срабатывает, либо терпит неудачу."
+" Отменяется, если вы победите противника."
 
 #: src-en/data/events_special_storage.xml.append:5260
 msgid ""
@@ -2968,8 +2956,8 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_HACK_FLEET_TIMER_START_BONUS2\"]/triggeredEvent/triggeredEventBox/tooltip"
 msgstr ""
-"За это время хак, задерживающий флот, либо срабатывает, либо терпит неудачу. "
-"Отменяется, если вы победите противника."
+"За это время хак, задерживающий флот, либо срабатывает, либо терпит неудачу."
+" Отменяется, если вы победите противника."
 
 #: src-en/data/events_special_storage.xml.append:5326
 msgid ""
@@ -3034,11 +3022,9 @@ msgstr "Перейти к битве!"
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_HACK_FLEET_OUTCOME_BOSS\"]/text"
 msgstr ""
-"Этот хак должен был значительно задержать флот, но эффект оказался слабее, "
-"чем ожидалось...\n"
+"Этот хак должен был значительно задержать флот, но эффект оказался слабее, чем ожидалось...\n"
 "\t\t\n"
-"\t\tКто-то вмешался и прислал нам странные координаты с такой надписью: "
-"\"Нубы!!1!\"."
+"\t\tКто-то вмешался и прислал нам странные координаты с такой надписью: \"Нубы!!1!\"."
 
 #: src-en/data/events_special_storage.xml.append:5446
 msgid ""
@@ -3056,21 +3042,13 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_HACK_FLEET_BOSS\"]/text"
 msgstr ""
-"Здесь появился корабль элитных повстанцев с очень зловещим видом. Его "
-"капитан пристально смотрит на вас, с легким блеском в глазах.\n"
+"Здесь появился корабль элитных повстанцев с очень зловещим видом. Его капитан пристально смотрит на вас, с легким блеском в глазах.\n"
 "\n"
-"\t\t\"Когда я услышал, что кто-то серьезно балуется с системой связи флота, "
-"я сразу понял, что должен познакомиться с этими дураками! И вот вы здесь, "
-"нубы!\n"
-"\t\tНадеюсь, вы не против, что я вас так называю, нубы. Нет ничего плохого в "
-"том, чтобы сказать вам, что мы все даже уважаем вашу смелость, раздражающую "
-"самую большую армию в этой части вселенной, которая окутывает целые сектора "
-"тенью кораблей флота.\n"
-"Но я и мои друзья здесь не стали МФК, потому что так легко сдались, как "
-"можно было бы подумать.\n"
+"\t\t\"Когда я услышал, что кто-то серьезно балуется с системой связи флота, я сразу понял, что должен познакомиться с этими дураками! И вот вы здесь, нубы!\n"
+"\t\tНадеюсь, вы не против, что я вас так называю, нубы. Нет ничего плохого в том, чтобы сказать вам, что мы все даже уважаем вашу смелость, раздражающую самую большую армию в этой части вселенной, которая окутывает целые сектора тенью кораблей флота.\n"
+"Но я и мои друзья здесь не стали МФК, потому что так легко сдались, как можно было бы подумать.\n"
 "\n"
-"\t\tТак что в знак дружеского соперничества позвольте мне показать вам, как "
-"это делается! Прямо перед тем, как мы вас убьем\"."
+"\t\tТак что в знак дружеского соперничества позвольте мне показать вам, как это делается! Прямо перед тем, как мы вас убьем\"."
 
 #: src-en/data/events_special_storage.xml.append:5490
 msgid ""
@@ -3081,14 +3059,9 @@ msgstr "Значит, это вызов? Вперед!"
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_HACK_FLEET_BOSS\"]/choice[1]/event/text"
 msgstr ""
-"Злобная улыбка на лице капитана противника становится еще шире. \"Ня-ха-ха, "
-"вот тебе небольшой подарок!\"\n"
+"Злобная улыбка на лице капитана противника становится еще шире. \"Ня-ха-ха, вот тебе небольшой подарок!\"\n"
 "\n"
-"\t\t\t\tВы сразу же замечаете сбои во многих системах своего корабля! "
-"Наверняка они используют боевой модуль! Вы, наверное, и так думали, что "
-"корабль хакеров не будет играть по правилам, но если вы этого не ожидали, то "
-"самое время подумать о быстром побеге, пока не случилось что-то "
-"[style[color:ff3377]]плохое[[/style]]."
+"\t\t\t\tВы сразу же замечаете сбои во многих системах своего корабля! Наверняка они используют боевой модуль! Вы, наверное, и так думали, что корабль хакеров не будет играть по правилам, но если вы этого не ожидали, то самое время подумать о быстром побеге, пока не случилось что-то [style[color:ff3377]]плохое[[/style]]."
 
 #: src-en/data/events_special_storage.xml.append:5507
 msgid ""
@@ -3123,8 +3096,7 @@ msgid ""
 msgstr ""
 "\"Решил сыграть по-крупному сыграть, да? Ну как тебе это?\"\n"
 "\n"
-"\t\t\tБолее серьезные сбои оказывают влияние на еще больше систем вашего "
-"корабля!"
+"\t\t\tБолее серьезные сбои оказывают влияние на еще больше систем вашего корабля!"
 
 #: src-en/data/events_special_storage.xml.append:5584
 msgid ""
@@ -3164,9 +3136,7 @@ msgid ""
 msgstr ""
 "Завершив поиски, вы обнаруживаете весьма необычное оборудование!\n"
 "\t\t\t\t\t\n"
-"\t\t\tИзучив внутреннее устройство корабля, вы понимаете, что с помощью "
-"внутреннего механизма можно извлечь из него оборудование, но после этого "
-"корабль взорвется.\n"
+"\t\t\tИзучив внутреннее устройство корабля, вы понимаете, что с помощью внутреннего механизма можно извлечь из него оборудование, но после этого корабль взорвется.\n"
 "\n"
 "\t\t\tЧто вы выберете?"
 
@@ -3289,8 +3259,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_CHECK_OFFENSE_DISABLER\"]/text"
 msgstr ""
 "Вы уверены, что хотите это сделать?\n"
-"\t[Выводит из строя наступательные системы противника, после чего эффект "
-"ослабевает все быстрее. Потребляет 2 | и 3 единицы энергии реактора]"
+"\t[Выводит из строя наступательные системы противника, после чего эффект ослабевает все быстрее. Потребляет 2 | и 3 единицы энергии реактора]"
 
 #: src-en/data/events_special_storage.xml.append:5917
 msgid ""
@@ -3357,9 +3326,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_CHECK_DEFENSE_REMOVER\"]/text"
 msgstr ""
 "Вы уверены, что хотите это сделать?\n"
-"\t[Каждые 3-7 секунд (случайное значение) снижает мощность Двигателей, Щитов "
-"и Абляционной брони противника (от Lily's Innovations). Использует 3 энергии "
-"реактора]"
+"\t[Каждые 3-7 секунд (случайное значение) снижает мощность Двигателей, Щитов и Абляционной брони противника (от Lily's Innovations). Использует 3 энергии реактора]"
 
 #: src-en/data/events_special_storage.xml.append:6142
 msgid ""
@@ -3478,7 +3445,8 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:6454
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLE_FLAMMABILIZER_IMMUNE\"]/choice[1]/text"
-msgstr "Настроить состояние модуля: Урон. [Враги получают больше урона от огня]"
+msgstr ""
+"Настроить состояние модуля: Урон. [Враги получают больше урона от огня]"
 
 #: src-en/data/events_special_storage.xml.append:6456
 msgid ""
@@ -3632,8 +3600,8 @@ msgstr "Да"
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_OWN_HARMONY_GROW_ENGI_SEPARATIST\"]/choice[1]/event/text"
 msgstr ""
-"Вы уделяете время ускоренному выращиванию своего нового члена экипажа, чтобы "
-"он был готов к автоматизации с помощью Гармонии на вашем корабле!"
+"Вы уделяете время ускоренному выращиванию своего нового члена экипажа, чтобы"
+" он был готов к автоматизации с помощью Гармонии на вашем корабле!"
 
 #: src-en/data/events_special_storage.xml.append:6585
 msgid ""
@@ -3654,8 +3622,8 @@ msgstr "Пусть будет 2, ведь на это уходит стольк�
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_OWN_HARMONY_GROW_ENGI_SEPARATIST\"]/choice[2]/event/text"
 msgstr ""
-"Вы уделяете время ускоренному выращиванию своего нового члена экипажа, чтобы "
-"он был готов к автоматизации с помощью Гармонии на вашем корабле!"
+"Вы уделяете время ускоренному выращиванию своего нового члена экипажа, чтобы"
+" он был готов к автоматизации с помощью Гармонии на вашем корабле!"
 
 #: src-en/data/events_special_storage.xml.append:6606
 msgid ""
@@ -3691,9 +3659,7 @@ msgstr "Неважно, заняться чем-то еще."
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLE_CREW_ARE_BOMBS_OFF\"]/text"
 msgstr ""
-"Вы действительно хотите включить этот модуль? ВНИМАНИЕ: его нельзя "
-"отключить, но он может самоуничтожиться у пустого маяка или быть продан "
-"обычным образом.\n"
+"Вы действительно хотите включить этот модуль? ВНИМАНИЕ: его нельзя отключить, но он может самоуничтожиться у пустого маяка или быть продан обычным образом.\n"
 "\tТекущий режим: Выключено (Выкл)"
 
 #: src-en/data/events_special_storage.xml.append:6641
@@ -3731,8 +3697,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_CREW_ARE_BOMBS_ON_SELFSCRAP\"]/text"
 msgstr ""
 "Вы уверены, что хотите разобрать этот модуль за половину стоимости?\n"
-"\t[Единственный способ отключить его, если вы не можете продать или "
-"выбросить его прямо сейчас]"
+"\t[Единственный способ отключить его, если вы не можете продать или выбросить его прямо сейчас]"
 
 #: src-en/data/events_special_storage.xml.append:6670
 msgid ""
@@ -3754,8 +3719,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_LEAD_TITANS_SELFSCRAP\"]/text"
 msgstr ""
 "Вы уверены, что хотите разобрать этот модуль за половину стоимости?\n"
-"\t[Единственный способ отключить его, если вы не можете продать или "
-"выбросить его прямо сейчас]"
+"\t[Единственный способ отключить его, если вы не можете продать или выбросить его прямо сейчас]"
 
 #: src-en/data/events_special_storage.xml.append:6708
 msgid ""
@@ -3772,10 +3736,8 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_BPS_SURVEYOR_ACTIVATE\"]/text"
 msgstr ""
 "Вы уверены, что хотите это сделать?\n"
-"\t[Потратить ресурсы на отправку дронов-разведчиков для глубокой разведки. "
-"Они найдут случайное оружие и модуль.\n"
-"\tВы можете забрать только одну находку за 1 единицу ускорения флота или "
-"отказаться от них, получив небольшую компенсацию]"
+"\t[Потратить ресурсы на отправку дронов-разведчиков для глубокой разведки. Они найдут случайное оружие и модуль.\n"
+"\tВы можете забрать только одну находку за 1 единицу ускорения флота или отказаться от них, получив небольшую компенсацию]"
 
 #: src-en/data/events_special_storage.xml.append:6740
 msgid ""
@@ -3786,12 +3748,10 @@ msgstr "Да"
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_BPS_SURVEYOR_ACTIVATE\"]/choice[@req=\"RK_BPS_SURVEYOR\"]/event/text"
 msgstr ""
-"\"На поиски!\" - вы отправляете оба специальных дрона, скрестив пальцы или "
-"что-то в этом роде.\n"
+"\"На поиски!\" - вы отправляете оба специальных дрона, скрестив пальцы или что-то в этом роде.\n"
 "\t\t\t\tЧерез некоторое время они удаленно сообщают о своих находках.\n"
 "\t\t\t\t\n"
-"\t\t\t\tЕсли вы решите ничего не забирать, вам будет возвращена часть "
-"затрат.\n"
+"\t\t\t\tЕсли вы решите ничего не забирать, вам будет возвращена часть затрат.\n"
 "\t\t\t\t\n"
 "\t\t\t\tЕсли вы решите что-нибудь забрать, то флот ускорится на 1 прыжок."
 
@@ -3803,7 +3763,8 @@ msgstr "Взять случайное оружие."
 #: src-en/data/events_special_storage.xml.append:6759
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_BPS_SURVEYOR_ACTIVATE\"]/choice[@req=\"RK_BPS_SURVEYOR\"]/event/choice[1]/event/text"
-msgstr "Вы тратите время, чтобы встретить к дрон на полпути и забрать находку."
+msgstr ""
+"Вы тратите время, чтобы встретить к дрон на полпути и забрать находку."
 
 #: src-en/data/events_special_storage.xml.append:6769
 msgid ""
@@ -3818,7 +3779,8 @@ msgstr "Взять случайный модуль."
 #: src-en/data/events_special_storage.xml.append:6778
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_BPS_SURVEYOR_ACTIVATE\"]/choice[@req=\"RK_BPS_SURVEYOR\"]/event/choice[2]/event/text"
-msgstr "Вы тратите время, чтобы встретить к дрон на полпути и забрать находку."
+msgstr ""
+"Вы тратите время, чтобы встретить к дрон на полпути и забрать находку."
 
 #: src-en/data/events_special_storage.xml.append:6788
 msgid ""
@@ -3973,10 +3935,8 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL\"]/choice[@req=\"INTERNAL_RK_CALIBRATOR\""
 " and @lvl=\"2\"]/text"
 msgstr ""
-"РК Бам \"Калибрато\": Ваши оружия получают +10% к точности и +4% к "
-"скорострельности.\n"
-"\t\t\tМожно установить дважды. [УЖЕ УСТАНОВЛЕНО: у вас уже установлено "
-"максимальное количество этого улучшения]"
+"РК Бам \"Калибрато\": Ваши оружия получают +10% к точности и +4% к скорострельности.\n"
+"\t\t\tМожно установить дважды. [УЖЕ УСТАНОВЛЕНО: у вас уже установлено максимальное количество этого улучшения]"
 
 #: src-en/data/events_special_storage.xml.append:7104
 msgid ""
@@ -3995,11 +3955,8 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL\"]/choice[@req=\"INTERNAL_RK_CHOKING_IS_FINE\""
 " and @lvl=\"1\"]/text"
 msgstr ""
-"РК Бам \"Удушонайзер Н.С.В.Ф.У.\": ваш экипаж получает 0.75х урон от "
-"удушья.\n"
-"\t\tВ состоянии удушья они передвигаются, саботируют, ремонтируют и "
-"сражаются в 1.4х эффективнее. Не влияет на экипаж, обладающий иммунитетом к "
-"удушью. [УЖЕ УСТАНОВЛЕНО]"
+"РК Бам \"Удушонайзер Н.С.В.Ф.У.\": ваш экипаж получает 0.75х урон от удушья.\n"
+"\t\tВ состоянии удушья они передвигаются, саботируют, ремонтируют и сражаются в 1.4х эффективнее. Не влияет на экипаж, обладающий иммунитетом к удушью. [УЖЕ УСТАНОВЛЕНО]"
 
 #: src-en/data/events_special_storage.xml.append:7119
 msgid ""
@@ -4024,11 +3981,8 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL\"]/choice[@req=\"INTERNAL_DJMOD_DEMICLONER\""
 " and @lvl=\"1\"]/text"
 msgstr ""
-"РК Панк \"Демиклонеры\": при отсутствии Клон-отсека погибшие члены экипажа "
-"воскрешаются в упрощенном виде (Солдат = человек по умолчанию и т. д.)\n"
-"\t\t\tЕсли таких персонажей нет, они превращаются в морфов. Когда морфы "
-"гибнут, ничего не происходит. Не работает при гибели в результате событий. "
-"[УЖЕ УСТАНОВЛЕНО]"
+"РК Панк \"Демиклонеры\": при отсутствии Клон-отсека погибшие члены экипажа воскрешаются в упрощенном виде (Солдат = человек по умолчанию и т. д.)\n"
+"\t\t\tЕсли таких персонажей нет, они превращаются в морфов. Когда морфы гибнут, ничего не происходит. Не работает при гибели в результате событий. [УЖЕ УСТАНОВЛЕНО]"
 
 #: src-en/data/events_special_storage.xml.append:7139
 msgid ""
@@ -4104,8 +4058,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL_INTERNAL_RK_CALIBRATOR\"]/text"
 msgstr ""
 "Вы собираетесь установить Калибратор.\n"
-"\t[Эффекты: Точность вашего оружия увеличивается на +10, а "
-"скорострельность - на 4%. \n"
+"\t[Эффекты: Точность вашего оружия увеличивается на +10, а скорострельность - на 4%. \n"
 "\tМожно установить дважды]"
 
 #: src-en/data/events_special_storage.xml.append:7239
@@ -4145,9 +4098,7 @@ msgid ""
 msgstr ""
 "Вы собираетесь установить Удушонайзер Н.С.В.Ф.У.\n"
 "\t[Эффекты: ваш экипаж получает 0.75х урон от удушья.\n"
-"\t\tВ состоянии удушья они передвигаются, саботируют, ремонтируют и "
-"сражаются в 1.4х эффективнее. Не влияет на экипаж, обладающий иммунитетом к "
-"удушению.]"
+"\t\tВ состоянии удушья они передвигаются, саботируют, ремонтируют и сражаются в 1.4х эффективнее. Не влияет на экипаж, обладающий иммунитетом к удушению.]"
 
 #: src-en/data/events_special_storage.xml.append:7275
 msgid ""
@@ -4236,13 +4187,8 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL_INTERNAL_DJMOD_DEMICLONER\"]/text"
 msgstr ""
 "Вы собираетесь добавить модификацию Демиклонеры.\n"
-"\t[Эффекты: РадиКал Панк наполнил эти прототипы клон-рюкзаков мрачной "
-"энергией. Они пытаются воскресить членов вашего экипажа, если те погибнут "
-"(за исключением событий), когда у вас нет настоящего Клон-отсека.\n"
-"\t\tВ лучшем случае члены экипажа воскрешаются в виде упрощенной версии "
-"самих себя (Солдат = человек по умолчанию и т. д.). Если упрощенной версии "
-"не существует, они превращаются в морфов. Когда морфы погибают, ничего не "
-"происходит."
+"\t[Эффекты: РадиКал Панк наполнил эти прототипы клон-рюкзаков мрачной энергией. Они пытаются воскресить членов вашего экипажа, если те погибнут (за исключением событий), когда у вас нет настоящего Клон-отсека.\n"
+"\t\tВ лучшем случае члены экипажа воскрешаются в виде упрощенной версии самих себя (Солдат = человек по умолчанию и т. д.). Если упрощенной версии не существует, они превращаются в морфов. Когда морфы погибают, ничего не происходит."
 
 #: src-en/data/events_special_storage.xml.append:7361
 msgid ""
@@ -4296,9 +4242,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL_INTERNAL_DJMOD_MC_PARALYZER\"]/text"
 msgstr ""
 "Вы хотите добавить Успокоитель разума.\n"
-"\t[Эффекты: Под воздействием контроля разума ваш экипаж не может сражаться, "
-"саботировать, использовать способности или телепортироваться. Действует на "
-"обоих кораблях]"
+"\t[Эффекты: Под воздействием контроля разума ваш экипаж не может сражаться, саботировать, использовать способности или телепортироваться. Действует на обоих кораблях]"
 
 #: src-en/data/events_special_storage.xml.append:7408
 msgid ""
@@ -4373,9 +4317,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL_INTERNAL_RK_IN_FIRE_CREWBOOSTS\"]/text"
 msgstr ""
 "Вы собираетесь установить Огненные повязки.\n"
-"\t[Эффекты: 1.75x скорость передвижения и скорость саботажа вашего экипажа в "
-"условиях пожара, а урон в бою и по дверям увеличен до 1.75x на обоих "
-"кораблях.]"
+"\t[Эффекты: 1.75x скорость передвижения и скорость саботажа вашего экипажа в условиях пожара, а урон в бою и по дверям увеличен до 1.75x на обоих кораблях.]"
 
 #: src-en/data/events_special_storage.xml.append:7478
 msgid ""
@@ -4413,10 +4355,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL_INTERNAL_DJMOD_MC_IMMUNE_FROM_FIRE\"]/text"
 msgstr ""
 "Вы собираетесь добавить модификацию Разогреватель разума.\n"
-"\t[Эффекты: При наличии огня ваш экипаж на обоих кораблях становится "
-"невосприимчивым к Контролю разума и избавляется от его воздействия, "
-"продолжительность оглушения сокращается на 50%, также вы начинаете видеть "
-"соседние помещения]"
+"\t[Эффекты: При наличии огня ваш экипаж на обоих кораблях становится невосприимчивым к Контролю разума и избавляется от его воздействия, продолжительность оглушения сокращается на 50%, также вы начинаете видеть соседние помещения]"
 
 #: src-en/data/events_special_storage.xml.append:7513
 msgid ""

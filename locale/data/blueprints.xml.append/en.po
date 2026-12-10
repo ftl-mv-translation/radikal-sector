@@ -227,7 +227,8 @@ msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"unique_rk_defromorius\"]/powerList/power[1]"
 msgstr ""
 "Active Ability: It and allies on the same ship take 0.7x damage from "
-"everything, and deal 1.5x damage. [Lasts 10 seconds. Cooldown 10 seconds.]"
+"everything, and get 1.4x damage and movement speed. [Lasts 10 seconds. "
+"Cooldown 10 seconds.]"
 
 #: src-en/data/blueprints.xml.append:199
 msgid ""
@@ -247,7 +248,7 @@ msgstr "Attacks in melee combat at 2x speed"
 #: src-en/data/blueprints.xml.append:202
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"unique_rk_defromorius\"]/powerList/power[5]"
-msgstr "Remains controllable with Punk Harmony"
+msgstr "Remains controllable with Punk Harmony, it made that"
 
 #: src-en/data/blueprints.xml.append:218
 msgid "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_fireghost\"]/desc"
@@ -297,7 +298,7 @@ msgstr "Movement speed 1.1x"
 #: src-en/data/blueprints.xml.append:234
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_fireghost\"]/powerList/power[6]"
-msgstr "Inflicts 1.5x damage in crew combat"
+msgstr "Inflicts 1.2x damage in crew combat"
 
 #: src-en/data/blueprints.xml.append:250
 msgid ""
@@ -444,8 +445,8 @@ msgstr ""
 "(RK Bam gear) Someone had the insane idea to weave motile fiber-lead into muscles. \n"
 "\t\t\n"
 "\t\tYour 'big' crew (Crystals, Lanius, Rockmen, Saltmen) have: 2.5x resistance to everything, deal 2.5x damage to everything.\n"
-"\t\t[style[color:ff3377]]The weight makes them take 2 crew slots, create breaches while walking, and they can't repair.[[/style]]\n"
-"\t\tYour other crew get a flat +75% repair speed from smaller fibers.\n"
+"\t\t[style[color:ff3377]]The weight makes them take 2x crew slots, create breaches while walking, and they can't repair.[[/style]]\n"
+"\t\tYour other crew get a flat +75% repair speed from smaller fibers. Even your Mantis could fix those breaches!\n"
 "\n"
 "\t\tAll your crew gain a flat +40% movement speed.\n"
 "\t\n"
@@ -794,7 +795,7 @@ msgstr "Shield Over Matter"
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_BPS_SHIELD_OVER_MATTER\"]/desc"
 msgstr ""
-"(RK BPS gear) Provides an Energy Shield with an integrity of 10 hitpoints. (Does not stack with itself or other non-stacking Energy Shields)\n"
+"(RK BPS gear) This result of a mad project led by RK 'Mr. Do' provides an Energy Shield with an integrity of 10 hitpoints. (Does not stack with itself or other non-stacking Energy Shields)\n"
 "\t\t\n"
 "\t\tWhenever you take hull damage, it has a 50% chance to restore 1 layer of Energy Shields but then [style[color:ff3377]]the room that was hit also catches fire (on top of any fire chance from the weapon that did the damage)[[/style]]."
 
@@ -951,7 +952,7 @@ msgstr "Demicloners"
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"INTERNAL_DJMOD_DEMICLONER\"]/desc"
 msgstr ""
-"(RK Punk gear) These backpack-clonebay prototypes are infused with dark energies. They try to resurrect your crew if they die (not in events) when you don't have a real Clonebay.\n"
+"(RK Punk gear) These backpack-clonebay prototypes are infused with dark energies. They try to resurrect your crew if they die without a Clonebay (not in events, or when affected by Madness).\n"
 "\t\tAt best, crew resurrect as their own lesser version (Soldier = default Human, etc.) If no lesser version exists, they become Morphs. When Morphs die, nothing happens."
 
 #: src-en/data/blueprints.xml.append:1021
@@ -963,7 +964,7 @@ msgstr "[X] Demicloners"
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_DJMOD_DEMICLONER\"]/desc"
 msgstr ""
-"The RadiKal Punk infused these backpack-clonebay prototypes with dark energies. These try to resurrect your crew if they die (not in events) when you don't have a real Clonebay.\n"
+"(RK Punk gear) These backpack-clonebay prototypes are infused with dark energies. They try to resurrect your crew if they die without a Clonebay (not in events, or when affected by Madness).\n"
 "\t\tAt best, crew resurrect as their own lesser version (Soldier = default Human, etc.) If no lesser version exists, they become Morphs. When Morphs die, nothing happens.\n"
 "\t\t\n"
 "\t[X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu.\n"
@@ -1033,7 +1034,7 @@ msgstr "Boon of the RK Punk"
 #: src-en/data/blueprints.xml.append:1122
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"JUDGE_BOON_RK_PUNK_CREW\"]/desc"
-msgstr "RadiKals heal and are cloned 40% faster."
+msgstr "RadiKals repair, heal, and are cloned 35% faster."
 
 #: src-en/data/blueprints.xml.append:1128
 msgid ""
@@ -1112,7 +1113,7 @@ msgstr "Elite 'Bada' Fissure Beam"
 #: src-en/data/blueprints.xml.append:1367
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"DJMOD_BAM_FISSUREBEAM_ELITE\"]/short"
-msgstr "'Bada' Beam"
+msgstr "'Bada' Beam+"
 
 #: src-en/data/blueprints.xml.append:1368
 msgid ""
@@ -1204,7 +1205,7 @@ msgstr "Rad Rep."
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_BOMBLAUNCHER_ANTIBIO_REPAIR\"]/desc"
 msgstr ""
-"(RK Punk gear) Uses banned compounds to repair systems, but [style[color:ff3377]]deals crew damage, crippling crew temporarily[[/style]].\n"
+"(RK Punk gear) Uses banned compounds for quick repair, but [style[color:ff3377]]deals crew damage, crippling crew temporarily[[/style]].\n"
 "\t\t\n"
 "\t\tCan target your own ship. Conservative weapons use no power on their own but require the system itself to be powered."
 
@@ -1286,7 +1287,7 @@ msgstr "Elite 'Rain of Ions'"
 #: src-en/data/blueprints.xml.append:2317
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_RAIN_OF_ION_ELITE\"]/short"
-msgstr "Rain Ions"
+msgstr "Rain Ions+"
 
 #: src-en/data/blueprints.xml.append:2319
 msgid ""
@@ -1396,7 +1397,7 @@ msgstr "Elite Chimney"
 #: src-en/data/blueprints.xml.append:2868
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_OXY_FIREFILL_MISSILES_ELITE\"]/short"
-msgstr "Chimney"
+msgstr "Chimney+"
 
 #: src-en/data/blueprints.xml.append:2869
 msgid ""
@@ -1477,7 +1478,8 @@ msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_BPS_FOCUS_STATUS\"]/desc"
 msgstr ""
 "(RK BPS gear) A weaker but more annoying Dirk, from a joint RadiKal team: "
-"lights fires, breaches, stuns, and hacks all at once."
+"lights fires, breaches (ignore tooltip adjusted chance), stuns, and hacks "
+"all at once."
 
 #: src-en/data/blueprints.xml.append:3214
 msgid ""
@@ -1676,8 +1678,8 @@ msgstr "RAMBADAM"
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_DJMOD_RAMMER_2\"]/desc"
 msgstr ""
-"This RadiKal Bam flagship sacrifices various defenses for quick, blind, "
-"hardly sustainable destruction. Max weapons power: 10."
+"Max weapons power: 10. This RadiKal Bam flagship sacrifices various defenses"
+" for quick, blind, hardly sustainable destruction."
 
 #: src-en/data/blueprints.xml.append:4139
 msgid ""
@@ -1783,14 +1785,14 @@ msgstr "Air Phoenix"
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_RK_SCORCHER_3\"]/desc"
 msgstr ""
-"An assistant said \"Why can't this have an Oxygen system? Ship looks like it"
-" needs to jump or fall apart real quick. And don't you think that bird is a "
-"bit MFK-like?\" Their body was never found. Max Weapons power: 10."
+"Max Weapons power: 10. An assistant said \"Why can't this have an Oxygen "
+"system? Ship looks like it needs to jump or fall apart real quick. And don't"
+" you think that bird is a bit MFK-like?\" Their body was never found."
 
 #: src-en/data/blueprints.xml.append:4607
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_DJMOD_SCORCH\"]/class"
-msgstr "RadiKal Scorch Cruiser"
+msgstr "RK Scorch Prototype Cruiser"
 
 #: src-en/data/blueprints.xml.append:4608
 msgid ""

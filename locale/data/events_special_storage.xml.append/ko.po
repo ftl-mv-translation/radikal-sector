@@ -4,13 +4,6 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: 2026-12-10 18:48+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
-"Language-Team: Korean <https://weblate.hyperq.be/projects/radikal-sector/"
-"dataevents_special_storagexmlappend/ko/>\n"
-"Language: ko\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.12.1\n"
 
 #: src-en/data/events_special_storage.xml.append:396
 msgid ""
@@ -28,9 +21,7 @@ msgstr "(AERA 재기 장치) 긴급 자동 수리를 작동시킨다!"
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/mod:findName[3]/mod-"
 "append:choice[1]/text"
-msgstr ""
-"(에니그마 장비) 반군이 이미 에니그마 장비 교란기와 함께 도착해 있습니다. "
-"보관하고 있을 이유가 없습니다."
+msgstr "(에니그마 장비) 반군이 이미 에니그마 장비 교란기와 함께 도착해 있습니다. 보관하고 있을 이유가 없습니다."
 
 #: src-en/data/events_special_storage.xml.append:415
 msgid ""
@@ -73,8 +64,7 @@ msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/mod:findName[8]/mod-"
 "append:choice/text"
 msgstr ""
-"(전하 벨트) 켠다. [style[color:ff3377]][끄는 것은 불가능합니다!][[/style]] "
-"[현재 모드: 꺼짐]"
+"(전하 벨트) 켠다. [style[color:ff3377]][끄는 것은 불가능합니다!][[/style]] [현재 모드: 꺼짐]"
 
 #: src-en/data/events_special_storage.xml.append:500
 msgid ""
@@ -105,8 +95,8 @@ msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/mod:findName[13]/mod-"
 "append:choice/text"
 msgstr ""
-"(AERA 재기 장치) 1{를 사용하여 즉시 수리합니다. "
-"[style[color:ff3377]][보조장비가 파괴됩니다!][[/style]]"
+"(AERA 재기 장치) 1{를 사용하여 즉시 수리합니다. [style[color:ff3377]][보조장비가 "
+"파괴됩니다!][[/style]]"
 
 #: src-en/data/events_special_storage.xml.append:535
 msgid ""
@@ -141,9 +131,7 @@ msgstr "(함선 포식 충각) 현재 보너스 및 콤보를 확인합니다"
 #: src-en/data/events_special_storage.xml.append:577
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"TOGGLEMENU_RK_SHIPVORE_RAM\"]/text"
-msgstr ""
-"현재 활성화된 함선 포식 충각 보너스 및 콤보는 다음과 같습니다. (FP = 최대 "
-"출력)"
+msgstr "현재 활성화된 함선 포식 충각 보너스 및 콤보는 다음과 같습니다. (FP = 최대 출력)"
 
 #: src-en/data/events_special_storage.xml.append:580
 msgid ""
@@ -184,9 +172,7 @@ msgstr "(엔진 8) 높은 피해를 줄 확률이 증가합니다."
 #: src-en/data/events_special_storage.xml.append:606
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"TOGGLEMENU_RK_SHIPVORE_RAM\"]/choice[@req=\"mind\"]/text"
-msgstr ""
-"(정신 지배 장비) 선원이 겁에 질려도 재충돌을 거부하거나 배신할 수 없게 "
-"됩니다."
+msgstr "(정신 지배 장비) 선원이 겁에 질려도 재충돌을 거부하거나 배신할 수 없게 됩니다."
 
 #: src-en/data/events_special_storage.xml.append:611
 msgid ""
@@ -198,9 +184,7 @@ msgstr "(조타실 2) 나쁜 결과가 발생할 확률이 감소합니다."
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"TOGGLEMENU_RK_SHIPVORE_RAM\"]/choice[@req=\"pilot\""
 " and @lvl=\"3\"]/text"
-msgstr ""
-"(조타실 3) 자원 손실이 발생하는 나쁜 결과가 손실 없음으로 변경됩니다. FP 시 "
-"나쁜 결과가 발생할 확률이 감소합니다."
+msgstr "(조타실 3) 자원 손실이 발생하는 나쁜 결과가 손실 없음으로 변경됩니다. FP 시 나쁜 결과가 발생할 확률이 감소합니다."
 
 #: src-en/data/events_special_storage.xml.append:620
 msgid ""
@@ -320,8 +304,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_CHECK_SHIPVORE_RAM\"]/choice[@req=\"DJMOD_COMBAT_SHIPVORE_RAM_REINFORCED\"]/text"
 msgstr ""
 "(보강된 함선 포식 충각) 예, 최대 출력으로!\n"
-"\t\t[[style[color:ff3377]]보강 효과를 잃게 됩니다[[/style]]. 다음 도약 "
-"전까지 [style[color:ff3377]]재충각 불가[[/style]]. 7초 소요.]</text>"
+"\t\t[[style[color:ff3377]]보강 효과를 잃게 됩니다[[/style]]. 다음 도약 전까지 [style[color:ff3377]]재충각 불가[[/style]]. 7초 소요.]</text>"
 
 #: src-en/data/events_special_storage.xml.append:825
 msgid ""
@@ -338,8 +321,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_CHECK_SHIPVORE_RAM\"]/choice[@req=\"DJMOD_COMBAT_SHIPVORE_RAM_NOT_REINFORCED\"]/text"
 msgstr ""
 "예, 최대 출력으로!\n"
-"\t\t[보조장비가 [style[color:ff3377]]분해되어 소멸합니다[[/style]]. 7초 "
-"소요.]"
+"\t\t[보조장비가 [style[color:ff3377]]분해되어 소멸합니다[[/style]]. 7초 소요.]"
 
 #: src-en/data/events_special_storage.xml.append:843
 msgid ""
@@ -424,8 +406,7 @@ msgstr "최대 출력 충돌 준비 완료! 진행하시겠습니까?"
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_SHIPVORE_RAM_TIMER_END_FULL_POWER\"]/choice[@req=\"DJMOD_COMBAT_SHIPVORE_RAM_REINFORCED_AT_FULL_POWER\"]/text"
 msgstr ""
-"(최대 출력) 전력을 다한다! [보조장비의 [style[color:ff3377]]보강 상태를 잃게 "
-"됩니다[[/style]].]"
+"(최대 출력) 전력을 다한다! [보조장비의 [style[color:ff3377]]보강 상태를 잃게 됩니다[[/style]].]"
 
 #: src-en/data/events_special_storage.xml.append:959
 msgid ""
@@ -441,8 +422,8 @@ msgstr "계속..."
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_SHIPVORE_RAM_TIMER_END_FULL_POWER\"]/choice[@req=\"DJMOD_COMBAT_SHIPVORE_RAM_NOT_REINFORCED_AT_FULL_POWER\"]/text"
 msgstr ""
-"(최대 출력) 전력을 다한다! [먼저 비어있는 송신소에서 보조장비을 보강하거나, "
-"지금 사용할 경우 [style[color:ff3377]]분해되어 소멸합니다[[/style]].]"
+"(최대 출력) 전력을 다한다! [먼저 비어있는 송신소에서 보조장비을 보강하거나, 지금 사용할 경우 "
+"[style[color:ff3377]]분해되어 소멸합니다[[/style]].]"
 
 #: src-en/data/events_special_storage.xml.append:975
 msgid ""
@@ -458,8 +439,7 @@ msgstr "계속..."
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_SHIPVORE_RAM_TIMER_END_FULL_POWER\"]/choice[@req=\"locked_shipvore_ram_full_power\"]/text"
 msgstr ""
-"(최대 출력) 죽기 아니면 살기다! [다음 도약 전까지 "
-"[style[color:ff3377]]재충각할 수 없습니다[[/style]].]"
+"(최대 출력) 죽기 아니면 살기다! [다음 도약 전까지 [style[color:ff3377]]재충각할 수 없습니다[[/style]].]"
 
 #: src-en/data/events_special_storage.xml.append:992
 msgid ""
@@ -480,8 +460,8 @@ msgstr "취소하고, 사용되지 않은 { 를 회수한다."
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_ATTACK_2DMG_NOTHING\"]/text"
 msgstr ""
-"적의 선체를 간신히 들이받았지만 ([style[color:ff3377]]모든 시스템을 "
-"비켜갔습니다[[/style]]), 2의 피해를 입혔습니다..."
+"적의 선체를 간신히 들이받았지만 ([style[color:ff3377]]모든 시스템을 비켜갔습니다[[/style]]), 2의 피해를 "
+"입혔습니다..."
 
 #: src-en/data/events_special_storage.xml.append:1110
 msgid ""
@@ -492,8 +472,8 @@ msgstr "...아군 함선에 미친 결과는 다음과 같습니다 (긍정적 �
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_ATTACK_3DMG_NOTHING\"]/text"
 msgstr ""
-"적함의 일부분을 스쳐 지나갔지만 ([style[color:ff3377]]모든 시스템을 "
-"비켜갔습니다[[/style]]), 3의 피해를 입혔습니다..."
+"적함의 일부분을 스쳐 지나갔지만 ([style[color:ff3377]]모든 시스템을 비켜갔습니다[[/style]]), 3의 피해를 "
+"입혔습니다..."
 
 #: src-en/data/events_special_storage.xml.append:1119
 msgid ""
@@ -583,9 +563,7 @@ msgstr "...아군 함선에 미친 결과는 다음과 같습니다 (긍정적 �
 #: src-en/data/events_special_storage.xml.append:1209
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_ATTACK_6DMG_ALL_3DMG_BREACH\"]/text"
-msgstr ""
-"미사일처럼 최대 출력으로 적함을 뚫고 지나가며 9의 결정적인 피해를 "
-"입혔습니다..."
+msgstr "미사일처럼 최대 출력으로 적함을 뚫고 지나가며 9의 결정적인 피해를 입혔습니다..."
 
 #: src-en/data/events_special_storage.xml.append:1214
 msgid ""
@@ -595,9 +573,7 @@ msgstr "...아군 함선에 미친 결과는 다음과 같습니다 (긍정적 �
 #: src-en/data/events_special_storage.xml.append:1219
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_ATTACK_5DMG_ALL_4DMG_BREACH\"]/text"
-msgstr ""
-"미사일처럼 최대 출력으로 적함을 뚫고 지나가며 9의 결정적인 피해를 "
-"입혔습니다..."
+msgstr "미사일처럼 최대 출력으로 적함을 뚫고 지나가며 9의 결정적인 피해를 입혔습니다..."
 
 #: src-en/data/events_special_storage.xml.append:1224
 msgid ""
@@ -607,9 +583,7 @@ msgstr "...아군 함선에 미친 결과는 다음과 같습니다 (긍정적 �
 #: src-en/data/events_special_storage.xml.append:1229
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_ATTACK_3DMG_ALL_3DMG_BREACH_3DMG_BREACH\"]/text"
-msgstr ""
-"미사일처럼 최대 출력으로 적함을 뚫고 지나가며 9의 결정적인 피해를 "
-"입혔습니다..."
+msgstr "미사일처럼 최대 출력으로 적함을 뚫고 지나가며 9의 결정적인 피해를 입혔습니다..."
 
 #: src-en/data/events_special_storage.xml.append:1235
 msgid ""
@@ -739,9 +713,7 @@ msgstr "이 정도면 충분하다."
 #: src-en/data/events_special_storage.xml.append:1486
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_HULL_ENGINE\"]/text"
-msgstr ""
-"적 선체의 단단한 부위에 부딪히는 바람에 오히려 손해를 보았습니다. 역시 "
-"충돌은 위험이 따릅니다..."
+msgstr "적 선체의 단단한 부위에 부딪히는 바람에 오히려 손해를 보았습니다. 역시 충돌은 위험이 따릅니다..."
 
 #: src-en/data/events_special_storage.xml.append:1490
 msgid ""
@@ -756,9 +728,7 @@ msgstr "이 정도면 충분하다."
 #: src-en/data/events_special_storage.xml.append:1499
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_ENGINES\"]/text"
-msgstr ""
-"마지막 순간의 회피 시도로 엔진에 큰 부담이 갔지만, 선체 피해는 피할 수 "
-"있었습니다."
+msgstr "마지막 순간의 회피 시도로 엔진에 큰 부담이 갔지만, 선체 피해는 피할 수 있었습니다."
 
 #: src-en/data/events_special_storage.xml.append:1504
 msgid ""
@@ -818,9 +788,7 @@ msgstr "이 정도면 충분하다."
 #: src-en/data/events_special_storage.xml.append:1567
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_CREW\"]/text"
-msgstr ""
-"충격이 끔찍했습니다... 파열된 균열을 통해 선원이 우주 공간으로 튕겨 나간 것 "
-"같습니다!"
+msgstr "충격이 끔찍했습니다... 파열된 균열을 통해 선원이 우주 공간으로 튕겨 나간 것 같습니다!"
 
 #: src-en/data/events_special_storage.xml.append:1573
 msgid ""
@@ -856,9 +824,7 @@ msgstr "(조타실 레벨3, 센서 레벨2) 배럴 롤 기동!"
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_CREW\"]/choice[@req=\"DJMOD_SUFFICIENT_PILOTING_AND_SENSORS\""
 " and not(@lvl)]/event/text"
-msgstr ""
-"인공지능의 보조를 받은 정밀한 기동으로 선원을 동일한 균열을 통해 다시 안으로 "
-"받아냅니다!"
+msgstr "인공지능의 보조를 받은 정밀한 기동으로 선원을 동일한 균열을 통해 다시 안으로 받아냅니다!"
 
 #: src-en/data/events_special_storage.xml.append:1597
 msgid ""
@@ -926,9 +892,7 @@ msgstr "(함선 로봇 팔) 임시 올가미로 낚아챕니다!"
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_CREW\"]/choice[@req=\"DJMOD_ANY_RESCUE_ARM\""
 " and not(@lvl)]/event/text"
-msgstr ""
-"어처구니없는 방식이지만, 어쨌든 선원을 동일한 균열을 통해 다시 안으로 "
-"끌어당깁니다!"
+msgstr "어처구니없는 방식이지만, 어쨌든 선원을 동일한 균열을 통해 다시 안으로 끌어당깁니다!"
 
 #: src-en/data/events_special_storage.xml.append:1654
 msgid ""
@@ -953,9 +917,7 @@ msgstr "(최소 2명의 공병) 임시 구명 장치를 급조합니다!"
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_CREW\"]/choice[@req=\"DJMOD_SUM_ENGINEERS\""
 " and @lvl=\"2\"]/event/text"
-msgstr ""
-"어처구니없는 방식이지만, 동일한 균열을 통해 선원을 다시 끌어당기는 데 "
-"성공합니다! 하지만 약간의 선체 피해를 입습니다."
+msgstr "어처구니없는 방식이지만, 동일한 균열을 통해 선원을 다시 끌어당기는 데 성공합니다! 하지만 약간의 선체 피해를 입습니다."
 
 #: src-en/data/events_special_storage.xml.append:1675
 msgid ""
@@ -977,9 +939,7 @@ msgstr "...어쩔 수 없는 일이다, 전투에 집중하자!"
 #: src-en/data/events_special_storage.xml.append:1688
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_CREW\"]/choice[13]/event/text"
-msgstr ""
-"선원이 허공 속으로 사라지자, 남은 선원들이 더 이상 충돌 공격을 감행하길 "
-"거부합니다!"
+msgstr "선원이 허공 속으로 사라지자, 남은 선원들이 더 이상 충돌 공격을 감행하길 거부합니다!"
 
 #: src-en/data/events_special_storage.xml.append:1693
 msgid ""
@@ -996,9 +956,7 @@ msgstr "(정신 지배 장비) 함장의 명령에 복종하라!"
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_CREW\"]/choice[13]/event/choice[@req=\"mind\""
 " and @lvl=\"1\"]/event/text"
-msgstr ""
-"미리 설정된 정신 펄스가 방출되자 선원들이 불만을 거둡니다. 비윤리적이지만 "
-"확실한 방법입니다."
+msgstr "미리 설정된 정신 펄스가 방출되자 선원들이 불만을 거둡니다. 비윤리적이지만 확실한 방법입니다."
 
 #: src-en/data/events_special_storage.xml.append:1701
 msgid ""
@@ -1016,17 +974,14 @@ msgstr "사실 마음이 조금 찜찜해졌다, 관두자."
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_CREW\"]/choice[13]/event/choice[@req=\"mind\""
 " and @lvl=\"0\"]/text"
-msgstr ""
-"이런 상황에서는 선원의 정신을 제어할 수 있는 방법이 도움이 될 텐데 "
-"말입니다..."
+msgstr "이런 상황에서는 선원의 정신을 제어할 수 있는 방법이 도움이 될 텐데 말입니다..."
 
 #: src-en/data/events_special_storage.xml.append:1720
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_BREACHES\"]/text"
 msgstr ""
 "날카로운 파편에 선체가 찢어졌습니다!\n"
-"\t손상은 경미하지만 선원들은 이제 찢어진 틈으로 튕겨 나갈까 봐 몹시 "
-"두려워하고 있습니다..."
+"\t손상은 경미하지만 선원들은 이제 찢어진 틈으로 튕겨 나갈까 봐 몹시 두려워하고 있습니다..."
 
 #: src-en/data/events_special_storage.xml.append:1728
 msgid ""
@@ -1058,8 +1013,7 @@ msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_GETSCRAP_2\"]/text"
 msgstr ""
 "나쁜 소식은, 수리할 게 하나도 없었다는 겁니다.\n"
-"\t좋은 소식은, 엄청나게 큰 스크랩 상자를 부숴버렸다는 겁니다!! 비록 스크랩 "
-"일부는 우주로 날아가 버렸지만, 나머진 확보했습니다. 정말 환상적인 결과입니다."
+"\t좋은 소식은, 엄청나게 큰 스크랩 상자를 부숴버렸다는 겁니다!! 비록 스크랩 일부는 우주로 날아가 버렸지만, 나머진 확보했습니다. 정말 환상적인 결과입니다."
 
 #: src-en/data/events_special_storage.xml.append:1880
 msgid ""
@@ -1159,9 +1113,7 @@ msgstr "좋다!"
 #: src-en/data/events_special_storage.xml.append:2002
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_BAD_NOTHING\"]/text"
-msgstr ""
-"안타깝게도 최대 출력 충돌로 인해 파편이 너무 멀리 날아가 버려... 아무것도 "
-"건지지 못했습니다."
+msgstr "안타깝게도 최대 출력 충돌로 인해 파편이 너무 멀리 날아가 버려... 아무것도 건지지 못했습니다."
 
 #: src-en/data/events_special_storage.xml.append:2007
 msgid ""
@@ -1171,9 +1123,7 @@ msgstr "다음 기회를 노려보자."
 #: src-en/data/events_special_storage.xml.append:2013
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_BAD_FUEL_DAMAGE\"]/text"
-msgstr ""
-"결국 약간의 연료를 구하긴 했지만, 수리한 것보다 더 많은 선체 피해를 "
-"입었습니다."
+msgstr "결국 약간의 연료를 구하긴 했지만, 수리한 것보다 더 많은 선체 피해를 입었습니다."
 
 #: src-en/data/events_special_storage.xml.append:2019
 msgid ""
@@ -1183,9 +1133,7 @@ msgstr "좋지 않군."
 #: src-en/data/events_special_storage.xml.append:2029
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_BAD_CRITICAL\"]/text"
-msgstr ""
-"희박한 확률을 뚫고, 최대 출력으로 나쁜 각도에서 충돌하는 바람에 아군 함선 "
-"곳곳이 심각하게 손상되었습니다!"
+msgstr "희박한 확률을 뚫고, 최대 출력으로 나쁜 각도에서 충돌하는 바람에 아군 함선 곳곳이 심각하게 손상되었습니다!"
 
 #: src-en/data/events_special_storage.xml.append:2037
 msgid ""
@@ -1195,9 +1143,7 @@ msgstr "수리해라! 어서!"
 #: src-en/data/events_special_storage.xml.append:2043
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_BAD_TRAITOR\"]/text"
-msgstr ""
-"함장님... 지독한 불운으로 함선에 엄청난 충격이 가해져 선원이 우주 한복판으로 "
-"사정없이 날아가 버렸습니다!"
+msgstr "함장님... 지독한 불운으로 함선에 엄청난 충격이 가해져 선원이 우주 한복판으로 사정없이 날아가 버렸습니다!"
 
 #: src-en/data/events_special_storage.xml.append:2049
 msgid ""
@@ -1233,9 +1179,7 @@ msgstr "(조타실 레벨3, 센서 레벨2) 배럴 롤 기동!"
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_BAD_TRAITOR\"]/choice[@req=\"DJMOD_SUFFICIENT_PILOTING_AND_SENSORS\""
 " and not(@lvl)]/event/text"
-msgstr ""
-"인공지능의 보조를 받은 정밀한 기동으로 선원을 동일한 균열을 통해 다시 안으로 "
-"받아냅니다!"
+msgstr "인공지능의 보조를 받은 정밀한 기동으로 선원을 동일한 균열을 통해 다시 안으로 받아냅니다!"
 
 #: src-en/data/events_special_storage.xml.append:2073
 msgid ""
@@ -1303,9 +1247,7 @@ msgstr "(적절한 함선 로봇 팔) 임시 올가미로 낚아챕니다!"
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_BAD_TRAITOR\"]/choice[@req=\"DJMOD_ANY_RESCUE_ARM\""
 " and not(@lvl)]/event/text"
-msgstr ""
-"어처구니없는 방식이지만, 어쨌든 선원을 동일한 균열을 통해 다시 안으로 "
-"끌어당깁니다!"
+msgstr "어처구니없는 방식이지만, 어쨌든 선원을 동일한 균열을 통해 다시 안으로 끌어당깁니다!"
 
 #: src-en/data/events_special_storage.xml.append:2130
 msgid ""
@@ -1329,9 +1271,7 @@ msgstr "(최소 2명의 공병) 임시 구명 장치를 급조합니다!"
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_BAD_TRAITOR\"]/choice[@req=\"DJMOD_SUM_ENGINEERS\""
 " and @lvl=\"2\"]/event/text"
-msgstr ""
-"어처구니없는 방식이지만, 동일한 균열을 통해 선원을 다시 끌어당기는 데 "
-"성공합니다! 하지만 약간의 선체 피해를 입습니다."
+msgstr "어처구니없는 방식이지만, 동일한 균열을 통해 선원을 다시 끌어당기는 데 성공합니다! 하지만 약간의 선체 피해를 입습니다."
 
 #: src-en/data/events_special_storage.xml.append:2151
 msgid ""
@@ -1367,8 +1307,7 @@ msgid ""
 " and @lvl=\"1\"]/event/text"
 msgstr ""
 "더욱이 피해자의 동료는 당신에 대한 신뢰를 완전히 잃었습니다!\n"
-"\t\t\t\t\t더 심각한 사태가 될 수도 있었지만, 당신의 정신 지배 장비 덕분에 "
-"배신을 막을 수 있었습니다."
+"\t\t\t\t\t더 심각한 사태가 될 수도 있었지만, 당신의 정신 지배 장비 덕분에 배신을 막을 수 있었습니다."
 
 #: src-en/data/events_special_storage.xml.append:2172
 msgid ""
@@ -1429,8 +1368,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_SHIPVORE_RAM_REPEAT\"]/choice[@req=\"DJMOD_COMBAT_SHIPVORE_RAM_REINFORCED\"]/text"
 msgstr ""
 "(보강된 함선 포식 충각) 예, 최대 출력으로!\n"
-"\t\t[[style[color:ff3377]]보강 효과를 잃게 됩니다[[/style]]. 다음 도약 "
-"전까지 [style[color:ff3377]]재충각 불가[[/style]]. 7초 소요.]"
+"\t\t[[style[color:ff3377]]보강 효과를 잃게 됩니다[[/style]]. 다음 도약 전까지 [style[color:ff3377]]재충각 불가[[/style]]. 7초 소요.]"
 
 #: src-en/data/events_special_storage.xml.append:2271
 msgid ""
@@ -1447,8 +1385,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_SHIPVORE_RAM_REPEAT\"]/choice[@req=\"DJMOD_COMBAT_SHIPVORE_RAM_NOT_REINFORCED\"]/text"
 msgstr ""
 "예, 최대 출력으로!\n"
-"\t\t[보조장비가 [style[color:ff3377]]분해되어 소멸합니다[[/style]]. 7초 "
-"소요.]"
+"\t\t[보조장비가 [style[color:ff3377]]분해되어 소멸합니다[[/style]]. 7초 소요.]"
 
 #: src-en/data/events_special_storage.xml.append:2291
 msgid ""
@@ -1573,8 +1510,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"TOGGLEMENU_RK_PERSISTENCE_SHIELD\"]/text"
 msgstr ""
 "확실합니까? 이렇게 하시겠습니까?\n"
-"\t[모든 에너지 방어막을 재생성합니다. 빈 송신소에서 축전기를 재건하기 "
-"전까지는 다시 사용할 수 없습니다.]"
+"\t[모든 에너지 방어막을 재생성합니다. 빈 송신소에서 축전기를 재건하기 전까지는 다시 사용할 수 없습니다.]"
 
 #: src-en/data/events_special_storage.xml.append:2419
 msgid ""
@@ -1853,8 +1789,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_SCORCH_SELF_UPGRADE_2\"]/text"
 msgstr ""
 "이 보조 장비를 업그레이드하시겠습니까?\n"
-"\t[선원의 화재 저항력 증가. 화재 발생 시 선원이 오키드 3명분의 산소를 "
-"생산합니다.]"
+"\t[선원의 화재 저항력 증가. 화재 발생 시 선원이 오키드 3명분의 산소를 생산합니다.]"
 
 #: src-en/data/events_special_storage.xml.append:4057
 msgid ""
@@ -1891,8 +1826,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_RK_COMBAT_SCORCH_ENEMY\"]/text"
 msgstr ""
 "확실합니까? 이렇게 하시겠습니까? (화재 발생원 필요)\n"
-"\t[자신의 함선에 산소실이 있는 경우, 그곳에 화재가 발생하고 적 함선(주로 "
-"시스템)에도 무작위로 화재가 발생합니다. {]를 사용합니다.]"
+"\t[자신의 함선에 산소실이 있는 경우, 그곳에 화재가 발생하고 적 함선(주로 시스템)에도 무작위로 화재가 발생합니다. {]를 사용합니다.]"
 
 #: src-en/data/events_special_storage.xml.append:4105
 msgid ""
@@ -2417,9 +2351,7 @@ msgstr "공생체"
 #: src-en/data/events_special_storage.xml.append:4628
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_ZOLTANS\"]/choice[@req=\"symbiote\"]/event/text"
-msgstr ""
-"공생체의 괴물이 대의를 위해 희생되면서 안도의 한숨을 내쉬어, 보조장비가 "
-"강력하게 가동됩니다!"
+msgstr "공생체의 괴물이 대의를 위해 희생되면서 안도의 한숨을 내쉬어, 보조장비가 강력하게 가동됩니다!"
 
 #: src-en/data/events_special_storage.xml.append:4635
 msgid ""
@@ -2551,8 +2483,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_OXYGENIZER_ACTIVATE\"]/text"
 msgstr ""
 "확실합니까? 이렇게 하시겠습니까?\n"
-"\t[두 함선 모두를 산소 환경으로 감싸 화재와 선원을 가스 배출 및 균열로부터 "
-"보호합니다. 비용 2}]"
+"\t[두 함선 모두를 산소 환경으로 감싸 화재와 선원을 가스 배출 및 균열로부터 보호합니다. 비용 2}]"
 
 #: src-en/data/events_special_storage.xml.append:4875
 msgid ""
@@ -2564,9 +2495,7 @@ msgstr "발사한다."
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_OXYGENIZER_ACTIVATE\"]/choice[@req=\"loc_environment_atmosphere\""
 " and @lvl=\"0\"]/event/text"
-msgstr ""
-"초압축 산소 수류탄을 신속하게 투척하여, 숨을 쉬거나... 불길이 유지되기에 딱 "
-"적당한 대기로 구역 전체를 채웁니다!"
+msgstr "초압축 산소 수류탄을 신속하게 투척하여, 숨을 쉬거나... 불길이 유지되기에 딱 적당한 대기로 구역 전체를 채웁니다!"
 
 #: src-en/data/events_special_storage.xml.append:4887
 msgid ""
@@ -2595,8 +2524,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_OXYGENIZER_ACTIVATE_IN_EMPTY\"]/text"
 msgstr ""
 "확실합니까? 이렇게 하시겠습니까?\n"
-"\t[자신의 함선을 전부 산소 환경으로 감싸 화재와 선원을 가스 배출 및 "
-"균열로부터 보호합니다. 비용 1}]"
+"\t[자신의 함선을 전부 산소 환경으로 감싸 화재와 선원을 가스 배출 및 균열로부터 보호합니다. 비용 1}]"
 
 #: src-en/data/events_special_storage.xml.append:4939
 msgid ""
@@ -2608,9 +2536,7 @@ msgstr "발사한다."
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_OXYGENIZER_ACTIVATE_IN_EMPTY\"]/choice[@req=\"loc_environment_atmosphere\""
 " and @lvl=\"0\"]/event/text"
-msgstr ""
-"초압축 산소 수류탄을 신속하게 투척하여, 숨을 쉬거나... 불길이 유지되기에 딱 "
-"적당한 대기로 구역 전체를 채웁니다!"
+msgstr "초압축 산소 수류탄을 신속하게 투척하여, 숨을 쉬거나... 불길이 유지되기에 딱 적당한 대기로 구역 전체를 채웁니다!"
 
 #: src-en/data/events_special_storage.xml.append:4951
 msgid ""
@@ -2634,8 +2560,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_CHECK_AUTO_SYS_REPAIR\"]/text"
 msgstr ""
 "확실합니까? 이렇게 하시겠습니까?\n"
-"\t[선체 내구도가 9점 이하가 되면, 전체 시스템 수리를 받고 선체 내구도를 15 "
-"회복하며, 보조장비를 상실합니다. 전력 1을 소모합니다.]"
+"\t[선체 내구도가 9점 이하가 되면, 전체 시스템 수리를 받고 선체 내구도를 15 회복하며, 보조장비를 상실합니다. 전력 1을 소모합니다.]"
 
 #: src-en/data/events_special_storage.xml.append:4983
 msgid ""
@@ -2685,9 +2610,7 @@ msgstr "아무것도 하지 않고 전투를 준비합니다."
 #: src-en/data/events_special_storage.xml.append:5046
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"RK_COMBAT_AUTO_SYS_REPAIR_TRIGGERED_SUCCESS\"]/text"
-msgstr ""
-"함선 전체에서 \"A.E.R.A 재기 장치\" 나노머신이 안심스러운 소리를 내며 "
-"분출되어 시스템을 즉시 수리합니다!"
+msgstr "함선 전체에서 \"A.E.R.A 재기 장치\" 나노머신이 안심스러운 소리를 내며 분출되어 시스템을 즉시 수리합니다!"
 
 #: src-en/data/events_special_storage.xml.append:5052
 msgid ""
@@ -2730,9 +2653,7 @@ msgstr "계속..."
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_HACK_FLEET_ACTIVATE\"]/choice[@req=\"HAS_HACKING_OR_LILY_ECM\""
 " and @lvl=\"0\"]/text"
-msgstr ""
-"더 많은 선택지를 이용하려면 해킹 시스템(또는 \"릴리의 혁신\"의 전자전 제어실)"
-"을 설치하십시오."
+msgstr "더 많은 선택지를 이용하려면 해킹 시스템(또는 \"릴리의 혁신\"의 전자전 제어실)을 설치하십시오."
 
 #: src-en/data/events_special_storage.xml.append:5109
 msgid ""
@@ -2770,9 +2691,7 @@ msgstr "계속..."
 #: src-en/data/events_special_storage.xml.append:5145
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_HACK_FLEET_ACTIVATE\"]/choice[5]/text"
-msgstr ""
-"더 많은 선택지를 이용하려면 더 강력한 해킹(또는 전자전 제어실) 시스템이 "
-"필요합니다."
+msgstr "더 많은 선택지를 이용하려면 더 강력한 해킹(또는 전자전 제어실) 시스템이 필요합니다."
 
 #: src-en/data/events_special_storage.xml.append:5150
 msgid ""
@@ -2810,16 +2729,12 @@ msgstr "아무것도 하지 않고 전투를 준비합니다."
 #: src-en/data/events_special_storage.xml.append:5179
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_HACK_FLEET_TIMER_START\"]/text"
-msgstr ""
-"적의 통신망에 침투하기 시작합니다. 이제 적을 너무 빨리 격파하지 말고 "
-"버텨내십시오..."
+msgstr "적의 통신망에 침투하기 시작합니다. 이제 적을 너무 빨리 격파하지 말고 버텨내십시오..."
 
 #: src-en/data/events_special_storage.xml.append:5185
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_HACK_FLEET_TIMER_START\"]/triggeredEvent/triggeredEventBox/tooltip"
-msgstr ""
-"함대 지연 해킹의 성공 여부가 이 시간 내에 결정됩니다. 적을 격파하면 "
-"취소됩니다."
+msgstr "함대 지연 해킹의 성공 여부가 이 시간 내에 결정됩니다. 적을 격파하면 취소됩니다."
 
 #: src-en/data/events_special_storage.xml.append:5195
 msgid ""
@@ -2839,16 +2754,12 @@ msgstr "효과가 있었는지 확인해 봅시다..."
 #: src-en/data/events_special_storage.xml.append:5244
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_HACK_FLEET_TIMER_START_BONUS1\"]/text"
-msgstr ""
-"적의 통신망에 침투하기 시작합니다. 이제 적을 너무 빨리 격파하지 말고 "
-"버텨내십시오..."
+msgstr "적의 통신망에 침투하기 시작합니다. 이제 적을 너무 빨리 격파하지 말고 버텨내십시오..."
 
 #: src-en/data/events_special_storage.xml.append:5250
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_HACK_FLEET_TIMER_START_BONUS1\"]/triggeredEvent/triggeredEventBox/tooltip"
-msgstr ""
-"함대 지연 해킹의 성공 여부가 이 시간 내에 결정됩니다. 적을 격파하면 "
-"취소됩니다."
+msgstr "함대 지연 해킹의 성공 여부가 이 시간 내에 결정됩니다. 적을 격파하면 취소됩니다."
 
 #: src-en/data/events_special_storage.xml.append:5260
 msgid ""
@@ -2868,16 +2779,12 @@ msgstr "효과가 있었는지 확인해 봅시다..."
 #: src-en/data/events_special_storage.xml.append:5310
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_HACK_FLEET_TIMER_START_BONUS2\"]/text"
-msgstr ""
-"적의 통신망에 침투하기 시작합니다. 이제 적을 너무 빨리 격파하지 말고 "
-"버텨내십시오..."
+msgstr "적의 통신망에 침투하기 시작합니다. 이제 적을 너무 빨리 격파하지 말고 버텨내십시오..."
 
 #: src-en/data/events_special_storage.xml.append:5316
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_HACK_FLEET_TIMER_START_BONUS2\"]/triggeredEvent/triggeredEventBox/tooltip"
-msgstr ""
-"함대 지연 해킹의 성공 여부가 이 시간 내에 결정됩니다. 적을 격파하면 "
-"취소됩니다."
+msgstr "함대 지연 해킹의 성공 여부가 이 시간 내에 결정됩니다. 적을 격파하면 취소됩니다."
 
 #: src-en/data/events_special_storage.xml.append:5326
 msgid ""
@@ -2897,9 +2804,7 @@ msgstr "효과가 있었는지 확인해 봅시다..."
 #: src-en/data/events_special_storage.xml.append:5408
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_HACK_FLEET_OUTCOME_GOOD_CRITICAL\"]/text"
-msgstr ""
-"히히, 녀석들이 완전히 속아 넘어갔군요! 이번 해킹 덕분에 확실하게 앞서나갈 수 "
-"있게 되었습니다."
+msgstr "히히, 녀석들이 완전히 속아 넘어갔군요! 이번 해킹 덕분에 확실하게 앞서나갈 수 있게 되었습니다."
 
 #: src-en/data/events_special_storage.xml.append:5411
 msgid ""
@@ -2929,9 +2834,7 @@ msgstr "전투를 계속한다!"
 #: src-en/data/events_special_storage.xml.append:5431
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_HACK_FLEET_OUTCOME_BAD\"]/text"
-msgstr ""
-"해킹이 심각하게 꼬이는 바람에, 적 통신망의 역공으로 함선의 위치가 노출되고 "
-"말았습니다!"
+msgstr "해킹이 심각하게 꼬이는 바람에, 적 통신망의 역공으로 함선의 위치가 노출되고 말았습니다!"
 
 #: src-en/data/events_special_storage.xml.append:5434
 msgid ""
@@ -2942,11 +2845,9 @@ msgstr "전투를 계속한다!"
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_HACK_FLEET_OUTCOME_BOSS\"]/text"
 msgstr ""
-"이번 해킹으로 함대를 크게 지연시켰어야 했으나, 효과가 예상보다 "
-"미흡했습니다...\n"
+"이번 해킹으로 함대를 크게 지연시켰어야 했으나, 효과가 예상보다 미흡했습니다...\n"
 "\t\t\n"
-"\t\t누군가 개입해서 \"뉴비녀석들!!1!\"이라는 이상한 좌표를 첨부해서 "
-"보냈습니다."
+"\t\t누군가 개입해서 \"뉴비녀석들!!1!\"이라는 이상한 좌표를 첨부해서 보냈습니다."
 
 #: src-en/data/events_special_storage.xml.append:5446
 msgid ""
@@ -2956,28 +2857,19 @@ msgstr "이상하지만 나중에 처리하도록 한다. 일단 전투를 계�
 #: src-en/data/events_special_storage.xml.append:5476
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_HACK_FLEET_BOSS\"]/beaconType/unvisitedTooltip"
-msgstr ""
-"강력한 RK 에니그마 장비의 해킹마저 차단할 정도로 위험한 인물이 당신에게 "
-"도전장을 내밀고 있습니다!"
+msgstr "강력한 RK 에니그마 장비의 해킹마저 차단할 정도로 위험한 인물이 당신에게 도전장을 내밀고 있습니다!"
 
 #: src-en/data/events_special_storage.xml.append:5479
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_HACK_FLEET_BOSS\"]/text"
 msgstr ""
-"아주 험악하게 생긴 정예 반군 함선이 이곳에 있습니다. 함장이 눈빛에 살기를 띤 "
-"채 당신을 노려보고 있습니다.\n"
+"아주 험악하게 생긴 정예 반군 함선이 이곳에 있습니다. 함장이 눈빛에 살기를 띤 채 당신을 노려보고 있습니다.\n"
 "\n"
-"\t\t\"누군가 함대 통신망을 가지고 거대하게 약을 팔고 있다는 소식을 듣고, "
-"대체 어떤 바보들인지 직접 확인하러 와야겠다고 생각했지! 그리고 이렇게 "
-"마주쳤군, 뉴비 녀석들!\n"
-"\t\t뉴비라고 부른다고 너무 서운해하진 마라. 우주 저편에서 가장 거대한 "
-"군대이자 구역 전체를 함대의 그림자로 덮어버리는 우리를 열받게 만든 그 "
-"배짱만큼은 인정해주마.\n"
-"\t\t하지만 나나 내 동료들이 겨우 그 정도 배짱에 마음이 약해져서 MFK가 된 건 "
-"아니라는 건 너희도 잘 알겠지.\n"
+"\t\t\"누군가 함대 통신망을 가지고 거대하게 약을 팔고 있다는 소식을 듣고, 대체 어떤 바보들인지 직접 확인하러 와야겠다고 생각했지! 그리고 이렇게 마주쳤군, 뉴비 녀석들!\n"
+"\t\t뉴비라고 부른다고 너무 서운해하진 마라. 우주 저편에서 가장 거대한 군대이자 구역 전체를 함대의 그림자로 덮어버리는 우리를 열받게 만든 그 배짱만큼은 인정해주마.\n"
+"\t\t하지만 나나 내 동료들이 겨우 그 정도 배짱에 마음이 약해져서 MFK가 된 건 아니라는 건 너희도 잘 알겠지.\n"
 "\n"
-"\t\t그러니 선의의 경쟁을 펼치는 의미로, 진짜 해킹이라는 게 뭔지 똑똑히 "
-"보여주마! 너희를 죽여버리기 직전에 말이야.\""
+"\t\t그러니 선의의 경쟁을 펼치는 의미로, 진짜 해킹이라는 게 뭔지 똑똑히 보여주마! 너희를 죽여버리기 직전에 말이야.\""
 
 #: src-en/data/events_special_storage.xml.append:5490
 msgid ""
@@ -2990,10 +2882,7 @@ msgid ""
 msgstr ""
 "적 함장의 잔인한 미소가 더욱 짙어집니다. \"냐하하, 맛좀 봐라!\"\n"
 "\n"
-"\t\t\t\t당신은 즉시 함선의 수많은 시스템에 이상이 발생한 것을 감지합니다! "
-"놈들이 전투용 보조장치를 사용한 것이 틀림없습니다! 해커 함선이 정당하게 "
-"싸우지 않을 거란 건 예상했겠지만, 몰랐다면 더 [style[color:ff3377]]끔찍한 "
-"일[[/style]]이 벌어지기 전에 신속히 탈출하는 것을 고려해야 할 때입니다."
+"\t\t\t\t당신은 즉시 함선의 수많은 시스템에 이상이 발생한 것을 감지합니다! 놈들이 전투용 보조장치를 사용한 것이 틀림없습니다! 해커 함선이 정당하게 싸우지 않을 거란 건 예상했겠지만, 몰랐다면 더 [style[color:ff3377]]끔찍한 일[[/style]]이 벌어지기 전에 신속히 탈출하는 것을 고려해야 할 때입니다."
 
 #: src-en/data/events_special_storage.xml.append:5507
 msgid ""
@@ -3018,9 +2907,7 @@ msgstr "계속..."
 #: src-en/data/events_special_storage.xml.append:5533
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_HACK_FLEET_BOSS\"]/choice[2]/text"
-msgstr ""
-"충분히 교훈을 얻었으니 제발 보내주십시오! 증거로 당신과 반군에게 줄 공물을 "
-"바치겠습니다."
+msgstr "충분히 교훈을 얻었으니 제발 보내주십시오! 증거로 당신과 반군에게 줄 공물을 바치겠습니다."
 
 #: src-en/data/events_special_storage.xml.append:5545
 msgid ""
@@ -3066,8 +2953,7 @@ msgid ""
 msgstr ""
 "인양을 마칠 무렵, 매우 독특한 장비를 발견합니다!\n"
 "\t\t\t\t\t\n"
-"\t\t\t\t\t잔해를 분석해 보니, 내부 장비를 이용하면 함선에서 무언가 하나를 "
-"추출할 수 있지만 그 직후 모든 것이 폭발할 것 같습니다.\n"
+"\t\t\t\t\t잔해를 분석해 보니, 내부 장비를 이용하면 함선에서 무언가 하나를 추출할 수 있지만 그 직후 모든 것이 폭발할 것 같습니다.\n"
 "\t\t\t\t\t무엇을 챙기시겠습니까?"
 
 #: src-en/data/events_special_storage.xml.append:5679
@@ -3187,8 +3073,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_CHECK_OFFENSE_DISABLER\"]/text"
 msgstr ""
 "확실합니까? 이렇게 하시겠습니까?\n"
-"\t[적의 공격 시스템을 무력화합니다. 이후 효과는 점차 빠르게 약해집니다. 드론 "
-"부품 2개와 반응로 전력 3개를 사용합니다.]"
+"\t[적의 공격 시스템을 무력화합니다. 이후 효과는 점차 빠르게 약해집니다. 드론 부품 2개와 반응로 전력 3개를 사용합니다.]"
 
 #: src-en/data/events_special_storage.xml.append:5917
 msgid ""
@@ -3255,8 +3140,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_CHECK_DEFENSE_REMOVER\"]/text"
 msgstr ""
 "확실합니까? 이렇게 하시겠습니까?\n"
-"\t[3~7초마다 (랜덤으로) 적의 엔진, 방어막, 그리고 융제 장갑(릴리의 혁신)을 "
-"감소시킵니다. 드론 부품 1개 또는 2개와 반응로 전력 3을 소모합니다.]"
+"\t[3~7초마다 (랜덤으로) 적의 엔진, 방어막, 그리고 융제 장갑(릴리의 혁신)을 감소시킵니다. 드론 부품 1개 또는 2개와 반응로 전력 3을 소모합니다.]"
 
 #: src-en/data/events_special_storage.xml.append:6142
 msgid ""
@@ -3526,9 +3410,7 @@ msgstr "예"
 #: src-en/data/events_special_storage.xml.append:6576
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_OWN_HARMONY_GROW_ENGI_SEPARATIST\"]/choice[1]/event/text"
-msgstr ""
-"시간을 들여 새 선원을 속성 육성하였으며, 함선의 하모니 체계에 의해 자동화될 "
-"준비가 되었습니다!"
+msgstr "시간을 들여 새 선원을 속성 육성하였으며, 함선의 하모니 체계에 의해 자동화될 준비가 되었습니다!"
 
 #: src-en/data/events_special_storage.xml.append:6585
 msgid ""
@@ -3548,9 +3430,7 @@ msgstr "소요 시간이 같으니 2명으로 늘린다."
 #: src-en/data/events_special_storage.xml.append:6597
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_OWN_HARMONY_GROW_ENGI_SEPARATIST\"]/choice[2]/event/text"
-msgstr ""
-"시간을 들여 새 선원을 속성 육성하여, 함선의 하모니 체계에 의해 자동화되도록 "
-"합니다..."
+msgstr "시간을 들여 새 선원을 속성 육성하여, 함선의 하모니 체계에 의해 자동화되도록 합니다..."
 
 #: src-en/data/events_special_storage.xml.append:6606
 msgid ""
@@ -3586,8 +3466,7 @@ msgstr "신경 쓰지 않고 다른 작업을 수행한다."
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLE_CREW_ARE_BOMBS_OFF\"]/text"
 msgstr ""
-"정말로 이 보조장비를 켜시겠습니까? 경고: 일단 켜면 끌 수 없으나, 비어있는 "
-"송신소에서 자체 해체하여 분해물로 만들거나 일반 상점에 판매할 수 있습니다.\n"
+"정말로 이 보조장비를 켜시겠습니까? 경고: 일단 켜면 끌 수 없으나, 비어있는 송신소에서 자체 해체하여 분해물로 만들거나 일반 상점에 판매할 수 있습니다.\n"
 "\t현재 모드: 비활성화됨(꺼짐)"
 
 #: src-en/data/events_special_storage.xml.append:6641
@@ -3664,10 +3543,8 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_BPS_SURVEYOR_ACTIVATE\"]/text"
 msgstr ""
 "확실합니까? 이렇게 하시겠습니까?\n"
-"\t[자원을 소비하여 원거리 탐사용 약탈 드론을 파견합니다. 드론은 무작위 "
-"무기와 보조장비를 찾아냅니다.\n"
-"\t함대 추격 1회 가속을 대가로 하나를 회수하거나, 소량의 자원을 환불받고 떠날 "
-"수 있습니다.]"
+"\t[자원을 소비하여 원거리 탐사용 약탈 드론을 파견합니다. 드론은 무작위 무기와 보조장비를 찾아냅니다.\n"
+"\t함대 추격 1회 가속을 대가로 하나를 회수하거나, 소량의 자원을 환불받고 떠날 수 있습니다.]"
 
 #: src-en/data/events_special_storage.xml.append:6740
 msgid ""
@@ -3678,12 +3555,10 @@ msgstr "예"
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_BPS_SURVEYOR_ACTIVATE\"]/choice[@req=\"RK_BPS_SURVEYOR\"]/event/text"
 msgstr ""
-"\"물어와!\" 손가락(혹은 이에 준하는 신체 부위)을 고이 모아 기도하며 두 특수 "
-"드론을 보냅니다.\n"
+"\"물어와!\" 손가락(혹은 이에 준하는 신체 부위)을 고이 모아 기도하며 두 특수 드론을 보냅니다.\n"
 "\t\t\t\t잠시 후, 드론들이 발견한 물품을 원격으로 보고해 옵니다.\n"
 "\t\t\t\t\n"
-"\t\t\t\t아무것도 회수하지 않기로 선택하면, 소모한 물자의 일부를 "
-"환불받습니다.\n"
+"\t\t\t\t아무것도 회수하지 않기로 선택하면, 소모한 물자의 일부를 환불받습니다.\n"
 "\t\t\t\t\n"
 "\t\t\t\t물품을 회수하기로 선택하면, 반군 함대가 1턴 더 추격해 옵니다."
 
@@ -3885,10 +3760,8 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL\"]/choice[@req=\"INTERNAL_RK_CHOKING_IS_FINE\""
 " and @lvl=\"1\"]/text"
 msgstr ""
-"RK 밤 \"질식 성애 유발 신경 매혹기\": 아군 선원이 받는 질식 피해가 0.75배로 "
-"줄어듭니다.\n"
-"\t\t질식 상태일 때 이동, 방해, 수리 및 전투 능력이 1.4배 향상됩니다. 질식 "
-"면역 선원에게는 영향을 주지 않습니다. [이미 설치됨]"
+"RK 밤 \"질식 성애 유발 신경 매혹기\": 아군 선원이 받는 질식 피해가 0.75배로 줄어듭니다.\n"
+"\t\t질식 상태일 때 이동, 방해, 수리 및 전투 능력이 1.4배 향상됩니다. 질식 면역 선원에게는 영향을 주지 않습니다. [이미 설치됨]"
 
 #: src-en/data/events_special_storage.xml.append:7119
 msgid ""
@@ -3913,11 +3786,8 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL\"]/choice[@req=\"INTERNAL_DJMOD_DEMICLONER\""
 " and @lvl=\"1\"]/text"
 msgstr ""
-"RK 펑크 \"의사 복제기\": 복제실이 없어도 사망하는 선원이 하위 형태(예: 인간 "
-"병사 = 기본 인간 등)로 부활합니다.\n"
-"\t\t\t하위 버전이 존재하지 않는 경우 모프로 변합니다. 모프가 사망하면 아무 "
-"일도 일어나지 않습니다. 이벤트로 인한 사망에는 적용되지 않습니다. [이미 "
-"설치됨]"
+"RK 펑크 \"의사 복제기\": 복제실이 없어도 사망하는 선원이 하위 형태(예: 인간 병사 = 기본 인간 등)로 부활합니다.\n"
+"\t\t\t하위 버전이 존재하지 않는 경우 모프로 변합니다. 모프가 사망하면 아무 일도 일어나지 않습니다. 이벤트로 인한 사망에는 적용되지 않습니다. [이미 설치됨]"
 
 #: src-en/data/events_special_storage.xml.append:7139
 msgid ""
@@ -3930,9 +3800,8 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL\"]/choice[@req=\"INTERNAL_DJMOD_MC_PARALYZER\""
 " and @lvl=\"1\"]/text"
 msgstr ""
-"RK 펑크 \"정신 냉각기\": 정신 지배에 걸린 경우, 당신의 선원은 전투, 시설 "
-"파괴, 순간이동 또는 능력을 사용할 수 없습니다. 양측 함선 모두에 적용됩니다. "
-"[이미 설치됨]"
+"RK 펑크 \"정신 냉각기\": 정신 지배에 걸린 경우, 당신의 선원은 전투, 시설 파괴, 순간이동 또는 능력을 사용할 수 없습니다. "
+"양측 함선 모두에 적용됩니다. [이미 설치됨]"
 
 #: src-en/data/events_special_storage.xml.append:7148
 msgid ""
@@ -3957,9 +3826,8 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL\"]/choice[@req=\"INTERNAL_RK_IN_FIRE_CREWBOOSTS\""
 " and @lvl=\"1\"]/text"
 msgstr ""
-"RK 스코치 \"헬리온 붕대\": 화재 속에서 선원의 이동 및 시스템 파괴 속도가 "
-"1.75배 증가하고, 전투 및 문 파괴 피해가 1.75배 증가합니다. 양측 함선 모두에 "
-"적용됩니다. [이미 설치됨]"
+"RK 스코치 \"헬리온 붕대\": 화재 속에서 선원의 이동 및 시스템 파괴 속도가 1.75배 증가하고, 전투 및 문 파괴 피해가 "
+"1.75배 증가합니다. 양측 함선 모두에 적용됩니다. [이미 설치됨]"
 
 #: src-en/data/events_special_storage.xml.append:7167
 msgid ""
@@ -3972,9 +3840,8 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL\"]/choice[@req=\"INTERNAL_DJMOD_MC_IMMUNE_FROM_FIRE\""
 " and @lvl=\"1\"]/text"
 msgstr ""
-"RK 스코치 \"정신 가열기\": 화재 속에서 선원이 정신 지배에 면역이 되며 "
-"치유되고, 기절 시간이 50% 단축되며, 인접한 방을 밝힙니다. 양측 함선 모두에 "
-"적용됩니다. [이미 설치됨]"
+"RK 스코치 \"정신 가열기\": 화재 속에서 선원이 정신 지배에 면역이 되며 치유되고, 기절 시간이 50% 단축되며, 인접한 방을 "
+"밝힙니다. 양측 함선 모두에 적용됩니다. [이미 설치됨]"
 
 #: src-en/data/events_special_storage.xml.append:7176
 msgid ""
@@ -3999,9 +3866,7 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL_INTERNAL_RK_CALIBRATOR\"]/choice[@req=\"DJMOD_HAS_RADIKAL_BAM_GEAR\""
 " and @lvl=\"0\"]/text"
-msgstr ""
-"이 업그레이드는 설치할 수 없습니다. 라디칼 밤(또는 BPS) 관련 무기/보조장비/"
-"선원/함선이 필요합니다."
+msgstr "이 업그레이드는 설치할 수 없습니다. 라디칼 밤(또는 BPS) 관련 무기/보조장비/선원/함선이 필요합니다."
 
 #: src-en/data/events_special_storage.xml.append:7244
 msgid ""
@@ -4032,8 +3897,7 @@ msgid ""
 msgstr ""
 "질식 성애 유발 신경 매혹기 업그레이드를 설치하려고 합니다.\n"
 "\t[효과: 아군 선원이 받는 질식 피해가 0.75배로 줄어듭니다.\n"
-"\t\t질식 상태일 때 이동, 방해, 수리 및 전투 능력이 1.4배 향상됩니다. 질식 "
-"면역 선원에게는 영향을 주지 않습니다.]"
+"\t\t질식 상태일 때 이동, 방해, 수리 및 전투 능력이 1.4배 향상됩니다. 질식 면역 선원에게는 영향을 주지 않습니다.]"
 
 #: src-en/data/events_special_storage.xml.append:7275
 msgid ""
@@ -4054,9 +3918,7 @@ msgstr "계속..."
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL_INTERNAL_RK_CHOKING_IS_FINE\"]/choice[@req=\"DJMOD_HAS_RADIKAL_BAM_GEAR\""
 " and @lvl=\"0\"]/text"
-msgstr ""
-"이 업그레이드는 설치할 수 없습니다. 라디칼 밤(또는 BPS) 관련 무기/보조장비/"
-"선원/함선이 필요합니다."
+msgstr "이 업그레이드는 설치할 수 없습니다. 라디칼 밤(또는 BPS) 관련 무기/보조장비/선원/함선이 필요합니다."
 
 #: src-en/data/events_special_storage.xml.append:7292
 msgid ""
@@ -4090,9 +3952,7 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL_INTERNAL_RK_BEAM_BALANCER\"]/choice[@req=\"DJMOD_HAS_RADIKAL_PUNK_GEAR\""
 " and @lvl=\"0\"]/text"
-msgstr ""
-"이 업그레이드는 설치할 수 없습니다. 라디칼 펑크(또는 BPS) 관련 무기/보조장비/"
-"선원/함선이 필요합니다."
+msgstr "이 업그레이드는 설치할 수 없습니다. 라디칼 펑크(또는 BPS) 관련 무기/보조장비/선원/함선이 필요합니다."
 
 #: src-en/data/events_special_storage.xml.append:7328
 msgid ""
@@ -4122,11 +3982,8 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL_INTERNAL_DJMOD_DEMICLONER\"]/text"
 msgstr ""
 "다음 업그레이드를 설치하는 중입니다: 의사 복제기.\n"
-"\t[효과: 어둠의 에너지가 주입된 배낭형 클론 배양실 시제품입니다. 진짜 클론 "
-"배양실이 없을 때 선원이 사망하면(이벤트 제외) 부활을 시도합니다.\n"
-"\t\t최선의 경우, 선원은 자신의 하위 버전(예: 병사 = 일반 인간 등)으로 "
-"부활합니다. 하위 버전이 존재하지 않는 경우 모프로 변합니다. 모프가 사망하면 "
-"아무 일도 일어나지 않습니다.]"
+"\t[효과: 어둠의 에너지가 주입된 배낭형 클론 배양실 시제품입니다. 진짜 클론 배양실이 없을 때 선원이 사망하면(이벤트 제외) 부활을 시도합니다.\n"
+"\t\t최선의 경우, 선원은 자신의 하위 버전(예: 병사 = 일반 인간 등)으로 부활합니다. 하위 버전이 존재하지 않는 경우 모프로 변합니다. 모프가 사망하면 아무 일도 일어나지 않습니다.]"
 
 #: src-en/data/events_special_storage.xml.append:7361
 msgid ""
@@ -4147,9 +4004,7 @@ msgstr "계속..."
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL_INTERNAL_DJMOD_DEMICLONER\"]/choice[@req=\"DJMOD_HAS_RADIKAL_PUNK_GEAR\""
 " and @lvl=\"0\"]/text"
-msgstr ""
-"이 업그레이드는 설치할 수 없습니다. 라디칼 펑크(또는 BPS) 관련 무기/보조장비/"
-"선원/함선이 필요합니다."
+msgstr "이 업그레이드는 설치할 수 없습니다. 라디칼 펑크(또는 BPS) 관련 무기/보조장비/선원/함선이 필요합니다."
 
 #: src-en/data/events_special_storage.xml.append:7378
 #, fuzzy
@@ -4180,16 +4035,13 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL_INTERNAL_DJMOD_MC_PARALYZER\"]/text"
 msgstr ""
 "정신 냉각기 업그레이드를 설치하려고 합니다.\n"
-"\t[효과: 정신 지배에 걸린 경우, 당신의 선원은 전투, 시설 파괴, 순간이동 또는 "
-"능력을 사용할 수 없습니다. 양측 함선 모두에 적용됩니다.]"
+"\t[효과: 정신 지배에 걸린 경우, 당신의 선원은 전투, 시설 파괴, 순간이동 또는 능력을 사용할 수 없습니다. 양측 함선 모두에 적용됩니다.]"
 
 #: src-en/data/events_special_storage.xml.append:7408
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL_INTERNAL_DJMOD_MC_PARALYZER\"]/choice[@req=\"DJMOD_HAS_RADIKAL_PUNK_GEAR\""
 " and @lvl=\"0\"]/text"
-msgstr ""
-"이 업그레이드는 설치할 수 없습니다. 라디칼 펑크(또는 BPS) 관련 무기/보조장비/"
-"선원/함선이 필요합니다."
+msgstr "이 업그레이드는 설치할 수 없습니다. 라디칼 펑크(또는 BPS) 관련 무기/보조장비/선원/함선이 필요합니다."
 
 #: src-en/data/events_special_storage.xml.append:7412
 #, fuzzy
@@ -4224,9 +4076,7 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL_INTERNAL_RK_EVASION_FROM_FIRE\"]/choice[@req=\"DJMOD_HAS_RADIKAL_SCORCH_GEAR\""
 " and @lvl=\"0\"]/text"
-msgstr ""
-"이 업그레이드는 설치할 수 없습니다. 라디칼 스코치(또는 BPS) 관련 무기/"
-"보조장비/선원/함선이 필요합니다."
+msgstr "이 업그레이드는 설치할 수 없습니다. 라디칼 스코치(또는 BPS) 관련 무기/보조장비/선원/함선이 필요합니다."
 
 #: src-en/data/events_special_storage.xml.append:7447
 msgid ""
@@ -4256,17 +4106,13 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL_INTERNAL_RK_IN_FIRE_CREWBOOSTS\"]/text"
 msgstr ""
 "헬리온 붕대 업그레이드를 설치하려고 합니다.\n"
-"\t[효과: 화염 속에서 아군 선원의 이동속도 및 시스템 파괴 속도가 1.75배 "
-"증가하고, 전투 및 문에 주는 피해가 1.75배 증가합니다. 양측 함선 모두에 "
-"적용됩니다.]"
+"\t[효과: 화염 속에서 아군 선원의 이동속도 및 시스템 파괴 속도가 1.75배 증가하고, 전투 및 문에 주는 피해가 1.75배 증가합니다. 양측 함선 모두에 적용됩니다.]"
 
 #: src-en/data/events_special_storage.xml.append:7478
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL_INTERNAL_RK_IN_FIRE_CREWBOOSTS\"]/choice[@req=\"DJMOD_HAS_RADIKAL_SCORCH_GEAR\""
 " and @lvl=\"0\"]/text"
-msgstr ""
-"이 업그레이드는 설치할 수 없습니다. 라디칼 스코치(또는 BPS) 관련 무기/"
-"보조장비/선원/함선이 필요합니다."
+msgstr "이 업그레이드는 설치할 수 없습니다. 라디칼 스코치(또는 BPS) 관련 무기/보조장비/선원/함선이 필요합니다."
 
 #: src-en/data/events_special_storage.xml.append:7482
 msgid ""
@@ -4296,16 +4142,13 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL_INTERNAL_DJMOD_MC_IMMUNE_FROM_FIRE\"]/text"
 msgstr ""
 "정신 가열기 업그레이드를 설치하려고 합니다.\n"
-"\t[효과: 화재 속에서 선원이 정신 지배에 면역이 되며 치유되고, 기절 시간이 "
-"50% 단축되며, 인접한 방을 밝힙니다. 양측 함선 모두에 적용됩니다.]"
+"\t[효과: 화재 속에서 선원이 정신 지배에 면역이 되며 치유되고, 기절 시간이 50% 단축되며, 인접한 방을 밝힙니다. 양측 함선 모두에 적용됩니다.]"
 
 #: src-en/data/events_special_storage.xml.append:7513
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL_INTERNAL_DJMOD_MC_IMMUNE_FROM_FIRE\"]/choice[@req=\"DJMOD_HAS_RADIKAL_SCORCH_GEAR\""
 " and @lvl=\"0\"]/text"
-msgstr ""
-"이 업그레이드는 설치할 수 없습니다. 라디칼 스코치(또는 BPS) 관련 무기/"
-"보조장비/선원/함선이 필요합니다."
+msgstr "이 업그레이드는 설치할 수 없습니다. 라디칼 스코치(또는 BPS) 관련 무기/보조장비/선원/함선이 필요합니다."
 
 #: src-en/data/events_special_storage.xml.append:7517
 msgid ""

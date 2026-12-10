@@ -3784,13 +3784,13 @@ msgstr "Choking F.I.N.E. [Not Installed]"
 msgid ""
 "data/events_special_storage.xml.append$//mod:findName[@name=\"STORAGE_CHECK_INVENTORY_UPGRADES\"]/mod-"
 "append:choice[6]/text"
-msgstr "Demicloners [Installed]"
+msgstr "Beam Destabilizer [Installed]"
 
 #: src-en/data/events_special_storage.xml.append:7027
 msgid ""
 "data/events_special_storage.xml.append$//mod:findName[@name=\"STORAGE_CHECK_INVENTORY_UPGRADES\"]/mod-"
 "append:choice[7]/text"
-msgstr "Demicloners [Not Installed]"
+msgstr "Beam Destabilizer [Not Installed]"
 
 #: src-en/data/events_special_storage.xml.append:7032
 msgid ""
@@ -3820,13 +3820,13 @@ msgstr "Mind Cooler [Not Installed]"
 msgid ""
 "data/events_special_storage.xml.append$//mod:findName[@name=\"STORAGE_CHECK_INVENTORY_UPGRADES\"]/mod-"
 "append:choice[12]/text"
-msgstr "Mind Heater [Installed]"
+msgstr "Beforeburner [Installed]"
 
 #: src-en/data/events_special_storage.xml.append:7055
 msgid ""
 "data/events_special_storage.xml.append$//mod:findName[@name=\"STORAGE_CHECK_INVENTORY_UPGRADES\"]/mod-"
 "append:choice[13]/text"
-msgstr "Mind Heater [Not Installed]"
+msgstr "Beforeburner [Not Installed]"
 
 #: src-en/data/events_special_storage.xml.append:7060
 msgid ""
@@ -3883,13 +3883,14 @@ msgid ""
 " and @lvl=\"1\"]/text"
 msgstr ""
 "RK Bam \"Choking F.I.N.E.\": Your crew take 0.75x suffocation damage.\n"
-"\t\tWhile suffocating, they move, sabotage, repair and fight 1.4x better. Does not affect suffocation immune crew. [ALREADY INSTALLED]"
+"\t\tWhile suffocating, they move, sabotage, repair and fight 1.4x better.\n"
+"\t\tDoes not affect suffocation immune crew. [ALREADY INSTALLED]"
 
 #: src-en/data/events_special_storage.xml.append:7119
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL\"]/choice[@req=\"INTERNAL_RK_CHOKING_IS_FINE\""
 " and @lvl=\"0\"]/text"
-msgstr "[RK Bam] Choking F.I.N.E. [Cost: 55~, 1}, 1|]"
+msgstr "[RK Bam] Choking F.I.N.E. [Cost: 45~, 1}, 1|]"
 
 #: src-en/data/events_special_storage.xml.append:7125
 msgid ""
@@ -3912,13 +3913,13 @@ msgid ""
 " and @lvl=\"1\"]/text"
 msgstr ""
 "RK Punk \"Demicloners\": With no Clonebay, your dying crew resurrect as a lesser version (Soldier = default Human, etc.)\n"
-"\t\t\tIf none exists, they become Morphs. When Morphs die, nothing happens. Does not work for event deaths. [ALREADY INSTALLED]"
+"\t\t\tIf none exists, they become Morphs. When Morphs die, nothing happens. Does not work in events or when affected by Madness. [ALREADY INSTALLED]"
 
 #: src-en/data/events_special_storage.xml.append:7139
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL\"]/choice[@req=\"INTERNAL_DJMOD_DEMICLONER\""
 " and @lvl=\"0\"]/text"
-msgstr "[RK Punk] Demicloners. [Cost: 35~, 2|]"
+msgstr "[RK Punk] Demicloners. [Cost: 33~, 1|]"
 
 #: src-en/data/events_special_storage.xml.append:7144
 msgid ""
@@ -3933,7 +3934,7 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL\"]/choice[@req=\"INTERNAL_DJMOD_MC_PARALYZER\""
 " and @lvl=\"0\"]/text"
-msgstr "[RK Punk] Mind Cooler. [Cost: 30~, 1|]"
+msgstr "[RK Punk] Mind Cooler. [Cost: 15~, 3|]"
 
 #: src-en/data/events_special_storage.xml.append:7154
 msgid ""
@@ -4058,7 +4059,7 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL_INTERNAL_RK_CHOKING_IS_FINE\"]/choice[@req=\"DJMOD_HAS_RADIKAL_BAM_GEAR\""
 " and @lvl=\"1\"]/text"
-msgstr "Perform the upgrade. [Cost: 55~, 1}, 1|]"
+msgstr "Perform the upgrade. [Cost: 45~, 1}, 1|]"
 
 #: src-en/data/events_special_storage.xml.append:7294
 msgid ""
@@ -4096,7 +4097,7 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL_INTERNAL_RK_BEAM_BALANCER\"]/choice[@req=\"DJMOD_HAS_RADIKAL_PUNK_GEAR\""
 " and @lvl=\"1\"]/text"
-msgstr "Perform the upgrade. [Cost: 35~, 2|]"
+msgstr "Perform the upgrade. [Cost: 35~, 2{, 2|]"
 
 #: src-en/data/events_special_storage.xml.append:7330
 msgid ""
@@ -4150,7 +4151,7 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL_INTERNAL_DJMOD_DEMICLONER\"]/choice[@req=\"DJMOD_HAS_RADIKAL_PUNK_GEAR\""
 " and @lvl=\"1\"]/text"
-msgstr "Perform the upgrade. [Cost: 30~, 1|]"
+msgstr "Perform the upgrade. [Cost: 33~, 1|]"
 
 #: src-en/data/events_special_storage.xml.append:7380
 msgid ""
@@ -4188,7 +4189,7 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL_INTERNAL_DJMOD_MC_PARALYZER\"]/choice[@req=\"DJMOD_HAS_RADIKAL_PUNK_GEAR\""
 " and @lvl=\"1\"]/text"
-msgstr "Perform the upgrade. [Cost: 45~, 1|]"
+msgstr "Perform the upgrade. [Cost: 15~, 3|]"
 
 #: src-en/data/events_special_storage.xml.append:7414
 msgid ""
@@ -4226,7 +4227,7 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL_INTERNAL_RK_EVASION_FROM_FIRE\"]/choice[@req=\"DJMOD_HAS_RADIKAL_SCORCH_GEAR\""
 " and @lvl=\"1\"]/text"
-msgstr "Perform the upgrade. [Cost: 55~, 1{, 1}]"
+msgstr "Perform the upgrade. [Cost: 20~, 3{, 2}]"
 
 #: src-en/data/events_special_storage.xml.append:7449
 msgid ""
