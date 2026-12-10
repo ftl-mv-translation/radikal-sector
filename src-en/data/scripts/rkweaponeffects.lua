@@ -304,14 +304,17 @@ end, 64) ]]
     end
 
     -- Chimney, Scorch weapon. Self-fire.
-    if weapon.blueprint and weapon.blueprint.name == "RK_OXY_FIREFILL_MISSILES" then
+    if weapon.blueprint and (weapon.blueprint.name == "RK_OXY_FIREFILL_MISSILES" 
+        or weapon.blueprint.name == "RK_OXY_FIREFILL_MISSILES_ELITE") then
+
         local roomId = shipManager.weaponSystem.roomId
         if roomId then
             shipManager:StartFire(roomId)
         end
     end
 
-    -- Gravespred beam.
+    -- Gravespred beam. NB: Beams with no hull damage have -1 Pierce in-game compared to their blueprint!
+    
     --[[ REF Lily's Beam Emporium:
 
     if weapon.blueprint and weapon.blueprint.name == "LILY_FOCUS_ION_PHASE" then

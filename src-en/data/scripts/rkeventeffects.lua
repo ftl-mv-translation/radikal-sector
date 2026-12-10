@@ -2,12 +2,19 @@
 script.on_game_event("RKS_UPGRADE_DRONES_BY_2", false, function()
 	Hyperspace.ships.player:GetSystem(4):UpgradeSystem(2)
 end)
+
 script.on_game_event("RKS_UPGRADE_ENGINES_BY_2", false, function()
 	Hyperspace.ships.player:GetSystem(1):UpgradeSystem(2)
 end)
+
 script.on_game_event("RKS_UPGRADE_SHIELDS_BY_2", false, function()
 	Hyperspace.ships.player:GetSystem(0):UpgradeSystem(2)
 end)
+script.on_game_event("RKS_UPGRADE_LI_ABLATIVE_BY_2", false, function()
+	local SYS_ABL = Hyperspace.ShipSystem.NameToSystemId("lily_ablative_armor")
+	Hyperspace.ships.player:GetSystem(SYS_ABL):UpgradeSystem(2)
+end)
+
 script.on_game_event("RKS_UPGRADE_WEAPONS_BY_2", false, function()
 	Hyperspace.ships.player:GetSystem(3):UpgradeSystem(2)
 end)

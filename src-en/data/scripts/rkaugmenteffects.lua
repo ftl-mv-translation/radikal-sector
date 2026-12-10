@@ -17,19 +17,35 @@ function Add_to_LaunchOrder(ev_name_loc)
 	end
 end ]]
 
+local function get_room_at_location(shipManager, location, includeWalls)
+    return Hyperspace.ShipGraph.GetShipInfo(shipManager.iShipId):GetSelectedRoom(location.x, location.y, includeWalls)
+end
 
 -- WORKS. NEVER TRUST LUA CALLS THAT SHOULD RETURN A VALUE! ALWAYS SAVE IN A LOCAL (int or whatever) INSTEAD!
 script.on_internal_event(Defines.InternalEvents.GET_DODGE_FACTOR, function(ship, value)
     
     if value == 0 then
-        --print('Boon S value 0')
+        --print('GDF is 0: not modifying.')
         return Defines.Chain.CONTINUE, value
     end
 
-    -- With addon Judge Boon Ultimate, all Evasion boons can stack! WORKS
+    --Beforeburner internal
+
     local tempEvasion = value
-    --print('GET_DODGE_FACTOR tempEvasion =' .. tempEvasion)
+    --print('GET_DODGE_FACTOR beforeburn tempEvasion =' .. tempEvasion)
+    if ship.ship.iShipId == 0 and ship:HasAugmentation("INTERNAL_RK_EVASION_FROM_FIRE") > 0 then
+        local enginesSystem = ship:GetSystem(1)
+        local enginesId = enginesSystem:GetRoomId()
+        local fireCount = ship:GetFireCount(enginesId)
+        
+        if fireCount > 0 then
+            -- print("EngineFire confirmed")
+            tempEvasion = tempEvasion + 10
+        end
+    end
     
+    -- JUDGE BOONS. With addon Judge Boon Ultimate, all Evasion boons can stack! WORKS
+
     local tempBoonCount = 0
 
     if ship:HasAugmentation("JUDGE_BOON_RK_SCORCH_EQUIPMENT") then

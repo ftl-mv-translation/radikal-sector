@@ -15,16 +15,16 @@
 	<threadUrl><![CDATA[ https://ftlmultiverse.boards.net/thread/214/mv-radikal-sector-equipment-ships ]]></threadUrl>
 	<!-- Your forum user name. -->
 	<author><![CDATA[ Dj0z ]]></author>
-	<version><![CDATA[ 6.29 ]]></version>
+	<version><![CDATA[ 6.35b ]]></version>
 	<description>
 <![CDATA[
 (Patching order:
 -Judge Blue Options above RK because it's already built-in
--Forgotten Races above RK to avoid populating their stores.)
+-ArsenalPlus Lite below RK to avoid duplicated crew bug.)
 Use the latest version of Hyperspace (v1.23.1 as of writing this)
 
 An add-on for FTL: Multiverse v5.5.1, which adds a secret sector, multiple spicy augments (multi-ramming, extensive fire effects, special hacking, repair, internal...), including upgrades and combos!
-Also features a few weapons and 9 ships (8 unlockable) with specific gimmicks, and judge boons.
+Also features a few weapons and 11 ships (10 unlockable) with specific gimmicks, and judge boons.
 The general theme is powerful but potentially dangerous (to you) experimental tech. More content coming soon!
 
 ****** CONTENT ******
@@ -71,10 +71,12 @@ Upgradable. Combo with Plasma Teleporter.
 Internal augments:
 -Calibrator: increases the accuracy and fire rate of all of your weapons!
 -Choking F.I.N.E.: mitigates suffocation and gives boosts while suffocating.
--Demicloners: provides a semblance of cloning when your crew dies without a Clonebay.
+-Beam Destabilizer: slows enemy beam charge more the more dangerous they are!
+-Demicloners: gives a semblance of cloning when your crew dies without a Clonebay.
 -Mind Cooler: immensely reduces the impact of having your crew mind controlled.
--Hellion Wraps: in fire, your crew is combat boosted!
--Mind Heater: in fire, makes your crew resist Mind Control and Stun, and also reveal adjacent rooms.
+-Beforeburner: you evade better when your Engines are on fire!
+-Hellion Wraps: in fire, your crew is combat boosted.
+-Mind Heater: in fire, your crew resists Mind Control and Stun, and reveals adjacent rooms!
 
 Efficient weapons:
 -'Bada' fissure beam can deal massive damage to large systems, or blow up ships!
@@ -88,10 +90,10 @@ Efficient weapons:
 -'Chimney' missile launcher starts strong fires and sustains them with oxygen!
 -'Hot Poker' fireblast beam can destroy enemy systems while spreading fire all around!
 -'Oxygen-Bomb' refills oxygen on any ship. Can detonate for a little damage and fire.
--'Rain of Fire' can eventually maintain full strength fires anywhere!
+-'Rain of Fire' can eventually maintain full strength fires on any enemy ship!
 -'BPS Letter' pinpoint can cause mayhem approved by all RadiKals.
 -'BPS Messenger' heavy laser combines the strengths of all 3 RK subfactions.
--'Decency' is a police laser with +damage against ships with RK weapons.
+-'Decency' is a police laser with +damage against ships with RK gear.
 -'Measure' is a police missile launcher with similar extra effects.
 
 Drones:
@@ -100,33 +102,34 @@ Drones:
 
 New crew:
 -Vexopaths are RK Bam modified Technopaths specialized in destruction.
+-Stab-holos have a cycle of death and resurrection to outlast the enemy.
 -Uptors are made out of Alpha Gouls to fit the fiery needs of the RK Scorch.
 -Unique crew!
 
 Player ships with unique gimmicks:
--Embark on a wild ride with the Rammer, boasting a superior locked version of the Shipvore Ram.
--The Punker plays around its massive reactor, particle accelerator, and special hacking.
--The Scorcher is outfitted with what you need to burn down enemies with blazing speed.
+-Embark on a wild ride with the Rammers, boasting a superior locked version of the Shipvore Ram.
+-The Punkers play around their massive reactor, particle accelerator, and special hacking.
+-The Scorchers are outfitted with what you need to burn down enemies with blazing speed.
 
 Plus a few secrets!
 
 
 ************ Changelog ******************
-CHANGELOG RadiKal Sector v6.29
+CHANGELOG RadiKal Sector v6.35b
 
 -Improved some texts.
 
 * Weapons
--Fixed bug where Punk Elite weapons could now spawn in normal Pirate stores. <credit: Mr. Do>
-
-* Drones
--New RK Punk "Shotphaser Drone"! Shoots 2 phase ions in a radius. Moves slowly.
+-New Scorch flak weapon "Emberspray"!
 
 * Sectors
--Sylvan RK store: fixed the discount on "Oxygen-Bomber" drone being different from the discount on the rest of the store.
+-First possible ARKSS encounter: Weapons minimum power reduced to 1 (was 2), Shields max power reduced to 5 (was 6). Event system damage no longer breaches.
+-Second possible ARKSS ship: Engines, Shields and Weapons maximum power reduced by 1.  Event system damage reduced to 1 (was 2).
+-Third possible ARKSS ship: Shields maximum power reduced by 1, Drones maximum power increased to 6 (was 5), droneparts reduced to 8 (was 12), Hull reduced to 20 (was 22). Event system damage reduced to 2 (was 3).
+-All ARKSS Police encounters: the strongest surprise combat help from having surrendered RK gear now happens starting at 2 pieces surrendered (was 3).
 
 * The RadiKal Sector
--General RK store: fixed "Drones" section's 3rd slot selling a non-existent drone for 0 scrap, instead of the Oxygen Bomber drone. <credit: Mr. Do>
+-Both Garages: scrap cost of the big improvement reduced by around 20%.
 
 
 Special thanks to (in no particular order) Gabriel Cooper, scalarmotion, Cgoober, TehNecr0, TheVaninator, Limrix, Sequestrator of Bases and Memes, Argentum, Wooden Bench Acolyte, Mr Do, Waffle, Cerebralcloud92, dirt block, aktoja, Harmony, Fajdek, Aleev, Zuggo, LoudMute, Arc, Lizzard, codyfun, Qaser7, bamalf, Dr. Nauter, Witherbottom, Chooseche, Eschaton, Pepper, Untitled, Pupi, vertaalfout, Dalvest, Alder, Kix, [Enchanter], Pedrosian96, Royal Slime, [yenlo]R4V3-0N, robinthedragon2, Ehtya (Laythe), Blizz/mr_easy_money, Skye[NikoMaster], Julk, Felipe, marcrusian, Abstrusity and other people who helped on the FTL:MV Discord, for streaming the mod, and valuable information on balance, modding, coding and art.

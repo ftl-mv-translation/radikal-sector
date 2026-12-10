@@ -212,6 +212,9 @@ NOTE: FIRE_IMMUNITY in fire_common.lua is really SHIP SYSTEM FIRE RESISTANCE PER
     <mod-append:script>data/scripts/rkeventeffects.lua</mod-append:script>
 	<mod-append:script>data/scripts/rkweaponeffects.lua</mod-append:script>
 	<mod-append:script>data/scripts/rk-shield-over-matter.lua</mod-append:script>
+	<mod-append:script>data/scripts/rk-beam-balancer.lua</mod-append:script>
+
+	<mod-append:script>data/scripts/rk_oldguard_comp.lua</mod-append:script>
 
     <!-- FUSION-INDEPENDENCE LINES (part 2/2) for custom fires by codyfun - MUST REMAIN AT THE BOTTOM of this block! -->
     <mod:findLike type="script" start="1" limit="1">
@@ -257,17 +260,18 @@ NOTE: FIRE_IMMUNITY in fire_common.lua is really SHIP SYSTEM FIRE RESISTANCE PER
 		<crewLimit>8</crewLimit>
 		<systemLimit>9</systemLimit>
 		<crew>
-			<rk_weaponlike room="5" name="Bomb-A"/>  	<!-- pilot -->
-			<rk_weaponlike room="2" name="Bomb-B"/>  	<!-- weapons -->
-			<rk_weaponlike room="6" name="Bomb-C"/>  	<!-- engines -->
-			<rk_weaponlike room="13" name="Bomb-D"/>  <!-- shields -->
+			<rk_weaponlike room="5" name="Bomb-AS5"/>  	<!-- pilot -->
+			<rk_weaponlike room="2" name="Bomb-Bee"/>  	<!-- weapons -->
+			<rk_weaponlike room="6" name="Bomb-Chik"/>  	<!-- engines -->
+			<rk_weaponlike room="13" name="Bomb-Dah"/>  <!-- shields -->
 		</crew>
 	</mod-append:customShip>
 
 
 	<!-- <mod-append:ship name="PLAYER_SHIP_DJMOD_PUNKER" b="true" c="false" secret="true"> -->
-	<mod-append:ship name="PLAYER_SHIP_DJMOD_PUNKER" a="true" b="true" c="false">
-	<splitVictoryAchievement>true</splitVictoryAchievement>
+	<mod-append:ship name="PLAYER_SHIP_DJMOD_PUNKER" a="true" b="true" c="true">
+	<!-- <splitVictoryAchievement>true</splitVictoryAchievement>		THAT'S FOR CREWSERS SHARING A SLOT -->
+
 	<!-- type is the unlock method 
 	(0 = beat flagship, 1 = reach sector, 2 = any victory, 3 = other ship unlocks, 4 = for event unlocks, 5 = other ship victories)
 	shipReq is the ship that you have to do it with to unlock it
@@ -292,6 +296,14 @@ NOTE: FIRE_IMMUNITY in fire_common.lua is really SHIP SYSTEM FIRE RESISTANCE PER
             <type>5</type>
             <victories>
 				<victory>PLAYER_SHIP_DJMOD_PUNKER</victory>
+			</victories>
+			<silent/>
+        </unlock>
+
+		<unlock variant="c" silent="false">
+            <type>5</type>
+            <victories>
+				<victory>PLAYER_SHIP_DJMOD_PUNKER_2</victory>
 			</victories>
 			<silent/>
         </unlock>
@@ -353,14 +365,38 @@ NOTE: FIRE_IMMUNITY in fire_common.lua is really SHIP SYSTEM FIRE RESISTANCE PER
 			<overrideCost coloumn="7">30</overrideCost>
 		</customReactor>
 	</mod-append:customShip>
+
+	<mod-append:customShip name="PLAYER_SHIP_DJMOD_PUNKER_3">
+		<hiddenAug>SHIP_RK</hiddenAug>
+		<hiddenAug>FOR_MULTIVERSE</hiddenAug>
+		<hiddenAug>IS_RK_PUNK_GEAR</hiddenAug>
+		<crewLimit>9</crewLimit>
+		<crew>
+			<rk_stable_hologram room="14" name="Trollski"/>  	<!-- hacking -->
+			<!-- <technomender room="16" name="TK-Rep"/> -->  							<!-- pilot -->
+			<technodirector room="16" name="TK-Dir"/>  							<!-- pilot -->
+			<technoatom room="4" name="TK-Kil"/>  	<!-- weapons -->
+			<!-- <technoavatar room="0" name="TK-Oto"/> -->						<!-- drones -->
+		</crew>
+		<systemLimit>10</systemLimit>
+
+		<customReactor maxLevel="35">
+			<overrideCost coloumn="1">12</overrideCost>
+			<overrideCost coloumn="2">15</overrideCost>
+			<overrideCost coloumn="3">18</overrideCost>
+			<overrideCost coloumn="4">21</overrideCost>
+			<overrideCost coloumn="5">24</overrideCost>
+			<overrideCost coloumn="6">27</overrideCost>
+			<overrideCost coloumn="7">30</overrideCost>
+		</customReactor>
+	</mod-append:customShip>
 	
 
 	<mod-append:ship name="PLAYER_SHIP_RK_SCORCHER" a="true" b="true" c="true" secret="true">
-	<splitVictoryAchievement>true</splitVictoryAchievement>
 		<unlock variant="a" silent="false">
             <type>5</type>
             <victories>
-				<victory>PLAYER_SHIP_DJMOD_PUNKER_2</victory>
+				<victory>PLAYER_SHIP_DJMOD_PUNKER_3</victory>
 			</victories>
 			<silent/>
         </unlock>
@@ -498,6 +534,42 @@ NOTE: FIRE_IMMUNITY in fire_common.lua is really SHIP SYSTEM FIRE RESISTANCE PER
 		<autoShipForce>true</autoShipForce>
 	</mod-append:customShip>
 
+
+	<mod-append:ship name="PLAYER_SHIP_RK_CREWSER_DEFROMORIUS" a="true" b="false" c="false" secret="true">
+		<splitVictoryAchievement>true</splitVictoryAchievement>
+		<splitUnlockQuestAchievement>true</splitUnlockQuestAchievement>
+		<unlock variant="a" silent="true">
+            <type>4</type>
+        </unlock>
+		<unlock variant="b" silent="true">
+            <type>4</type>
+        </unlock>
+		<unlock variant="c" silent="true">
+            <type>4</type>
+        </unlock>
+	</mod-append:ship>
+	<mod-append:customShip name="PLAYER_SHIP_RK_CREWSER_DEFROMORIUS">
+		<hiddenAug>SHIP_RK</hiddenAug>
+		<hiddenAug>FOR_MULTIVERSE</hiddenAug>
+		<hiddenAug>IS_RK_PUNK_GEAR</hiddenAug>
+		<crewLimit>7</crewLimit>
+		<crew>
+			<unique_rk_defromorius room="0" name="Defromorius"/>  	<!-- pilot -->
+			<rk_stable_hologram room="10" name="Zoe"/> 					<!-- mind -->
+			<human_legion_pyro room="1"/>  					<!-- TP -->
+		</crew>
+		<systemLimit>11</systemLimit>
+
+		<customReactor maxLevel="35">
+			<overrideCost coloumn="1">12</overrideCost>
+			<overrideCost coloumn="2">15</overrideCost>
+			<overrideCost coloumn="3">18</overrideCost>
+			<overrideCost coloumn="4">21</overrideCost>
+			<overrideCost coloumn="5">24</overrideCost>
+			<overrideCost coloumn="6">27</overrideCost>
+			<overrideCost coloumn="7">30</overrideCost>
+		</customReactor>
+	</mod-append:customShip>
 
 	<!-- 
 	\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
@@ -851,7 +923,7 @@ NOTE: FIRE_IMMUNITY in fire_common.lua is really SHIP SYSTEM FIRE RESISTANCE PER
 	<mod:findLike type="shipIcons">
 		<mod-append:shipIcon>
 			<name>rk_icon_crew_are_bombs</name>
-			<tooltip>CHARGED BELTS:
+			<tooltip>RK CHARGED BELTS:
 			This ship's crew have [style[color:ff3377]]10% reduced HP[[/style]] and explode when they die, causing a fire and dealing damage to the room and ship they're in, with extra damage in systemless rooms. [style[color:ff3377]]Has friendly fire.[[/style]]
 			Stacks upon already existing death effects</tooltip>
 		</mod-append:shipIcon>
@@ -864,24 +936,25 @@ NOTE: FIRE_IMMUNITY in fire_common.lua is really SHIP SYSTEM FIRE RESISTANCE PER
 		</mod-append:shipIcon>
 		<mod-append:shipIcon>
 			<name>rk_icon_persistence_shield</name>
-			<tooltip>PERSISTENCE SHIELD:
+			<tooltip>RK PERSISTENCE SHIELD:
 			This enemy is protected by an Energy Shield. Hacking, Mind Control, Teleportation, Boarding Drones, and all hull-damaging or ion weapons will all be blocked until disabled.
 			This specific shield also increased shield recharge rate, and the enemy is capable of regenerating their Energy Shield once!</tooltip>
 		</mod-append:shipIcon>
 		<mod-append:shipIcon>
 			<name>rk_icon_rk_bam_divine_armor</name>
-			<tooltip>THICKER HULL:
+			<tooltip>RK THICKER HULL:
 			[style[color:ff3377]]Reduces this ship's weapon charge speed by 5%.[[/style]]
-			Impacts on this ship that deal 1 damage have a 40% chance to be negated, and all other damage is reduced by 1.</tooltip>
+			Impacts on this ship that deal 1 damage have a 40% chance to be negated, and all other damage is reduced by 1.
+			Prevents all self-damage from Heavy Popper weapons.</tooltip>
 		</mod-append:shipIcon>
 		<mod-append:shipIcon>
 			<name>icon_rk_calibrator</name>
-			<tooltip>CALIBRATOR:
+			<tooltip>RK CALIBRATOR:
 			This ship's weapons have +10% accuracy and 4% increased fire rate.</tooltip>
 		</mod-append:shipIcon>
 		<mod-append:shipIcon>
 			<name>rk_icon_choking_is_fine</name>
-			<tooltip>CHOKING F.I.N.E.:
+			<tooltip>RK CHOKING F.I.N.E.:
 			This ship's crew take 0.75x suffocation damage.
 			While suffocating, they move, sabotage, repair and fight 1.4x better.
 			Does not affect suffocation immune crew.</tooltip>
@@ -891,13 +964,13 @@ NOTE: FIRE_IMMUNITY in fire_common.lua is really SHIP SYSTEM FIRE RESISTANCE PER
 	<mod:findLike type="shipIcons">
 		<mod-append:shipIcon>
 			<name>rk_icon_arrogance_shield</name>
-			<tooltip>ARROGANCE SHIELD:
+			<tooltip>RK ARROGANCE SHIELD:
 			This enemy is protected by an Energy Shield. Hacking, Mind Control, Teleportation, Boarding Drones, and all hull-damaging or ion weapons will all be blocked until disabled.
 			This specific shield also makes shield recharge and weapon charge worse, but heals friendly drones and damages enemy drones.</tooltip>
 		</mod-append:shipIcon>
 		<mod-append:shipIcon>
 			<name>icon_rk_dread_deck</name>
-			<tooltip>DREAD DECK:
+			<tooltip>RK DREAD DECK:
 			Enemies invading this ship take 1.7x damage from everything.
 			This ship's crew have 2.5x healing from most sources, 2x cloning speed, and lose no skills from cloning.
 			[style[color:ff3377]]WARNING: All crew in the same room as any of this ship's crew has 0.5x healing (does not stack) and cannot be cloned![[/style]] [This debuff is purple smoke]
@@ -905,25 +978,30 @@ NOTE: FIRE_IMMUNITY in fire_common.lua is really SHIP SYSTEM FIRE RESISTANCE PER
 		</mod-append:shipIcon>
 		<mod-append:shipIcon>
 			<name>rk_icon_punk_harmony</name>
-			<tooltip>PUNK HARMONY:
+			<tooltip>RK PUNK HARMONY:
 			This ship's Engis are more resistant and immune to Mind Control.
 			They're also exponentially better at repairs, faster and stronger for each active level of Hacking and Mind Control on their ship!
 		</tooltip>
 		</mod-append:shipIcon>
 		<mod-append:shipIcon>
 			<name>rk_icon_super_defenders</name>
-			<tooltip>DEFENSE KITS:
+			<tooltip>RK DEFENSE KITS:
 			On their ship, this ship's crew resist combat damage, repair and move faster, and heal over time if they are idle (and not manning).</tooltip>
 		</mod-append:shipIcon>
 		<mod-append:shipIcon>
+			<name>rk_icon_beam_balancer</name>
+			<tooltip>RK BEAM DESTABILIZER:
+			On enemies of this ship, beam and pinpoint weapons (and artilleries) charge 2.5 seconds slower for each Shield Piercing they have, and 1.5 second slower for each Hull Damage they can do (up to +10 seconds).</tooltip>
+		</mod-append:shipIcon>
+		<mod-append:shipIcon>
 			<name>rk_icon_demicloner</name>
-			<tooltip>DEMICLONERS:
-			Dark energies try to resurrect this ship's crew if they die (not in events) without a real Clonebay.
+			<tooltip>RK DEMICLONERS:
+			Dark energies try to resurrect this ship's crew if they die without a Clonebay (not in events, or when affected by Madness).
 			At best, they become their own lesser version (Soldier = default Human, etc.) If no lesser version exists, they become Morphs. When Morphs die, nothing happens.</tooltip>
 		</mod-append:shipIcon>
 		<mod-append:shipIcon>
 			<name>rk_icon_mind_cooler</name>
-			<tooltip>MIND COOLER:
+			<tooltip>RK MIND COOLER:
 			When under the effects of Mind Control, this ship's crew cannot fight, sabotage, use abilities, or teleport away. Works on both ships.</tooltip>
 		</mod-append:shipIcon>
 	</mod:findLike>
@@ -931,48 +1009,48 @@ NOTE: FIRE_IMMUNITY in fire_common.lua is really SHIP SYSTEM FIRE RESISTANCE PER
     <mod:findLike type="shipIcons">
 		<mod-append:shipIcon>
 			<name>rk_icon_plasma_teleporter</name>
-			<tooltip>PLASMA TELEPORTER:
+			<tooltip>RK PLASMA TELEPORTER:
 			This ship can instantly set its enemy on fire when a fight starts!</tooltip>
 		</mod-append:shipIcon>
 		<mod-append:shipIcon>
 			<name>rk_icon_scorch_preigniter</name>
-			<tooltip>SCORCH PRE-IGNITER:
+			<tooltip>RK SCORCH PRE-IGNITER:
 			This ship's weapons are made immediately available after an FTL jump but they light a fire in the Weapons room every time they shoot a projectile or beam!</tooltip>
 		</mod-append:shipIcon>
 		<mod-append:shipIcon>
 			<name>rk_icon_scorch_self1</name>
-			<tooltip>SCORCHED EARTH:
+			<tooltip>RK SCORCHED EARTH:
 			This ship's crew resists fire, and heals while extinguishing.</tooltip>
 		</mod-append:shipIcon>
 		<mod-append:shipIcon>
 			<name>rk_icon_scorch_self2</name>
-			<tooltip>BLAZING EARTH:
+			<tooltip>RK BLAZING EARTH:
 			This ship's crew resists fire, is boosted in it and generates O2 in fire, and heals while extinguishing.</tooltip>
 		</mod-append:shipIcon>
 		<mod-append:shipIcon>
 			<name>rk_icon_scorch_self3</name>
-			<tooltip>ERUPTING EARTH:
+			<tooltip>RK ERUPTING EARTH:
 			This ship's crew resists fire, is boosted in it and generates much O2 in fire, and heals while extinguishing.</tooltip>
 		</mod-append:shipIcon>
 		<mod-append:shipIcon>
 			<name>rk_icon_enemies_can_burn</name>
-			<tooltip>FLAMMABILIZER-I:
+			<tooltip>RK FLAMMABILIZER-I:
 			Your crew's fire immunity, resistance or direct healing from fire (not extinguishing) are removed! Your crew also move slower in fire, even more for each active level of Life Support (O2) on this ship!</tooltip>
 		</mod-append:shipIcon>
 		<mod-append:shipIcon>
 			<name>rk_icon_enemies_burn_more</name>
-			<tooltip>FLAMMABILIZER-D:
+			<tooltip>RK FLAMMABILIZER-D:
 			Your crew takes more fire damage and move slower in fire. These effects are stronger for each active level of Life Support (O2) on this ship!</tooltip>
 		</mod-append:shipIcon>
 		<mod-append:shipIcon>
 			<name>rk_icon_weapons_on_fire</name>
-			<tooltip>WEAPONS ON FIRE:
+			<tooltip>RK WEAPONS ON FIRE:
 			The fire rate of this ship's Weapons and Artilleries is improved by 25%. It gains an extra 1% fire rate every time they shoot a projectile or beam (up to 10%), but at the same time there's a 10% chance to light a fire in the Weapon Control and any Artillery rooms.
 			COMBO: Scorch Preigniter increases max extra bonus to 20%.</tooltip>
 		</mod-append:shipIcon>
 		<mod-append:shipIcon>
 			<name>rk_icon_hellion_wraps</name>
-			<tooltip>HELLION WRAPS:
+			<tooltip>RK HELLION WRAPS:
 			In fire, this ship's crew have 1.75x movement and sabotage speed, and deal 1.75x combat and door damage, on both ships.</tooltip>
 		</mod-append:shipIcon>
 	</mod:findLike>
@@ -995,6 +1073,19 @@ NOTE: FIRE_IMMUNITY in fire_common.lua is really SHIP SYSTEM FIRE RESISTANCE PER
 
         <mod-append:empty/>
         <mod-append:ship>PLAYER_SHIP_DJMOD_SCORCH</mod-append:ship>
+		<!-- 10 slots done, next page -->
+		<mod-append:ship>PLAYER_SHIP_RK_CREWSER_DEFROMORIUS</mod-append:ship>
+        <mod-append:empty/>
+        <mod-append:empty/>
+        <mod-append:empty/>
+		
+        <mod-append:empty/>
+        <mod-append:empty/>
+        <mod-append:empty/>
+        <mod-append:empty/>
+		
+        <mod-append:empty/>
+        <mod-append:empty/>
     </mod:findLike>
 </mod:findLike>
 
@@ -1116,6 +1207,7 @@ JUDGE STUFF (NON-APPEND)
 	<!-- Outside RKS Anti-RK police. -->
 	<mod-append:variable name="rk_a_outside_police_intro_done" op="set" val="0"/>
 	<mod-append:variable name="rk_a_outside_police_surrendered_gear" op="set" val="0"/>
+	<mod-append:variable name="rk_hard_discount_purchase" op="set" val="0"/>
 
 	<!-- Prevent return to sector to avoid crash. -->
 	<mod-append:variable name="visited_radikal_sector" op="set" val="0"/>
@@ -1164,6 +1256,8 @@ JUDGE STUFF (NON-APPEND)
 	<mod-append:variable name="rks_hideout_recruit_used" op="set" val="0"/>
 	<mod-append:metaVariable name="rks_hideout_getweapon" op="set" val="0"/>
 	<mod-append:variable name="rks_hideout_getweapon_used" op="set" val="0"/>
+	<mod-append:metaVariable name="rks_hideout_getaugment" op="set" val="0"/>
+	<mod-append:variable name="rks_hideout_getaugment_used" op="set" val="0"/>
 
 	<!-- SFX progress -->
 	<!-- REF: Darkest Desire v4.1.4 for MV v5.5.1:
@@ -1509,8 +1603,12 @@ JUDGE STUFF (NON-APPEND)
 		<mod-append:name>DD_INTERNAL_AUGMENT1</mod-append:name> -->
 		<mod-append:name>INTERNAL_RK_CALIBRATOR</mod-append:name>
 		<mod-append:name>INTERNAL_RK_CHOKING_IS_FINE</mod-append:name>
+
+		<mod-append:name>INTERNAL_RK_BEAM_BALANCER</mod-append:name>
 		<mod-append:name>INTERNAL_DJMOD_DEMICLONER</mod-append:name>
 		<mod-append:name>INTERNAL_DJMOD_MC_PARALYZER</mod-append:name>
+		
+		<mod-append:name>INTERNAL_RK_EVASION_FROM_FIRE</mod-append:name>
 		<mod-append:name>INTERNAL_RK_IN_FIRE_CREWBOOSTS</mod-append:name>
 		<mod-append:name>INTERNAL_DJMOD_MC_IMMUNE_FROM_FIRE</mod-append:name>
 	</mod:findName>
@@ -2199,6 +2297,379 @@ JUDGE STUFF (NON-APPEND)
 	===================================================================================================
 	-->
 
+	<!-- based on Zoltan Osmian Hologram, eldritch_thing, and Hektar Employee/Billy
+	<race name="zoltan_osmian_hologram">
+		<lowHealthThreshold>-1</lowHealthThreshold>
+		<noWarning>true</noWarning>
+		<maxHealth>50</maxHealth>
+		<canBurn>false</canBurn>
+		<canSuffocate>false</canSuffocate>
+		<stunMultiplier>0</stunMultiplier>
+		<resistsMindControl>true</resistsMindControl>
+		<canPhaseThroughDoors>true</canPhaseThroughDoors>
+		<bonusPower>1</bonusPower>
+		<healSpeed>0</healSpeed>
+		<noClone>true</noClone>
+		<noSlot>true</noSlot>
+		<defaultSkillLevel>2</defaultSkillLevel>
+		<deathSounds>
+			<deathSound>energyDeath</deathSound>
+		</deathSounds>
+		<powerEffect>
+			<cooldown>0.001</cooldown>
+			<jumpCooldown>full</jumpCooldown>
+			<buttonText>EXPIRATION</buttonText>
+			<tooltip>You shouldn't see this! Unpause the game to make it go away.</tooltip>
+			<cooldownColor r="58" g="241" b="183"/>
+			<activateWhenReady>true</activateWhenReady>
+			<temporaryEffect>
+				<duration>25</duration>
+				<cooldownColor r="172" g="249" b="225"/>
+				<powerSounds>
+					<powerSound>shieldsDown</powerSound>
+				</powerSounds>
+			</temporaryEffect>
+		</powerEffect>
+	</race> 
+	
+	<race name="eldritch_thing">
+		<lowHealthThreshold>-1</lowHealthThreshold>
+		<noWarning>true</noWarning>
+		<maxHealth>125</maxHealth>
+		<damageMultiplier>1.25</damageMultiplier>
+		<moveSpeedMultiplier>0.5</moveSpeedMultiplier>
+		<noClone>true</noClone>
+		<animBase>rock</animBase>
+		<repairSounds animSoundFrame="5">
+			<repairSound>rockThud1</repairSound>
+			<repairSound>rockThud2</repairSound>
+			<repairSound>rockThud3</repairSound>
+		  </repairSounds>
+		<passiveStatBoosts>
+			<statBoost name="noSlot">
+				<boostType>SET</boostType>
+				<value>true</value>
+				<shipTarget>ENEMY_SHIP</shipTarget>
+				<crewTarget>SELF</crewTarget>
+			</statBoost>
+			<statBoost name="deathEffect">
+				<boostType>SET</boostType>
+				<deathEffect>
+					<spawnCrew>
+						<race>eldritch_thing</race>
+						<name>Thing</name>
+						<number>2</number>
+					</spawnCrew>
+				</deathEffect>
+				<shipTarget>ALL</shipTarget>
+                <crewTarget>SELF</crewTarget>
+				<droneTarget>ALL</droneTarget>
+				<extraConditions type="and">
+					<burning>false</burning>
+					<stunned>false</stunned>
+					<mindControlled>false</mindControlled>
+				</extraConditions>
+			</statBoost>
+			<statBoost name="maxHealth">
+				<boostType>FLAT</boostType>
+				<amount>50</amount>
+				<shipTarget>ALL</shipTarget>
+				<crewTarget>ALLIED</crewTarget>
+				<priority>0</priority>
+				<whiteList>
+					<eldritch_cat/>
+				</whiteList>
+			</statBoost>
+		</passiveStatBoosts>
+	</race> 
+	 
+	<race name="slug_hektar">
+		<detectsLifeforms>true</detectsLifeforms>
+		<isTelepathic>true</isTelepathic>
+		<resistsMindControl>true</resistsMindControl>
+		<animBase>slug</animBase>
+		<powerEffect>
+			<cooldown>1</cooldown>
+			<powerSounds>
+				<powerSound>hektarOpen</powerSound>
+			</powerSounds>
+			<req>
+				<maxHealth>20</maxHealth>
+			</req>
+			<jumpCooldown>continue</jumpCooldown>
+			<buttonText>HIDE</buttonText>
+			<tooltip>Auto: Hides in the box when at low health.</tooltip>
+			<cooldownColor r="168" g="157" b="80"/>
+			<activateWhenReady>true</activateWhenReady>
+			<transformRace>slug_hektar_box</transformRace>
+		</powerEffect>
+	</race>
+	<race name="slug_hektar_box">
+		<detectsLifeforms>true</detectsLifeforms>
+		<isTelepathic>true</isTelepathic>
+		<resistsMindControl>true</resistsMindControl>
+		<canFight>false</canFight>
+		<canMan>false</canMan>
+		<canRepair>false</canRepair>
+		<canSabotage>false</canSabotage>
+		<moveSpeedMultiplier>0.5</moveSpeedMultiplier>
+		<damageTakenMultiplier>0.1</damageTakenMultiplier>
+		<fireDamageMultiplier>0.5</fireDamageMultiplier>
+		<animBase>slug</animBase>
+		<powerEffect>
+			<cooldown>1</cooldown>
+			<powerSounds>
+				<powerSound>hektarExit</powerSound>
+			</powerSounds>
+			<req>
+				<minHealth>50</minHealth>
+			</req>
+			<jumpCooldown>continue</jumpCooldown>
+			<buttonText>HIDE</buttonText>
+			<tooltip>Auto: Hides in the box when at low health.</tooltip>
+			<cooldownColor r="168" g="157" b="80"/>
+			<activateWhenReady>true</activateWhenReady>
+			<transformRace>slug_hektar</transformRace>
+		</powerEffect>
+	</race> -->
+	<mod-append:race name="rk_stable_hologram">
+		<lowHealthThreshold>-1</lowHealthThreshold>
+		<noWarning>true</noWarning>
+		<maxHealth>75</maxHealth>
+		<suffocationModifier>0.42</suffocationModifier>
+		<fireDamageMultiplier>0.42</fireDamageMultiplier>
+
+		<canPhaseThroughDoors>true</canPhaseThroughDoors>
+		<bonusPower>1</bonusPower>
+		<healSpeed>0</healSpeed>
+		<noClone>true</noClone>
+		<defaultSkillLevel>2</defaultSkillLevel>
+		<deathSounds>
+			<deathSound>energyDeath</deathSound>
+		</deathSounds>
+
+		<!-- "stat boosts can be used to boost (or just generally modify) a given stat, 
+		but also you can use stat boosts to apply other stat boosts to crew 
+		(therefore buffing everyone except the recipient) by using "statBoost" for the statBoost name" 
+		IN PRACTICE: elites self-buffing via whitelist of themselves, through enemies. -->
+
+		<!-- REF: spider_venom's active ability.
+		<powerEffect>
+			<cooldown>15</cooldown>
+			<jumpCooldown>reset</jumpCooldown>
+			<powerSounds>
+				<powerSound>queenRoar</powerSound>
+			</powerSounds>
+			<buttonText>VENOM</buttonText>
+			<tooltip>[COOLDOWN:15s]
+				Inflicts a deadly venomous attack on all other enemy crew in the room, making them take damage at a rate of 3hp/s for 40 seconds.</tooltip>
+			<cooldownColor r="255" g="0" b="44"/>
+			<powerCharges>1</powerCharges>
+			<statBoosts>
+				<statBoost name="trueHealAmount">
+					<boostType>FLAT</boostType>
+					<amount>-3</amount>
+					<shipTarget>CURRENT_ROOM</shipTarget>
+					<crewTarget>ENEMIES</crewTarget>
+					<affectsSelf>false</affectsSelf>
+					<priority>-100</priority>
+					<duration>40</duration>
+					<boostAnim>blood_effect</boostAnim>
+				</statBoost>
+			</statBoosts>
+		</powerEffect> -->
+		<powerEffect>
+			<cooldown>15</cooldown>
+			<jumpCooldown>full</jumpCooldown>
+			<disabledCooldown>pause</disabledCooldown>
+			<initialCooldownFraction>1</initialCooldownFraction>
+			<onDeath>continue</onDeath> 
+
+			<powerSounds>
+				<powerSound>hlPortal</powerSound>
+				<!-- <powerSound>gm_hahe</powerSound> -->
+			</powerSounds>
+			<jumpCooldown>full</jumpCooldown>
+			<buttonText>REGRET</buttonText>
+			<tooltip>[COOLDOWN:20s  DURATION:5s]
+				Inflicts Madness on [style[color:ff3377]]everyone[[/style]] in the room. Enemies targeting this crew also lose 6 HP/second (non stacking)</tooltip>
+			<cooldownColor r="200" g="67" b="96"/>
+			
+			<req type="enemy">
+				<enemyInRoom/>
+			</req>
+			<activateWhenReady enemiesOnly="true">true</activateWhenReady>
+
+			<statBoosts>
+				<statBoost name="silenced">
+					<boostType>SET</boostType>
+					<value>true</value>
+					<shipTarget>CURRENT_ROOM</shipTarget>
+					<crewTarget>ALL</crewTarget>
+					<affectsSelf>true</affectsSelf>
+
+					<duration>5</duration>
+					<maxStacks>1</maxStacks>
+					<jumpClear>true</jumpClear>
+					<blackList load="LIST_CREW_MADNESS_IMMUNE"/>
+					<boostAnim>madness</boostAnim>
+				</statBoost>
+				
+				<statBoost name="trueHealAmount">
+					<boostType>FLAT</boostType>
+					<amount>-6</amount>
+					<shipTarget>CURRENT_ROOM</shipTarget>
+					<!-- <shipTarget>TARGETS_ME</shipTarget> -->
+					<crewTarget>ENEMIES</crewTarget>
+					
+					<priority>-900</priority>
+					
+					<duration>5</duration>
+					<!-- <maxStacks>1</maxStacks> -->
+					<jumpClear>true</jumpClear>
+					
+					<boostAnim>rk_generic_dot</boostAnim>
+				</statBoost>
+			</statBoosts>
+			<!-- <temporaryEffect>
+				<duration>10</duration>
+				<cooldownColor r="194" g="125" b="187"/>
+
+				<statBoosts>
+					
+					<statBoost name="silenced">
+						<boostType>SET</boostType>
+						<value>true</value>
+						<shipTarget>CURRENT_ROOM</shipTarget>
+						<crewTarget>ALL</crewTarget>
+						<affectsSelf>true</affectsSelf>
+
+						<duration>10</duration>
+						<jumpClear>true</jumpClear>
+						<blackList load="LIST_CREW_MADNESS_IMMUNE"/>
+						<boostAnim>madness</boostAnim>
+					</statBoost>
+
+					
+					<statBoost name="statBoost">
+						<boostType>SET</boostType>
+						<value>true</value>
+						<shipTarget>CURRENT_ROOM</shipTarget>
+						<crewTarget>ALL</crewTarget>
+						<affectsSelf>true</affectsSelf>
+
+						<duration>10</duration>
+						<jumpClear>true</jumpClear>
+						<blackList load="LIST_CREW_MADNESS_IMMUNE"/>
+						<boostAnim>madness</boostAnim>
+					</statBoost>
+					
+					<statBoost name="trueHealAmount">
+						<boostType>FLAT</boostType>
+						<amount>-6</amount>
+						<shipTarget>CURRENT_ROOM</shipTarget>
+						<crewTarget>ENEMIES</crewTarget>
+						
+						<priority>-900</priority>
+						
+						<duration>20</duration>
+						<jumpClear>true</jumpClear>
+						
+						<boostAnim>bio_poison</boostAnim>
+					</statBoost>
+
+					<statBoost name="trueHealAmount">
+						<boostType>FLAT</boostType>
+						<amount>-6</amount>
+						<shipTarget>TARGETS_ME</shipTarget>
+						<crewTarget>CURRENT_ENEMIES</crewTarget>
+						
+						<duration>20</duration>
+						<jumpClear>true</jumpClear>
+
+						<boostAnim>bio_poison</boostAnim>
+					</statBoost>
+					<statBoost name="trueHealAmount">
+						<boostType>FLAT</boostType>
+						<amount>-6</amount>
+						<shipTarget>TARGETS_ME</shipTarget>
+						<crewTarget>CURRENT_ENEMIES</crewTarget>
+						<droneTarget>DRONES</droneTarget>
+						<jumpClear>true</jumpClear>
+						<maxStacks>1</maxStacks>
+						<boostAnim>bio_poison</boostAnim>
+					</statBoost>
+				</statBoosts>
+			</temporaryEffect> -->
+		</powerEffect>
+		
+		<passiveStatBoosts>
+			<statBoost name="deathEffect">
+				<boostType>ADD</boostType>
+				<deathEffect>
+					<spawnCrew>
+						<race>rk_stable_hologram_reviving</race>
+						<number>1</number>
+					</spawnCrew>
+				</deathEffect>
+				<shipTarget>ALL</shipTarget>
+                <crewTarget>SELF</crewTarget>
+				<droneTarget>ALL</droneTarget>
+				<extraConditions type="and">
+					<stunned>false</stunned>
+					<mindControlled>false</mindControlled>
+				</extraConditions>
+			</statBoost>
+		</passiveStatBoosts>
+	</mod-append:race>
+	<mod-append:race name="rk_stable_hologram_reviving">
+		<lowHealthThreshold>-1</lowHealthThreshold>
+		<!-- <noWarning>true</noWarning> -->
+		<maxHealth>75</maxHealth>
+		<suffocationModifier>0.42</suffocationModifier>
+		<fireDamageMultiplier>0.42</fireDamageMultiplier>
+		<moveSpeedMultiplier>0.65</moveSpeedMultiplier>
+
+		<canPhaseThroughDoors>true</canPhaseThroughDoors>
+		<healSpeed>0</healSpeed>
+		<noClone>true</noClone>
+		 
+		<canFight>false</canFight>
+		<canSabotage>false</canSabotage>
+		<canMan>false</canMan>
+		<canRepair>false</canRepair>
+
+		<deathSounds>
+			<deathSound>energyDeath</deathSound>
+		</deathSounds>
+
+		<powerEffect>
+			<activateWhenReady>true</activateWhenReady>
+			<jumpCooldown>continue</jumpCooldown>
+			<disabledCooldown>pause</disabledCooldown>
+			<initialCooldownFraction>0</initialCooldownFraction>
+			<onDeath>cancel</onDeath>
+			<cooldown>13</cooldown>
+
+			<hideButton>true</hideButton>
+			<buttonText>REMAKE</buttonText>
+			<tooltip>Auto: Remaking itself after death. Will deal 1 hull damage.</tooltip>
+			<cooldownColor r="172" g="210" b="112"/>
+			<friendlyFire>true</friendlyFire>
+			<shipFriendlyFire>true</shipFriendlyFire>
+			<damage>1</damage>
+			<sysDamage>-1</sysDamage>
+			<persDamage>-1</persDamage>
+
+			<powerEffectSounds enemy="true">
+				<powerSound>decloak</powerSound>
+			</powerEffectSounds>
+			
+			<transformRace healthFraction="1.0">rk_stable_hologram</transformRace>
+		</powerEffect>
+	</mod-append:race>
+
+
 	<!-- Unique. Based on MV v5.5.1 blobrock aka "Morph imitating a Rockman":
 	<race name="blobrock">
 		<maxHealth>131</maxHealth>
@@ -2290,12 +2761,11 @@ JUDGE STUFF (NON-APPEND)
 			</powerSounds>
 			<buttonText>DECUBITUS</buttonText>
 			<tooltip>[COOLDOWN:10s  DURATION:10s]
-				Allied crew in the same ship including Defromorius take 0.7x damage from everything, and deal 1.5x damage.
+				Allied crew on the same ship including Defromorius only take 0.7x damage from everything, and get 1.4x damage and movement speed.
 				</tooltip>
 			<cooldownColor r="0" g="186" b="255"/>
 			
 			<req type="enemy">
-				<inCombat/>
 				<enemyInRoom/>
 			</req>
 			<activateWhenReady enemiesOnly="true">true</activateWhenReady>
@@ -2316,7 +2786,15 @@ JUDGE STUFF (NON-APPEND)
 				<statBoosts>
 					<statBoost name="damageMultiplier">
 						<boostType>MULT</boostType>
-						<amount>1.5</amount>
+						<amount>1.4</amount>
+						<shipTarget>CURRENT_SHIP</shipTarget>
+						<crewTarget>ALLIES</crewTarget>
+						<affectsSelf>true</affectsSelf>
+					</statBoost>
+
+					<statBoost name="moveSpeedMultiplier">
+						<boostType>MULT</boostType>
+						<amount>1.4</amount>
 						<shipTarget>CURRENT_SHIP</shipTarget>
 						<crewTarget>ALLIES</crewTarget>
 						<affectsSelf>true</affectsSelf>
@@ -2359,6 +2837,7 @@ JUDGE STUFF (NON-APPEND)
 	-->
 
 	<!-- TESTED HERE adding crew without appending (just "<race" ), like Old Guard does. WORKED BUT NOT RECOMMENDED. -->
+	<!-- Uptor -->
 	<mod-append:race name="rk_fireghost">
 		<lowHealthThreshold>2500.0</lowHealthThreshold>
 		<lowHealthThresholdPercentage>0.25</lowHealthThresholdPercentage>
@@ -2371,7 +2850,7 @@ JUDGE STUFF (NON-APPEND)
 		<sabotageSpeedMultiplier>2</sabotageSpeedMultiplier>
 		<moveSpeedMultiplier>1.1</moveSpeedMultiplier>
 
-		<damageMultiplier>1.5</damageMultiplier>
+		<damageMultiplier>1.2</damageMultiplier>
 		<damageTakenMultiplier>1</damageTakenMultiplier>
 		<!-- If immunity is just removed, heals from fire at the rate of LAB_GHOST_FIRE aka "Chemical Proliferation".
 		The only other way to fix "this lab actually makes Uptors slowly burn" would be appending to the hyperspace,
@@ -2381,6 +2860,95 @@ JUDGE STUFF (NON-APPEND)
 		<deathSounds>
 			<deathSound>ghostDeath</deathSound>
 		</deathSounds>
+
+		<powerEffect>	<!-- Cosmetics of room fire res passives -->
+			<req type="enemy">
+				<enemyShip/>
+			</req>
+			<req>
+				<playerShip/>
+			</req>
+			<activateWhenReady>true</activateWhenReady>
+
+			<jumpCooldown>continue</jumpCooldown>
+			<hideCooldown>true</hideCooldown>
+			<disabledCooldown>pause</disabledCooldown>
+			<initialCooldownFraction>0</initialCooldownFraction>
+			<onDeath>cancel</onDeath>
+			<cooldown>0.30</cooldown>
+
+			<hideButton>true</hideButton>
+			<buttonText>ROOM F RES</buttonText>
+			<tooltip>SHOULD NEVER BE SEEN, this system is protected from fire.</tooltip>
+			<cooldownColor r="172" g="210" b="112"/>
+			<friendlyFire>true</friendlyFire>
+			<shipFriendlyFire>true</shipFriendlyFire>
+
+			<roomStatBoosts>
+				<statBoost name="powerEffect">
+					<boostType>ADD</boostType>
+					<shipTarget>ORIGINAL_SHIP</shipTarget>
+					<crewTarget>SELF</crewTarget>
+					<!-- <affectsSelf>true</affectsSelf> -->
+					<duration>.29</duration>
+					<maxStacks>1</maxStacks>
+					<!-- <jumpClear>true</jumpClear>
+					<whiteList load="LIST_CREW_LOSTSUN"/> -->
+					<roomAnim renderLayer="1">
+						<anim animType="center">rk_hazard_uptor_protect</anim>
+					</roomAnim>
+					<priority>20001</priority>
+					<!-- <powerEffect>
+						<cooldown>2</cooldown>
+						<jumpCooldown>reset</jumpCooldown>
+						<buttonText>FIRE</buttonText>
+						<tooltip>YOU SHOULD NEVER SEE THIS</tooltip>
+						<cooldownColor r="235" g="132" b="112"/>
+						<activateWhenReady>true</activateWhenReady>
+						<fireChance>3</fireChance>
+						<shipFriendlyFire>true</shipFriendlyFire>
+					</powerEffect> -->
+				</statBoost>
+			</roomStatBoosts>
+		</powerEffect>
+
+		<powerEffect>	<!-- Cosmetics of room fire res passives - enemy ship -->
+			<req type="enemy">
+				<playerShip/>
+			</req>
+			<req>
+				<enemyShip/>
+			</req>
+			<activateWhenReady>true</activateWhenReady>
+
+			<jumpCooldown>continue</jumpCooldown>
+			<hideCooldown>true</hideCooldown>
+			<disabledCooldown>pause</disabledCooldown>
+			<initialCooldownFraction>0</initialCooldownFraction>
+			<onDeath>cancel</onDeath>
+			<cooldown>0.30</cooldown>
+
+			<hideButton>true</hideButton>
+			<buttonText>ROOM F RES</buttonText>
+			<tooltip>SHOULD NEVER BE SEEN, this system takes more fire damage.</tooltip>
+			<cooldownColor r="172" g="210" b="112"/>
+			<friendlyFire>true</friendlyFire>
+			<shipFriendlyFire>true</shipFriendlyFire>
+
+			<roomStatBoosts>
+				<statBoost name="powerEffect">
+					<boostType>ADD</boostType>
+					<shipTarget>ORIGINAL_OTHER_SHIP</shipTarget>
+					<crewTarget>SELF</crewTarget>
+					<duration>.29</duration>
+					<maxStacks>1</maxStacks>
+					<roomAnim renderLayer="1">
+						<anim animType="center">rk_hazard_uptor_fragilize</anim>
+					</roomAnim>
+					<priority>20000</priority>
+				</statBoost>
+			</roomStatBoosts>
+		</powerEffect>
 
 		<powerEffect>
 			<cooldown>10</cooldown>
@@ -3074,6 +3642,7 @@ Outside RK sector checks, like ARKSS checks. //// "GEAR" = "EQUIPMENT" + crew.
     <!-- <name>INTERNAL_RK_CHOKING_IS_FINE</name> -->
 	
 	<name>DJMOD_BAM_FISSUREBEAM</name>
+	<name>DJMOD_BAM_FISSUREBEAM_ELITE</name>
 	<name>RK_HEAVY_POPPER_1</name>
 	<name>RK_HEAVY_POPPER_2</name>
 	<name>RK_HEAVY_POPPER_3</name>
@@ -3090,9 +3659,10 @@ Outside RK sector checks, like ARKSS checks. //// "GEAR" = "EQUIPMENT" + crew.
     <name>RK_OWN_HARMONY_ON</name>
     <name>RK_OWN_HARMONY_OFF</name>
 	<name>RK_SUPER_DEFENDERS</name>
+
+	<!-- <name>INTERNAL_RK_BEAM_BALANCER</name> -->
     <name>EX_DJMOD_DEMICLONER</name>
     <!-- <name>INTERNAL_DJMOD_DEMICLONER</name> -->
-
 	<!-- <name>INTERNAL_DJMOD_MC_PARALYZER</name> -->
 	
 	<name>RK_BOMBLAUNCHER_ANTIBIO_REPAIR</name>
@@ -3117,12 +3687,16 @@ Outside RK sector checks, like ARKSS checks. //// "GEAR" = "EQUIPMENT" + crew.
 	<name>RK_SCORCH_PREIGNITER</name>
 	<name>RK_WEAPONS_ON_FIRE</name>
 	
-	<!-- <name>INTERNAL_RK_IN_FIRE_CREWBOOSTS</name>
+	<!-- 
+	<name>INTERNAL_RK_EVASION_FROM_FIRE</name>
+	<name>INTERNAL_RK_IN_FIRE_CREWBOOSTS</name>
 	<name>INTERNAL_DJMOD_MC_IMMUNE_FROM_FIRE</name> -->
 
 	<name>RK_BOMBLAUNCHER_OXYBOTTLE</name>
+	<name>RK_FIRE_FLAK</name>
 	<name>RK_FOCUS_FIRE</name>
 	<name>RK_OXY_FIREFILL_MISSILES</name>
+	<name>RK_OXY_FIREFILL_MISSILES_ELITE</name>
 	<name>DJMOD_RAIN_OF_FIRE</name>
 	
 	<name>RK_ATKD_BOMBLAUNCHER_OXYBOTTLE</name>
@@ -3169,6 +3743,7 @@ For unique sector 'membership' and other gear checks like Judges. //// "GEAR" = 
 	<name>RK_CHOKING_IS_FINE_ANY</name>
 	
 	<name>DJMOD_BAM_FISSUREBEAM</name>
+	<name>DJMOD_BAM_FISSUREBEAM_ELITE</name>
 	<name>RK_HEAVY_POPPER_1</name>
 	<name>RK_HEAVY_POPPER_2</name>
 	<name>RK_HEAVY_POPPER_3</name>
@@ -3194,8 +3769,9 @@ For unique sector 'membership' and other gear checks like Judges. //// "GEAR" = 
 	<name>RK_DREAD_DECK</name>
 	<name>RK_OWN_HARMONY_ANY</name>
 	<name>RK_SUPER_DEFENDERS</name>
-	<name>DJMOD_DEMICLONER_ANY</name>
 
+	<name>INTERNAL_RK_BEAM_BALANCER</name>
+	<name>DJMOD_DEMICLONER_ANY</name>
 	<name>INTERNAL_DJMOD_MC_PARALYZER</name>
 	
 	<name>RK_BOMBLAUNCHER_ANTIBIO_REPAIR</name>
@@ -3211,6 +3787,7 @@ For unique sector 'membership' and other gear checks like Judges. //// "GEAR" = 
 	<name>RK_HAS_BPS_EQUIPMENT</name>
 </req>
 <req name="DJMOD_HAS_RADIKAL_PUNK_CREW" type="any">
+	<name>rk_stable_hologram</name>
 	<name>unique_rk_defromorius</name>
 </req>
 
@@ -3227,12 +3804,15 @@ For unique sector 'membership' and other gear checks like Judges. //// "GEAR" = 
 	<name>RK_SCORCH_PREIGNITER</name>
 	<name>RK_WEAPONS_ON_FIRE</name>
 	
+	<name>INTERNAL_RK_EVASION_FROM_FIRE</name>
 	<name>INTERNAL_RK_IN_FIRE_CREWBOOSTS</name>
 	<name>INTERNAL_DJMOD_MC_IMMUNE_FROM_FIRE</name>
 
 	<name>RK_BOMBLAUNCHER_OXYBOTTLE</name>
+	<name>RK_FIRE_FLAK</name>
 	<name>RK_FOCUS_FIRE</name>
 	<name>RK_OXY_FIREFILL_MISSILES</name>
+	<name>RK_OXY_FIREFILL_MISSILES_ELITE</name>
 	<name>DJMOD_RAIN_OF_FIRE</name>
 	
 	<name>RK_ATKD_BOMBLAUNCHER_OXYBOTTLE</name>
@@ -3288,6 +3868,7 @@ For unique sector 'membership' and other gear checks like Judges. //// "GEAR" = 
 
 
 	<name>DJMOD_BAM_FISSUREBEAM</name>
+	<name>DJMOD_BAM_FISSUREBEAM_ELITE</name>
 	<name>RK_HEAVY_POPPER_1</name>
 	<name>RK_HEAVY_POPPER_2</name>
 	<name>RK_HEAVY_POPPER_3</name>
@@ -3302,8 +3883,10 @@ For unique sector 'membership' and other gear checks like Judges. //// "GEAR" = 
 	<name>RK_SHOTPHASER</name>
 
 	<name>RK_BOMBLAUNCHER_OXYBOTTLE</name>
+	<name>RK_FIRE_FLAK</name>
 	<name>RK_FOCUS_FIRE</name>
 	<name>RK_OXY_FIREFILL_MISSILES</name>
+	<name>RK_OXY_FIREFILL_MISSILES_ELITE</name>
 	<name>DJMOD_RAIN_OF_FIRE</name>
 
 	<name>RK_BPS_FOCUS_STATUS</name>
@@ -3345,6 +3928,12 @@ Other RKSector checks
 	<name>rks_hideout_getweapon</name>
 	<req lvl="0" max_lvl="0">
 		<name>rks_hideout_getweapon_used</name>
+	</req>
+</req>
+<req name="RKS_HIDEOUT_CAN_GETAUGMENT" type="all">
+	<name>rks_hideout_getaugment</name>
+	<req lvl="0" max_lvl="0">
+		<name>rks_hideout_getaugment_used</name>
 	</req>
 </req>
 
@@ -3734,9 +4323,26 @@ REFS: MV v5.5.1; The Outer Expansion for that MV (STORE_SYLVAN_AEA_WEAPONS)
 			<chance>25</chance>
         </mod-append:category>
 
-		<mod-append:category type="CREW">
+		<mod-append:category type="CREW" group="102">
 			<customTitle>YOU'RE IN LUCK! (PARTNERS)</customTitle>
-			<allowDuplicates />
+            <item>
+                <blueprint>rk_weaponlike</blueprint>
+				<modifier min="0.95" max="1.05" flat="false"/>
+            </item> 
+			<item>
+                <blueprint>rk_weaponlike</blueprint>
+				<modifier min="0.95" max="1.05" flat="false"/>
+            </item>    			
+            <item>
+                <blueprint>rk_stable_hologram</blueprint>
+				<modifier min="0.95" max="1.05" flat="false"/>
+            </item>
+			<!-- No groupChance means equal chances between categories that don't have a groupchance set.
+			Those with it set are respected (within the 100 total groupChance cap!). -->
+			<chance>15</chance>
+        </mod-append:category>
+		<mod-append:category type="CREW" group="102">
+			<customTitle>YOU'RE IN LUCK! (PARTNERS)</customTitle>
             <item>
                 <blueprint>rk_weaponlike</blueprint>
 				<modifier min="0.95" max="1.05" flat="false"/>
@@ -3768,7 +4374,8 @@ REFS: MV v5.5.1; The Outer Expansion for that MV (STORE_SYLVAN_AEA_WEAPONS)
             </item>
 			<chance>15</chance>
 		</mod-append:category>
-    </mod:findName>
+    <!-- </mod:findName> -->
+	</mod:findLike>
 
 	<mod-append:customStore id="STORE_SYLVAN_RK_GEAR">
         <itemPurchaseLimit>2</itemPurchaseLimit>
@@ -3839,24 +4446,37 @@ REFS: MV v5.5.1; The Outer Expansion for that MV (STORE_SYLVAN_AEA_WEAPONS)
             </item>    
         </category>
 
-		<category type="CREW">
+		<category type="CREW" group="102">
 			<customTitle>RADIKALS</customTitle>
 			<allowDuplicates />
             <item>
                 <blueprint>rk_weaponlike</blueprint>
                 <modifier min="0.8" max="1.1" flat="false"/>
-                <price>-1</price>
             </item> 
 			<item>
                 <blueprint>rk_weaponlike</blueprint>
                 <modifier min="0.8" max="1.1" flat="false"/>
-                <price>-1</price>
+            </item>    			
+            <item>
+                <blueprint>rk_stable_hologram</blueprint>
+                <modifier min="0.8" max="1.1" flat="false"/>
+            </item>
+        </category>
+		<category type="CREW" group="102">
+			<customTitle>RADIKALS</customTitle>
+			<allowDuplicates />
+            <item>
+                <blueprint>rk_weaponlike</blueprint>
+                <modifier min="0.8" max="1.1" flat="false"/>
+            </item> 
+			<item>
+                <blueprint>rk_weaponlike</blueprint>
+                <modifier min="0.8" max="1.1" flat="false"/>
             </item>    			
             <item>
                 <blueprint>rk_fireghost</blueprint>
                 <modifier min="0.8" max="1.1" flat="false"/>
-                <price>-1</price>
-            </item>    
+            </item>
         </category>
 		
 		<category type="DRONES">
@@ -4026,7 +4646,7 @@ REFS: MV v5.5.1; The Outer Expansion for that MV (STORE_SYLVAN_AEA_WEAPONS)
 				<blueprint>shell</blueprint>
 				<modifier min="0.95" max="1.05" flat="false"/>
 			</item>
-			<groupChance>20</groupChance>
+			<!-- <groupChance>20</groupChance> -->
 			<chance>100</chance>
 		</category>
 		<category type="CREW" group="1">
@@ -4043,7 +4663,6 @@ REFS: MV v5.5.1; The Outer Expansion for that MV (STORE_SYLVAN_AEA_WEAPONS)
 				<blueprint>shell_mechanic</blueprint>
 				<modifier min="0.95" max="1.05" flat="false"/>
 			</item>
-			<groupChance>20</groupChance>
 			<chance>100</chance>
 		</category>
 		<category type="CREW" group="1">
@@ -4060,7 +4679,6 @@ REFS: MV v5.5.1; The Outer Expansion for that MV (STORE_SYLVAN_AEA_WEAPONS)
 				<blueprint>shell_scientist</blueprint>
 				<modifier min="0.95" max="1.05" flat="false"/>
 			</item>
-			<groupChance>20</groupChance>
 			<chance>100</chance>
 		</category>
 		<category type="CREW" group="1">
@@ -4077,7 +4695,6 @@ REFS: MV v5.5.1; The Outer Expansion for that MV (STORE_SYLVAN_AEA_WEAPONS)
 				<blueprint>shell_guardian</blueprint>
 				<modifier min="0.95" max="1.05" flat="false"/>
 			</item>
-			<groupChance>20</groupChance>
 			<chance>100</chance>
 		</category>
 		<category type="CREW" group="1">
@@ -4094,11 +4711,27 @@ REFS: MV v5.5.1; The Outer Expansion for that MV (STORE_SYLVAN_AEA_WEAPONS)
 				<blueprint>shell_radiant</blueprint>
 				<modifier min="0.95" max="1.05" flat="false"/>
 			</item>
-			<groupChance>20</groupChance>
 			<chance>100</chance>
 		</category>
 
-		<category type="CREW">
+		<category type="CREW" group="102">
+			<customTitle>RADIKALS</customTitle>
+			<item>
+				<blueprint>rk_weaponlike</blueprint>
+				<modifier min="0.95" max="1.05" flat="false"/>
+				<!-- <price>-1</price> -->
+			</item>
+			<item>
+				<blueprint>rk_weaponlike</blueprint>
+				<modifier min="0.95" max="1.05" flat="false"/>
+			</item>
+			<item>
+				<blueprint>rk_stable_hologram</blueprint>
+				<modifier min="0.95" max="1.05" flat="false"/>
+			</item>
+			<chance>100</chance>
+		</category>
+		<category type="CREW" group="102">
 			<customTitle>RADIKALS</customTitle>
 			<item>
 				<blueprint>rk_weaponlike</blueprint>
@@ -4136,26 +4769,6 @@ REFS: MV v5.5.1; The Outer Expansion for that MV (STORE_SYLVAN_AEA_WEAPONS)
             </item>
 			<chance>100</chance>
         </category>
-
-		<!-- <category type="AUGMENTS" group="2">
-			<customTitle>RARE RADIKAL AUGMENTS</customTitle>
-			<item>
-                <blueprint>SHOP_ITEM_RARE_RK_AUGMENTS</blueprint>
-				<modifier min="0.95" max="1.05" flat="false"/>
-                <price>-1</price>
-            </item>
-            <item>
-                <blueprint>SHOP_ITEM_RARE_RK_AUGMENTS</blueprint>
-				<modifier min="0.95" max="1.05" flat="false"/>
-                <price>-1</price>
-            </item>
-			<item>
-                <blueprint>SHOP_ITEM_RARE_RK_AUGMENTS</blueprint>
-				<modifier min="0.95" max="1.05" flat="false"/>
-                <price>-1</price>
-            </item>
-			<chance>50</chance>
-        </category> -->
 		
 		<category type="AUGMENTS" group="2">
 			<customTitle>RARE RADIKAL AUGMENTS</customTitle>
@@ -4366,7 +4979,7 @@ REFS: MV v5.5.1; The Outer Expansion for that MV (STORE_SYLVAN_AEA_WEAPONS)
 				<blueprint>shell</blueprint>
 				<modifier min="0.95" max="1.05" flat="false"/>
 			</item>
-			<groupChance>20</groupChance>
+			<!-- <groupChance>20</groupChance> -->
 			<chance>100</chance>
 		</category>
 		<category type="CREW" group="1">
@@ -4383,7 +4996,6 @@ REFS: MV v5.5.1; The Outer Expansion for that MV (STORE_SYLVAN_AEA_WEAPONS)
 				<blueprint>shell_mechanic</blueprint>
 				<modifier min="0.95" max="1.05" flat="false"/>
 			</item>
-			<groupChance>20</groupChance>
 			<chance>100</chance>
 		</category>
 		<category type="CREW" group="1">
@@ -4400,7 +5012,6 @@ REFS: MV v5.5.1; The Outer Expansion for that MV (STORE_SYLVAN_AEA_WEAPONS)
 				<blueprint>shell_scientist</blueprint>
 				<modifier min="0.95" max="1.05" flat="false"/>
 			</item>
-			<groupChance>20</groupChance>
 			<chance>100</chance>
 		</category>
 		<category type="CREW" group="1">
@@ -4417,7 +5028,6 @@ REFS: MV v5.5.1; The Outer Expansion for that MV (STORE_SYLVAN_AEA_WEAPONS)
 				<blueprint>shell_guardian</blueprint>
 				<modifier min="0.95" max="1.05" flat="false"/>
 			</item>
-			<groupChance>20</groupChance>
 			<chance>100</chance>
 		</category>
 		<category type="CREW" group="1">
@@ -4434,7 +5044,6 @@ REFS: MV v5.5.1; The Outer Expansion for that MV (STORE_SYLVAN_AEA_WEAPONS)
 				<blueprint>shell_radiant</blueprint>
 				<modifier min="0.95" max="1.05" flat="false"/>
 			</item>
-			<groupChance>20</groupChance>
 			<chance>100</chance>
 		</category>
 		
@@ -4454,7 +5063,24 @@ REFS: MV v5.5.1; The Outer Expansion for that MV (STORE_SYLVAN_AEA_WEAPONS)
 			<chance>50</chance>
 		</category>
 
-		<category type="CREW">
+		<category type="CREW" group="102">
+			<customTitle>RADIKALS (10-20% OFF)</customTitle>
+			<item>
+				<blueprint>rk_weaponlike</blueprint>
+				<modifier min="0.80" max="0.90" flat="false"/>
+				<!-- <price>-1</price> -->
+			</item>
+			<item>
+				<blueprint>rk_weaponlike</blueprint>
+				<modifier min="0.80" max="0.90" flat="false"/>
+			</item>
+			<item>
+				<blueprint>rk_stable_hologram</blueprint>
+				<modifier min="0.80" max="0.90" flat="false"/>
+			</item>
+			<chance>100</chance>
+		</category>
+		<category type="CREW" group="102">
 			<customTitle>RADIKALS (10-20% OFF)</customTitle>
 			<item>
 				<blueprint>rk_weaponlike</blueprint>
@@ -4641,6 +5267,7 @@ REFS: MV v5.5.1; The Outer Expansion for that MV (STORE_SYLVAN_AEA_WEAPONS)
         </category>
 		
 		<category type="WEAPONS">
+			<customTitle>GUNS WE LIKE</customTitle>
 			<item>
 				<blueprint>GIFTLIST_FITTING_WEAPON_BAM</blueprint>
 			</item>
@@ -4731,15 +5358,12 @@ REFS: MV v5.5.1; The Outer Expansion for that MV (STORE_SYLVAN_AEA_WEAPONS)
 		<category type="CREW">
 			<item>
 				<modifier min="1.05" max="1.10" flat="false"/>
-				<price>-1</price>
 			</item>
 			<item>
 				<modifier min="1.05" max="1.10" flat="false"/>
-				<price>-1</price>
 			</item>
 			<item>
 				<modifier min="1.05" max="1.10" flat="false"/>
-				<price>-1</price>
 			</item>
 			<chance>50</chance>
 		</category>
@@ -4750,17 +5374,14 @@ REFS: MV v5.5.1; The Outer Expansion for that MV (STORE_SYLVAN_AEA_WEAPONS)
 			<item>
                 <blueprint>DJMOD_COMBAT_SHIPVORE_RAM</blueprint>
                 <modifier min="0.80" max="0.90" flat="false"/>
-                <price>-1</price>
             </item>
 			<item>
                 <blueprint>RK_COMBAT_HACK_FLEET</blueprint>
                 <modifier min="0.80" max="0.90" flat="false"/>
-                <price>-1</price>
             </item>
             <item>
                 <blueprint>RK_SCORCH_SELF</blueprint>
                 <modifier min="0.80" max="0.90" flat="false"/>
-                <price>-1</price>
             </item>
 			<chance>100</chance>
         </category>
@@ -4770,17 +5391,14 @@ REFS: MV v5.5.1; The Outer Expansion for that MV (STORE_SYLVAN_AEA_WEAPONS)
 			<item>
                 <blueprint>SHOP_ITEM_RK_BAM_AUGMENTS</blueprint>
                 <modifier min="0.85" max="1.0" flat="false"/>
-                <price>-1</price>
             </item>
             <item>
                 <blueprint>SHOP_ITEM_RK_BAM_AUGMENTS</blueprint>
                 <modifier min="0.85" max="1.0" flat="false"/>
-                <price>-1</price>
             </item>
 			<item>
                 <blueprint>SHOP_ITEM_RK_BAM_AUGMENTS</blueprint>
                 <modifier min="0.85" max="1.0" flat="false"/>
-                <price>-1</price>
             </item>
 			<chance>100</chance>
         </category>
@@ -4789,17 +5407,14 @@ REFS: MV v5.5.1; The Outer Expansion for that MV (STORE_SYLVAN_AEA_WEAPONS)
 			<item>
                 <blueprint>RK_COMBAT_AUTO_SYS_REPAIR</blueprint>
                 <modifier min="0.90" max="1.0" flat="false"/>
-                <price>-1</price>
             </item>
 			<item>
                 <blueprint>RK_BAM_DIVINE_ARMOR</blueprint>
                 <modifier min="0.90" max="1.0" flat="false"/>
-                <price>-1</price>
             </item>
             <item>
                 <blueprint>RK_PERSISTENCE_SHIELD</blueprint>
                 <modifier min="0.90" max="1.0" flat="false"/>
-                <price>-1</price>
             </item>
 			<chance>100</chance>
         </category>
@@ -4880,6 +5495,7 @@ REFS: MV v5.5.1; The Outer Expansion for that MV (STORE_SYLVAN_AEA_WEAPONS)
         </category>
 
 		<category type="WEAPONS">
+			<customTitle>GUNS WE LIKE</customTitle>
 			<item>
 				<blueprint>GIFTLIST_FITTING_WEAPON_PUNK</blueprint>
 			</item>
@@ -4953,35 +5569,32 @@ REFS: MV v5.5.1; The Outer Expansion for that MV (STORE_SYLVAN_AEA_WEAPONS)
 			</item>
 			<chance>100</chance>
 		</category>
-		<!-- <category type="CREW">
+		<category type="CREW">
 			<customTitle>RK PUNK DECKHANDS</customTitle>
 			<item>
-				<blueprint>phantom_goul</blueprint>
+				<blueprint>zoltan_osmian</blueprint>
 				<modifier min="0.95" max="1.05" flat="false"/>
 			</item>
 			<item>
-				<blueprint>phantom_goul_alpha</blueprint>
-				<modifier min="0.95" max="1.05" flat="false"/>
+				<blueprint>rk_stable_hologram</blueprint>
+				<modifier min="0.75" max="0.85" flat="false"/>
 			</item>
 			<item>
-				<blueprint>rk_fireghost</blueprint>
+				<blueprint>rk_stable_hologram</blueprint>
 				<modifier min="0.75" max="0.85" flat="false"/>
 			</item>
 			<chance>100</chance>
-		</category> -->
+		</category>
 		
 		<category type="CREW">
 			<item>
 				<modifier min="1.05" max="1.10" flat="false"/>
-				<price>-1</price>
 			</item>
 			<item>
 				<modifier min="1.05" max="1.10" flat="false"/>
-				<price>-1</price>
 			</item>
 			<item>
 				<modifier min="1.05" max="1.10" flat="false"/>
-				<price>-1</price>
 			</item>
 			<chance>50</chance>
 		</category>
@@ -4992,17 +5605,14 @@ REFS: MV v5.5.1; The Outer Expansion for that MV (STORE_SYLVAN_AEA_WEAPONS)
 			<item>
                 <blueprint>DJMOD_COMBAT_SHIPVORE_RAM</blueprint>
                 <modifier min="0.80" max="0.90" flat="false"/>
-                <price>-1</price>
             </item>
 			<item>
                 <blueprint>RK_COMBAT_HACK_FLEET</blueprint>
                 <modifier min="0.80" max="0.90" flat="false"/>
-                <price>-1</price>
             </item>
             <item>
                 <blueprint>RK_SCORCH_SELF</blueprint>
                 <modifier min="0.80" max="0.90" flat="false"/>
-                <price>-1</price>
             </item>
 			<chance>100</chance>
         </category>
@@ -5012,17 +5622,14 @@ REFS: MV v5.5.1; The Outer Expansion for that MV (STORE_SYLVAN_AEA_WEAPONS)
 			<item>
                 <blueprint>SHOP_ITEM_RK_PUNK_AUGMENTS</blueprint>
                 <modifier min="0.85" max="1.0" flat="false"/>
-                <price>-1</price>
             </item>
             <item>
                 <blueprint>SHOP_ITEM_RK_PUNK_AUGMENTS</blueprint>
                 <modifier min="0.85" max="1.0" flat="false"/>
-                <price>-1</price>
             </item>
 			<item>
                 <blueprint>SHOP_ITEM_RK_PUNK_AUGMENTS</blueprint>
                 <modifier min="0.85" max="1.0" flat="false"/>
-                <price>-1</price>
             </item>
 			<chance>100</chance>
         </category>
@@ -5031,17 +5638,14 @@ REFS: MV v5.5.1; The Outer Expansion for that MV (STORE_SYLVAN_AEA_WEAPONS)
 			<item>
                 <blueprint>RK_COMBAT_OFFENSE_DISABLER</blueprint>
                 <modifier min="0.85" max="1.0" flat="false"/>
-                <price>-1</price>
             </item>
 			<item>
                 <blueprint>RK_SUPER_DEFENDERS</blueprint>
                 <modifier min="0.85" max="1.0" flat="false"/>
-                <price>-1</price>
             </item>
 			<item>
                 <blueprint>EX_DJMOD_DEMICLONER</blueprint>
                 <modifier min="0.85" max="1.0" flat="false"/>
-                <price>-1</price>
             </item>
 			<chance>100</chance>
         </category>
@@ -5050,17 +5654,14 @@ REFS: MV v5.5.1; The Outer Expansion for that MV (STORE_SYLVAN_AEA_WEAPONS)
 			<item>
                 <blueprint>RK_ARROGANCE_SHIELD</blueprint>
                 <modifier min="0.90" max="1.0" flat="false"/>
-                <price>-1</price>
             </item>
             <item>
                 <blueprint>RK_COMBAT_DEFENSE_REMOVER</blueprint>
                 <modifier min="0.90" max="1.0" flat="false"/>
-                <price>-1</price>
             </item>
 			<item>
                 <blueprint>RK_DREAD_DECK</blueprint>
                 <modifier min="0.90" max="1.0" flat="false"/>
-                <price>-1</price>
             </item>
 			<chance>100</chance>
         </category>
@@ -5108,6 +5709,10 @@ REFS: MV v5.5.1; The Outer Expansion for that MV (STORE_SYLVAN_AEA_WEAPONS)
 		<category type="WEAPONS">
 			<customTitle>RK SCORCH WEAPONS</customTitle>
 			<item>
+				<blueprint>RK_FIRE_FLAK</blueprint>
+				<modifier flat="false">0.9</modifier>
+			</item>
+			<item>
 				<blueprint>RK_FOCUS_FIRE</blueprint>
 				<modifier flat="false">0.9</modifier>
 			</item>
@@ -5128,6 +5733,7 @@ REFS: MV v5.5.1; The Outer Expansion for that MV (STORE_SYLVAN_AEA_WEAPONS)
         </category>
 
 		<category type="WEAPONS">
+			<customTitle>GUNS WE LIKE</customTitle>
 			<item>
 				<blueprint>GIFTLIST_FITTING_WEAPON_SCORCH</blueprint>
 			</item>
@@ -5221,15 +5827,12 @@ REFS: MV v5.5.1; The Outer Expansion for that MV (STORE_SYLVAN_AEA_WEAPONS)
 		<category type="CREW">
 			<item>
 				<modifier min="1.05" max="1.10" flat="false"/>
-				<price>-1</price>
 			</item>
 			<item>
 				<modifier min="1.05" max="1.10" flat="false"/>
-				<price>-1</price>
 			</item>
 			<item>
 				<modifier min="1.05" max="1.10" flat="false"/>
-				<price>-1</price>
 			</item>
 			<chance>50</chance>
 		</category>
@@ -5240,19 +5843,15 @@ REFS: MV v5.5.1; The Outer Expansion for that MV (STORE_SYLVAN_AEA_WEAPONS)
 			<item>
                 <blueprint>DJMOD_COMBAT_SHIPVORE_RAM</blueprint>
                 <modifier min="0.80" max="0.90" flat="false"/>
-                <price>-1</price>
             </item>
 			<item>
                 <blueprint>RK_COMBAT_HACK_FLEET</blueprint>
                 <modifier min="0.80" max="0.90" flat="false"/>
-                <price>-1</price>
             </item>
             <item>
                 <blueprint>RK_SCORCH_SELF</blueprint>
                 <modifier min="0.80" max="0.90" flat="false"/>
-                <price>-1</price>
             </item>
-			<!-- <groupChance>50</groupChance> -->
 			<chance>100</chance>
         </category>
 		
@@ -5261,17 +5860,14 @@ REFS: MV v5.5.1; The Outer Expansion for that MV (STORE_SYLVAN_AEA_WEAPONS)
 			<item>
                 <blueprint>SHOP_ITEM_RK_SCORCH_AUGMENTS</blueprint>
                 <modifier min="0.85" max="1.0" flat="false"/>
-                <price>-1</price>
             </item>
             <item>
                 <blueprint>SHOP_ITEM_RK_SCORCH_AUGMENTS</blueprint>
                 <modifier min="0.85" max="1.0" flat="false"/>
-                <price>-1</price>
             </item>
 			<item>
                 <blueprint>SHOP_ITEM_RK_SCORCH_AUGMENTS</blueprint>
                 <modifier min="0.85" max="1.0" flat="false"/>
-                <price>-1</price>
             </item>
 			<chance>100</chance>
         </category>
@@ -5280,12 +5876,10 @@ REFS: MV v5.5.1; The Outer Expansion for that MV (STORE_SYLVAN_AEA_WEAPONS)
 			<item>
                 <blueprint>RK_SCORCH_SELF_2</blueprint>
                 <modifier min="0.85" max="1.0" flat="false"/>
-                <price>-1</price>
             </item>
             <item>
                 <blueprint>RK_COMBAT_SCORCH_ENEMY</blueprint>
                 <modifier min="0.85" max="1.0" flat="false"/>
-                <price>-1</price>
             </item>
 			<!-- <item>
                 <blueprint>RK_SCORCH_PREIGNITER</blueprint>
@@ -5299,17 +5893,14 @@ REFS: MV v5.5.1; The Outer Expansion for that MV (STORE_SYLVAN_AEA_WEAPONS)
 			<item>
                 <blueprint>RK_SCORCH_SELF_3</blueprint>
                 <modifier min="0.90" max="1.0" flat="false"/>
-                <price>-1</price>
             </item>
 			<item>
                 <blueprint>RK_ENEMIES_CAN_BURN</blueprint>
                 <modifier min="0.90" max="1.0" flat="false"/>
-                <price>-1</price>
             </item>
             <item>
                 <blueprint>RK_WEAPONS_ON_FIRE</blueprint>
                 <modifier min="0.90" max="1.0" flat="false"/>
-                <price>-1</price>
             </item>
 			<chance>100</chance>
         </category>
@@ -5318,7 +5909,6 @@ REFS: MV v5.5.1; The Outer Expansion for that MV (STORE_SYLVAN_AEA_WEAPONS)
 			<item>
                 <blueprint>RK_SCORCH_PREIGNITER</blueprint>
                 <modifier min="0.85" max="1.0" flat="false"/>
-                <price>-1</price>
             </item>
 			<chance>100</chance>
         </category>
@@ -5428,7 +6018,6 @@ plus any cloak-friendly/cloak-like augs. -->
 			<customTitle>SNIPER AUGMENTS</customTitle>
 			<item>
                 <blueprint>EX_CLOAK_FIRE</blueprint>
-                <!-- <price>-1</price> -->
             </item>
             <item>
                 <blueprint>ADV_SCANNERS_CLOAK</blueprint>
@@ -8211,6 +8800,34 @@ plus any cloak-friendly/cloak-like augs. -->
                     <morePwr>0</morePwr>
                 </systemPowerScaling>
 			</statBoost>
+
+			<!-- SPECIAL COMBO: rk_stable_hologram Stab-holo -->
+			<statBoost name="deathEffect">
+				<boostType>ADD</boostType>
+				<shipTarget>ALL</shipTarget>
+				<crewTarget>ALLIES</crewTarget>
+				<droneTarget>CREW</droneTarget>
+				<deathEffect>
+					<spawnCrew>
+						<number>1</number>
+
+						<race>zoltan_osmian_hologram</race>
+						<name>l]3m*l\lCL0n€</name>
+						<noSlot>true</noSlot>
+						<lifetime>25</lifetime>
+						<statBoosts>
+							<statBoost name="noClone">
+								<boostType>SET</boostType>
+								<value>true</value>
+								<shipTarget>ALL</shipTarget>
+								<crewTarget>ALL</crewTarget>
+								<priority>999999</priority>
+							</statBoost>
+						</statBoosts>
+					</spawnCrew>
+				</deathEffect>
+				<whiteList load="RK_LIST_BETTER_TEMP_OSMIHOLO"/>
+			</statBoost>
 			
 			<!-- The default race: Morph, after which death spawns nothing. Unknown races also spawn nothing. -->
 			<statBoost name="deathEffect">
@@ -9755,6 +10372,34 @@ plus any cloak-friendly/cloak-like augs. -->
                     <morePwr>0</morePwr>
                 </systemPowerScaling>
 			</statBoost>
+
+			<!-- SPECIAL COMBO: rk_stable_hologram Stab-holo -->
+			<statBoost name="deathEffect">
+				<boostType>ADD</boostType>
+				<shipTarget>ALL</shipTarget>
+				<crewTarget>ALLIES</crewTarget>
+				<droneTarget>CREW</droneTarget>
+				<deathEffect>
+					<spawnCrew>
+						<number>1</number>
+
+						<race>zoltan_osmian_hologram</race>
+						<name>l]3m*l\lCL0n€</name>
+						<noSlot>true</noSlot>
+						<lifetime>25</lifetime>
+						<statBoosts>
+							<statBoost name="noClone">
+								<boostType>SET</boostType>
+								<value>true</value>
+								<shipTarget>ALL</shipTarget>
+								<crewTarget>ALL</crewTarget>
+								<priority>999999</priority>
+							</statBoost>
+						</statBoosts>
+					</spawnCrew>
+				</deathEffect>
+				<whiteList load="RK_LIST_BETTER_TEMP_OSMIHOLO"/>
+			</statBoost>
 			
 			<!-- The default race: Morph, after which death spawns nothing. Unknown races also spawn nothing. -->
 			<statBoost name="deathEffect">
@@ -10147,6 +10792,9 @@ TODO:
 	RK Punk internals 
 	////////////////////////////////////////////////////////////////////////////
 	-->
+	<aug name="INTERNAL_RK_BEAM_BALANCER">
+		<icon>rk_icon_beam_balancer</icon>
+	</aug>
 
 	<aug name="INTERNAL_DJMOD_MC_PARALYZER">
 		<statBoosts>
@@ -10359,7 +11007,7 @@ TODO:
     	<statBoosts>
 			<statBoost name="cloneSpeedMultiplier">
 				<boostType>MULT</boostType>
-				<amount>1.4</amount>
+				<amount>1.35</amount>
 				<shipTarget>ALL</shipTarget>
 				<crewTarget>ALLIES</crewTarget>
 				<droneTarget>CREW</droneTarget>
@@ -10372,7 +11020,16 @@ TODO:
 				<shipTarget>ALL</shipTarget>
 				<crewTarget>ORIGINAL_ALLIES</crewTarget>
 				<droneTarget>CREW</droneTarget>
-				<amount>1.4</amount>
+				<amount>1.35</amount>
+				<priority>9999</priority>
+				<whiteList load="RK_LIST_CREW_RADIKALS"/>
+			</statBoost>
+			<statBoost name="repairSpeed">
+				<boostType>MULT</boostType>
+				<amount>1.35</amount>
+				<shipTarget>ALL</shipTarget>
+				<crewTarget>ALLIES</crewTarget>
+				<droneTarget>CREW</droneTarget>
 				<priority>9999</priority>
 				<whiteList load="RK_LIST_CREW_RADIKALS"/>
 			</statBoost>

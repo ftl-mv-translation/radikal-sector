@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FTL>
+
+<!-- REF: Forgotten Races 
+<mod:findName type="event" name="TRUE_VICTORY_CREW">
+	<mod-append:choice hidden="true" req="unique_vance">
+		<text>Ask Vance Prime about this.</text>
+		<event load="FR_TRUE_VICTORY_CREW_VANCE"/>
+	</mod-append:choice>
+	<mod-append:choice hidden="true" req="unique_cyra">
+		<text>Ask Cyra about this.</text>
+		<event load="FR_TRUE_VICTORY_CREW_CYRA"/>
+	</mod-append:choice>
+	<mod-append:choice hidden="true" req="fr_unique_mantis_queen">
+		<text>Ask Queen Leikonpliiinakra about this.</text>
+		<event load="FR_TRUE_VICTORY_CREW_LEIKONPLIIINAKRA"/>
+	</mod-append:choice>
+	<mod-append:choice hidden="true" req="FR_LIST_CREW_SNOWMAN_FIGHT">
+		<text>Check on your Snowman.</text>
+		<event load="FR_TRUE_VICTORY_CREW_SNOWMAN"/>
+	</mod-append:choice>
+</mod:findName> -->
+<mod:findName type="event" name="TRUE_VICTORY_CREW">
+	<mod-append:choice hidden="true" req="unique_rk_defromorius">
+		<text>Ask Defromorius about this.</text>
+		<event load="RK_TRUE_VICTORY_CREW_DEFROMORIUS"/>
+	</mod-append:choice>
+</mod:findName>
+
+<!-- REF MV's TE:
+<event name="TRUE_VICTORY_CREW_DETECTIVE">
+	<text>"We've come far, yeah? To think, not that long ago I was just working on a simple murder case, and I thought that was the most excitement I'd see in my whole life! Now look at us! I must say, it would be a terrible shame for my legacy to end like this, but whatever you choose, I'm onboard."</text>
+	<unlockCustomShip silent="false">CREW_SHIP_SLOT1</unlockCustomShip>
+	<choice hidden="true">
+		<text>Continue...</text>
+		<event load="TRUE_VICTORY_LOAD"/>
+	</choice>
+</event> -->
+<event name="RK_TRUE_VICTORY_CREW_DEFROMORIUS">
+	<text>"==NEW OBJECTIVE== Calculate the worth of multiversal travel...
+		-ERROR- Does not compute. 
+		==APPROXIMATE METHOD== Are means of travel to destroy the Harmony of other universes valuable?...
+		Yes. 
+		RESULTING RECOMMENDATION: Controlled disassembly of explosive device.
+		Have a nice cycle."</text>
+	<unlockCustomShip silent="false">PLAYER_SHIP_RK_CREWSER_DEFROMORIUS</unlockCustomShip>
+	<choice hidden="true">
+		<text>Continue...</text>
+		<event load="TRUE_VICTORY_LOAD"/>
+	</choice>
+</event>
+
+</FTL>

@@ -2,7 +2,8 @@
 
 <mod:findName type="event" name="STORAGE_CHECK_JUKEBOX">
 	<mod-append:choice hidden="true" req="juke_rktrackradikal">
-		<text>RK: RadiKal Track</text>
+		<text>[style[color:ff3377]]RK: RadiKal Track[[/style]]
+			Composed by: Lizzard</text>
 		<event>
 			<playMusic>rktrackradikal</playMusic>
 			<loadEvent>STORAGE_CHECK_JUKEBOX</loadEvent>

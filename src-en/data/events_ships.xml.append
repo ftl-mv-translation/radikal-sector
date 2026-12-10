@@ -38,6 +38,42 @@ Events tied to the escape, surrender, death, or crewdeath of ships. From this ad
 		<weapon name="GIFTLIST_FITTING_WEAPON_BAM"/>
 		<autoReward level="HIGH">stuff</autoReward>
 		<damage amount="-7"/>
+
+		<choice req="DJMOD_BAM_FISSUREBEAM" hidden="true" blue="true">
+			<text>(Bada beam) Your RK gear is detecting its own upgrade kit.</text>
+			<event>
+				<text>You extract the upgrade kit and get away.
+					You immediately apply it to your gear...
+				</text>
+				<remove name="DJMOD_BAM_FISSUREBEAM"/>
+
+				<choice hidden="true">
+					<text>Continue...</text>
+					<event>
+						<text>Your gear is now elite!</text>
+						<weapon name="DJMOD_BAM_FISSUREBEAM_ELITE"/>
+
+						<choice hidden="true">
+							<text>Continue...</text>
+							<event/>
+						</choice>
+					</event>
+				</choice>
+			</event>
+		</choice>
+
+		<choice hidden="true">
+            <text>Continue...</text>
+            <event>
+				<text>There's also a weapon that didn't blow up!</text>
+				<weapon name="GIFTLIST_FITTING_WEAPON_BAM"/>
+
+				<choice hidden="true">
+					<text>Continue...</text>
+					<event/>
+				</choice>
+			</event>
+        </choice>
 	</destroyed>
 	<deadCrew>
 		<text>Now that you've passed the test, the other gatekeepers allow you out of the sector, and hint that since you even managed to leave the ship in one piece, you get a free random deckhand!</text>
@@ -45,6 +81,42 @@ Events tied to the escape, surrender, death, or crewdeath of ships. From this ad
 		<autoReward level="HIGH">stuff</autoReward>
 		<damage amount="-7"/>
 		<crewMember amount="1"/>
+
+		<choice req="DJMOD_BAM_FISSUREBEAM" hidden="true" blue="true">
+			<text>(Bada beam) Your RK gear is detecting its own upgrade kit.</text>
+			<event>
+				<text>You extract the upgrade kit and get away.
+					You immediately apply it to your gear...
+				</text>
+				<remove name="DJMOD_BAM_FISSUREBEAM"/>
+
+				<choice hidden="true">
+					<text>Continue...</text>
+					<event>
+						<text>Your gear is now elite!</text>
+						<weapon name="DJMOD_BAM_FISSUREBEAM_ELITE"/>
+
+						<choice hidden="true">
+							<text>Continue...</text>
+							<event/>
+						</choice>
+					</event>
+				</choice>
+			</event>
+		</choice>
+
+		<choice hidden="true">
+            <text>Continue...</text>
+            <event>
+				<text>There's also a weapon that didn't blow up!</text>
+				<weapon name="GIFTLIST_FITTING_WEAPON_BAM"/>
+
+				<choice hidden="true">
+					<text>Continue...</text>
+					<event/>
+				</choice>
+			</event>
+        </choice>
 	</deadCrew>
 	<crew>
 		<crewMember type="rk_weaponlike" prop="0.10"/>
@@ -70,16 +142,88 @@ Events tied to the escape, surrender, death, or crewdeath of ships. From this ad
 	</surrender>
 	<destroyed>
 		<text>The ship is destroyed. The other gatekeepers give a solemn nod. "Whoever passed our coordinates along to you made a good choice, and so did you coming here. You are free to go! Have some free repairs too."</text>
-		<weapon name="GIFTLIST_FITTING_WEAPON_BAM"/>
+		<!-- <weapon name="GIFTLIST_FITTING_WEAPON_BAM"/> -->
 		<autoReward level="HIGH">stuff</autoReward>
 		<damage amount="-7"/>
+
+		<choice req="DJMOD_BAM_FISSUREBEAM" hidden="true" blue="true">
+			<text>(Bada beam) Your RK gear is detecting its own upgrade kit.</text>
+			<event>
+				<text>You extract the upgrade kit and get away.
+					You immediately apply it to your gear...
+				</text>
+				<remove name="DJMOD_BAM_FISSUREBEAM"/>
+
+				<choice hidden="true">
+					<text>Continue...</text>
+					<event>
+						<text>Your gear is now elite!</text>
+						<weapon name="DJMOD_BAM_FISSUREBEAM_ELITE"/>
+
+						<choice hidden="true">
+							<text>Continue...</text>
+							<event/>
+						</choice>
+					</event>
+				</choice>
+			</event>
+		</choice>
+
+		<choice hidden="true">
+            <text>Continue...</text>
+            <event>
+				<text>There's also a weapon that didn't blow up!</text>
+				<weapon name="GIFTLIST_FITTING_WEAPON_BAM"/>
+
+				<choice hidden="true">
+					<text>Continue...</text>
+					<event/>
+				</choice>
+			</event>
+        </choice>
 	</destroyed>
 	<deadCrew>
 		<text>Now that you've passed the test, the other gatekeepers allow you out of the sector, and hint that since you even managed to leave the ship in one piece, you get a free random deckhand!</text>
-		<weapon name="GIFTLIST_FITTING_WEAPON_BAM"/>
+		<!-- <weapon name="GIFTLIST_FITTING_WEAPON_BAM"/> -->
 		<autoReward level="HIGH">stuff</autoReward>
 		<damage amount="-7"/>
 		<crewMember amount="1"/>
+
+		<choice req="DJMOD_BAM_FISSUREBEAM" hidden="true" blue="true">
+			<text>(Bada beam) Your RK gear is detecting its own upgrade kit.</text>
+			<event>
+				<text>You extract the upgrade kit and get away.
+					You immediately apply it to your gear...
+				</text>
+				<remove name="DJMOD_BAM_FISSUREBEAM"/>
+
+				<choice hidden="true">
+					<text>Continue...</text>
+					<event>
+						<text>Your gear is now elite!</text>
+						<weapon name="DJMOD_BAM_FISSUREBEAM_ELITE"/>
+
+						<choice hidden="true">
+							<text>Continue...</text>
+							<event/>
+						</choice>
+					</event>
+				</choice>
+			</event>
+		</choice>
+
+		<choice hidden="true">
+            <text>Continue...</text>
+            <event>
+				<text>There's also a weapon that didn't blow up!</text>
+				<weapon name="GIFTLIST_FITTING_WEAPON_BAM"/>
+
+				<choice hidden="true">
+					<text>Continue...</text>
+					<event/>
+				</choice>
+			</event>
+        </choice>
 	</deadCrew>
 	<crew>
 		<crewMember type="rk_weaponlike" prop="0.10"/>
@@ -182,11 +326,12 @@ Events tied to the escape, surrender, death, or crewdeath of ships. From this ad
         </choice>
 	</deadCrew>
 	<crew>
-		<crewMember type="slug_knight" prop="0.20"/>
-		<crewMember type="phantom_wraith" prop="0.20"/>
+		<crewMember type="slug_knight" prop="0.10"/>
+		<crewMember type="phantom_wraith" prop="0.10"/>
 		<crewMember type="shell_scientist" prop="0.20"/>
 		<crewMember type="engi_separatist" prop="0.20"/>
 		<crewMember type="zoltan_devotee" prop="0.20"/>
+		<crewMember type="rk_stable_hologram" prop="0.20"/>
 	</crew>
 </ship>
 

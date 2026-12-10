@@ -97,7 +97,7 @@ REF MV v5.5.1:
 		No longer counts as a Technopath or Morph.
 
 	Inherited stats: takes 0.5 crew slot, immune to suffocation, 75% resistance to fire damage and stun, 0.8x movement speed.</desc>
-    <cost>55</cost>
+    <cost>50</cost>
     <title>Vexo</title>
     <short>Vexo</short>		<!-- this field doesn't show up anywhere in-game -->
     <rarity>0</rarity>
@@ -121,7 +121,69 @@ RK Punk crew
 ===================================================================================================
 -->
 
-<!-- Based on MV v5.5.1 blobrock aka "Morph imitating a Rockman"
+<!-- based on Zoltan Osmian Holograms, eldritch_thing, and Hektar Employee
+<crewBlueprint name="zoltan_osmian_hologram">
+    <desc>A hologram being projected by a miniature mobile hardlight emitter. While not sapient and only temporary, can do anything a normal crew member can.</desc>
+    <title>Hologram</title>
+    <short>Hologram</short>
+    <cost>45</cost>
+    <bp>4</bp>
+    <rarity>0</rarity>
+    <powerList>
+        <power>Will dissipate after 25 seconds</power>
+		<power>50 Max Health, immune to hazards. Cannot heal or be cloned.</power>
+		<power>Provides 1 power and can man systems at lvl2 skill level</power>
+    </powerList>
+</crewBlueprint> -->
+<crewBlueprint name="rk_stable_hologram">
+    <desc>(RK Punk) 'Just Holograms to whom the Punk gave better emitters for sentience and durability'. Somehow, you know that's at best not the full picture, at worst complete BS.
+		No longer counts as a Zoltan Osmian Hologram.
+	
+		Inherited stats: cannot heal or be cloned, passes through doors</desc>
+    <cost>75</cost>
+    <title>Stab-holo</title>
+    <short>S-holo</short>		<!-- this field doesn't show up anywhere in-game -->
+    <rarity>0</rarity>
+    <powerList>
+		<power>Active Ability: Inflict Madness on [style[color:ff3377]]everyone[[/style]] in the room. Enemies also lose health every second.</power>
+		<power>On death (except in events), 'Remakes' itself over 10 seconds of weakness, dealing 1 hull damage. [style[color:ff3377]]Madness, mind control, and being stunned or Remaking disable Remake[[/style]]</power>
+		<power>Health is 75</power>
+		<power>58% hazard resistance</power>
+		<power>COMBO: With Demicloners, spawns an Osmian Hologram who lives 25 seconds, even with Clonebay</power>
+		<power>Provides 1 power and can man systems at lvl2 skill level</power>
+		<!-- <power>Can man systems at lvl1 skill, skills improve slightly faster.</power> -->
+    </powerList>
+    <colorList>
+        <layer>
+            <color r="255" g="255" b="255" a="1"/>
+        </layer>
+    </colorList>
+</crewBlueprint>
+<crewBlueprint name="rk_stable_hologram_reviving">
+    <desc>(RK Punk) 'Just Holograms to whom the Punk gave better emitters for sentience and durability'. Somehow, you know that's at best not the full picture, at worst complete BS.
+		No longer counts as a Zoltan Osmian Hologram.
+	
+		Inherited stats: cannot heal or be cloned, 17% hazard resistance, passes through doors</desc>
+    <cost>80</cost>
+    <title>Stab-holo</title>
+    <short>S-holo</short>		<!-- this field doesn't show up anywhere in-game -->
+    <rarity>0</rarity>
+    <powerList>
+		<power>Active Ability: Inflict Madness on [style[color:ff3377]]everyone[[/style]] in the room. Enemies also lose health every second.</power>
+		<power>On death, 'Remakes' itself over 10 seconds of weakness, dealing 1 hull damage. [style[color:ff3377]]Madness, mind control, and being stunned or Remaking disable Remake[[/style]]</power>
+		<power>Health is 75</power>
+		<power>58% hazard resistance</power>
+		<power>COMBO: With Demicloners, spawns an Osmian Hologram who lives 25 seconds, even with Clonebay</power>
+		<power>Provides 1 power and can man systems at lvl2 skill level</power>
+    </powerList>
+    <colorList>
+        <layer>
+            <color r="255" g="255" b="255" a="1"/>
+        </layer>
+    </colorList>
+</crewBlueprint>
+
+<!-- unique Defromorius Based on MV v5.5.1 blobrock aka "Morph imitating a Rockman"
 <crewBlueprint name="unique_rk_engilanius_rockmorph"> -->
 <crewBlueprint name="unique_rk_defromorius">
     <desc>(RK Punk) An Engi Defender accidentally merged themselves with Rockman-Morph goo and Lanius bits. Became a RadiKal to escape Harmony torture. The body drains the air the head needs.
@@ -133,11 +195,11 @@ RK Punk crew
     <short>Amalgam</short>
     <rarity>0</rarity>
     <powerList>
-		<power>Active Ability: It and allies on the same ship take 0.7x damage from everything, and deal 1.5x damage. [Lasts 10 seconds. Cooldown 10 seconds.]</power>
+		<power>Active Ability: It and allies on the same ship take 0.7x damage from everything, and get 1.4x damage and movement speed. [Lasts 10 seconds. Cooldown 10 seconds.]</power>
         <power>Health increased to 311. Is cloned at 0.5x speed</power>
 		<power>Takes 0.2x damage from hazards</power>
 		<power>Attacks in melee combat at 2x speed</power>
-		<power>Remains controllable with Punk Harmony</power>
+		<power>Remains controllable with Punk Harmony, it made that</power>
     </powerList>
     <colorList>
         <layer>
@@ -157,7 +219,7 @@ RK Scorch crew
 		Counts as Ghost but not Goul or Vagabond.
 
 	Inherited Alpha Goul stats: hazard immune, ignores doors, 2x sabotage speed.</desc>
-    <cost>105</cost>
+    <cost>90</cost>
     <title>Uptor</title>
     <short>Uptor</short>
     <rarity>0</rarity>
@@ -169,7 +231,7 @@ RK Scorch crew
 		<power>Can't split, repair or extinguish</power>
 		<power>Current system is immune to fire. Current enemy system takes 1.6x fire damage instead</power>
 		<power>Movement speed 1.1x</power>
-		<power>Inflicts 1.5x damage in crew combat</power>
+		<power>Inflicts 1.2x damage in crew combat</power>
     </powerList>
     <colorList>
         <layer>
@@ -311,8 +373,8 @@ Fake / dummy crew
     <desc>(RK Bam gear) Someone had the insane idea to weave motile fiber-lead into muscles. 
 		
 		Your 'big' crew (Crystals, Lanius, Rockmen, Saltmen) have: 2.5x resistance to everything, deal 2.5x damage to everything.
-		[style[color:ff3377]]The weight makes them take 2 crew slots, create breaches while walking, and they can't repair.[[/style]]
-		Your other crew get a flat +75% repair speed from smaller fibers.
+		[style[color:ff3377]]The weight makes them take 2x crew slots, create breaches while walking, and they can't repair.[[/style]]
+		Your other crew get a flat +75% repair speed from smaller fibers. Even your Mantis could fix those breaches!
 
 		All your crew gain a flat +40% movement speed.
 	
@@ -699,7 +761,7 @@ RadiKal Bam+Punk+Scorch ( = BPS)
 
 <augBlueprint name="RK_BPS_SHIELD_OVER_MATTER">
     <title>Shield Over Matter</title>
-    <desc>(RK BPS gear) Provides an Energy Shield with an integrity of 10 hitpoints. (Does not stack with itself or other non-stacking Energy Shields)
+    <desc>(RK BPS gear) This result of a mad project led by RK 'Mr. Do' provides an Energy Shield with an integrity of 10 hitpoints. (Does not stack with itself or other non-stacking Energy Shields)
 		
 		Whenever you take hull damage, it has a 50% chance to restore 1 layer of Energy Shields but then [style[color:ff3377]]the room that was hit also catches fire (on top of any fire chance from the weapon that did the damage)[[/style]].</desc>
     <cost>200</cost>
@@ -922,7 +984,7 @@ REF Darkest Desires for MV 5.5.1:
 		
 	[X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu.
 	Does not stack with itself, but stacks with the internal version...</desc>
-    <cost>75</cost>		
+    <cost>65</cost>		
     <rarity>0</rarity>
     <stackable>false</stackable>
 </augBlueprint>
@@ -937,9 +999,18 @@ REF Darkest Desires for MV 5.5.1:
     <stackable>false</stackable>
 </augBlueprint>
 
+
+<augBlueprint name="INTERNAL_RK_BEAM_BALANCER">
+	<title>Beam Destabilizer</title>
+	<desc>Enemy beam and pinpoint weapons (and artilleries) charge 2.5 seconds slower for each Shield Piercing they have, and 1.5 second slower for each Hull Damage they can do (up to +10 seconds).</desc>
+	<cost>0</cost>
+	<rarity>0</rarity>
+	<stackable>false</stackable>
+</augBlueprint>
+
 <augBlueprint name="INTERNAL_DJMOD_DEMICLONER">
 	<title>Demicloners</title>
-	<desc>(RK Punk gear) These backpack-clonebay prototypes are infused with dark energies. They try to resurrect your crew if they die (not in events) when you don't have a real Clonebay.
+	<desc>(RK Punk gear) These backpack-clonebay prototypes are infused with dark energies. They try to resurrect your crew if they die without a Clonebay (not in events, or when affected by Madness).
 		At best, crew resurrect as their own lesser version (Soldier = default Human, etc.) If no lesser version exists, they become Morphs. When Morphs die, nothing happens.</desc>
 	<cost>0</cost>
 	<rarity>0</rarity>
@@ -948,12 +1019,12 @@ REF Darkest Desires for MV 5.5.1:
 <!-- External internalizable -->
 <augBlueprint name="EX_DJMOD_DEMICLONER">
     <title>[X] Demicloners</title>
-    <desc>The RadiKal Punk infused these backpack-clonebay prototypes with dark energies. These try to resurrect your crew if they die (not in events) when you don't have a real Clonebay.
+    <desc>(RK Punk gear) These backpack-clonebay prototypes are infused with dark energies. They try to resurrect your crew if they die without a Clonebay (not in events, or when affected by Madness).
 		At best, crew resurrect as their own lesser version (Soldier = default Human, etc.) If no lesser version exists, they become Morphs. When Morphs die, nothing happens.
 		
 	[X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu.
 	Does not stack with itself, but stacks with the internal version...</desc>
-    <cost>50</cost>
+    <cost>40</cost>
     <rarity>0</rarity>
     <stackable>false</stackable>
 </augBlueprint>
@@ -967,6 +1038,14 @@ REF Darkest Desires for MV 5.5.1:
 	<stackable>false</stackable>
 </augBlueprint>
 
+
+<augBlueprint name="INTERNAL_RK_EVASION_FROM_FIRE">
+	<title>Beforeburner</title>
+	<desc>While your Engines room is on fire, your ship has +10% evasion.</desc>
+	<cost>0</cost>
+	<rarity>0</rarity>
+	<stackable>false</stackable>
+</augBlueprint>
 
 <augBlueprint name="INTERNAL_RK_IN_FIRE_CREWBOOSTS">
 	<title>Hellion Wraps</title>
@@ -1040,7 +1119,7 @@ REF Darkest Desires for MV 5.5.1
 </augBlueprint>
 <augBlueprint name="JUDGE_BOON_RK_PUNK_CREW">
     <title>Boon of the RK Punk</title>
-    <desc>RadiKals heal and are cloned 40% faster.</desc>
+    <desc>RadiKals repair, heal, and are cloned 35% faster.</desc>
     <cost>0</cost>
     <rarity>0</rarity>
     <stackable>false</stackable>
@@ -1281,6 +1360,59 @@ REFS (TRC v2.6 for MV v5.5.1) Fangtian, and Goedendag (and it's the art size bas
 	<iconScale>0.8</iconScale>		<!-- Scales the weapon icon in equipment/store/hangar screens. Smaller numbers mean the image will be smaller there. -->
 </weaponBlueprint>
 
+<weaponBlueprint name="DJMOD_BAM_FISSUREBEAM_ELITE">
+	<type>BEAM</type>
+	<!-- <tip>tip_tile_beam</tip> Error if TRC isnt patched in. -->
+	<title>Elite 'Bada' Fissure Beam</title>
+	<short>'Bada' Beam+</short>
+	<desc>(RK Bam gear) Bada Beam with better damage and erosion.
+		Fissure Beams deal damage per tile rather than per room.</desc>
+	<tip>RK_lore_DJMOD_BAM_FISSUREBEAM</tip>
+	<damage>3</damage>
+	<sysDamage>0</sysDamage>
+
+	<mv-tileDamage method="2"/>
+	<sp>0</sp>
+	<fireChance>3</fireChance>
+	<breachChance>8</breachChance>
+	<stunChance>5</stunChance>
+	
+	<erosionChance>10</erosionChance>
+	<erosion>
+		<speed>4.250</speed>
+		<maxSpeed>4.250</maxSpeed>
+		<time>4</time>
+		<maxTime>12</maxTime>
+		<systemRepairMultiplier>1</systemRepairMultiplier>
+		<erodeShields>true</erodeShields>
+		<roomAnim renderLayer="2">
+			<anim animType="default" animBorder="0">invisible</anim>
+            <tileAnim>erosion_tile</tileAnim>
+			<wallAnim>erosion_wall</wallAnim>
+		</roomAnim>
+	</erosion>
+
+	<speed>5</speed>
+	<cooldown>19</cooldown>
+	<hullBust>1</hullBust>
+	<power>3</power>
+	<cost>140</cost>
+	<bp>5</bp>
+	<rarity>0</rarity>
+	<image>beam_contact</image>
+	
+	<!-- REFS: Spetum 45, Spontoon 65, Voulge 100, TRC Fangtian 128, Pike 170. -->
+	<length>61</length>
+	<launchSounds>
+		<sound>beam1</sound>
+		<sound>beam1_2</sound>
+	</launchSounds>
+	<weaponArt>djmod_bam_fissurebeam_elite</weaponArt>
+	<iconImage>beamH</iconImage>
+
+	<iconScale>0.8</iconScale>		<!-- Scales the weapon icon in equipment/store/hangar screens. Smaller numbers mean the image will be smaller there. -->
+</weaponBlueprint>
+
 <!-- Based on RK_HEAVY_POPPER_2 below. See its refs -->
 <weaponBlueprint name="RK_HEAVY_POPPER_1">
 	<type>BURST</type>
@@ -1474,7 +1606,7 @@ REFS (TRC v2.6 for MV v5.5.1) Fangtian, and Goedendag (and it's the art size bas
 	<stun>7</stun>
 	<cooldown>20</cooldown>		<!-- REFS: Heavy3 17s, BL3-shots5(3pow) 17s, BL4-shots8(4pow) 18s, Voulge(5pow) 25s -->
 	<power>4</power>
-	<cost>120</cost>
+	<cost>110</cost>
 	<bp>6</bp>
 	<rarity>0</rarity>
 	<projectiles>
@@ -1555,13 +1687,13 @@ REFS (TRC v2.6 for MV v5.5.1) Fangtian, and Goedendag (and it's the art size bas
 	<title>Radiation Repair Bomb</title>
 	<short>Rad Rep.</short>
 	<locked>1</locked>
-	<desc>(RK Punk gear) Uses banned compounds to repair systems, but [style[color:ff3377]]deals crew damage, crippling crew temporarily[[/style]].
+	<desc>(RK Punk gear) Uses banned compounds for quick repair, but [style[color:ff3377]]deals crew damage, crippling crew temporarily[[/style]].
 		
 		Can target your own ship. Conservative weapons use no power on their own but require the system itself to be powered.</desc>
 	<tip>lore_RK_BOMBLAUNCHER_ANTIBIO_REPAIR</tip>
 
 	<mv-aiSystemTarget system="damaged" ship="enemy"/>
-	<damage>0</damage>
+	<damage>-1</damage>
 	<sysDamage>-8</sysDamage>
 	<persDamage>4</persDamage>
 	<accuracyMod>30</accuracyMod>
@@ -2182,7 +2314,7 @@ Targeting specific systems, even has conditions:
 	<type>BURST</type>
 	<flavorType>Ion Blast</flavorType>
 	<title>Elite 'Rain of Ions'</title>
-	<short>Rain Ions</short>
+	<short>Rain Ions+</short>
 	
 	<desc>(RK Punk gear) Faster 'Rain of Ions', that can chain cooldown twice as much. A reminder of crazier times.
 		Still many weapons worth of blue options!</desc>
@@ -2342,7 +2474,7 @@ Targeting specific systems, even has conditions:
 	<shots>1</shots>
 	<sp>0</sp>
 
-	<cooldown>12</cooldown>
+	<cooldown>14</cooldown>
 	<power>0</power>
 	<mv-conservative/>
 
@@ -2413,6 +2545,212 @@ Targeting specific systems, even has conditions:
 	</hitShipSounds>
 	<weaponArt>bomblauncher_spider</weaponArt>
 	<iconImage>bomb</iconImage>
+</weaponBlueprint> -->
+
+<weaponBlueprint name="RK_FIRE_FLAK">
+	<type>BURST</type>
+	<drone_targetable>1</drone_targetable> 
+	<flavorType>Physical Projectile Blast</flavorType>
+	<drone_targetable>1</drone_targetable>
+	<title>'Emberspray'</title>
+	<tip>tip_charge</tip>
+	<short>Emberspray</short>
+	<desc>(RK Scorch gear) In addition to a normal projectile, this Flak charges a slightly slower 100% fire chance projectile that doesn't pop shields, dealing 15 crew damage. Can charge up to 4 times.</desc>
+	<tip>lore_RK_FIRE_FLAK</tip>
+
+	<radius>70</radius>
+	<damage>1</damage>
+	<simultaneousFire>true</simultaneousFire>
+	<shots>1</shots>
+	<sp>0</sp>
+	<fireChance>0</fireChance>
+	<breachChance>0</breachChance>
+	<cooldown>3.75</cooldown>
+	<power>3</power>
+
+	<chargeLevels>4</chargeLevels>
+
+	<cost>70</cost>
+	<bp>10</bp>
+
+	<speed>26</speed>
+	<rarity>0</rarity>
+	<spin>720</spin>
+	<projectiles>
+		<projectile count="1" fake="false">debris_med</projectile>
+		<projectile count="2" fake="true">debris_small</projectile>
+
+		<projectile count="1" fake="false" blueprint="RK_FIRE_FLAK_EMBERS">rk_emberspray_ember</projectile>
+	</projectiles>
+	<launchSounds>
+		<sound>flak</sound>
+	</launchSounds>
+	<hitShipSounds>
+		<sound>flakImpact1</sound>
+		<sound>flakImpact2</sound>
+		<sound>flakImpact3</sound>
+		<sound>flakImpact4</sound>
+	</hitShipSounds>
+	<hitShieldSounds>
+		<sound>hitShield1</sound>
+		<sound>hitShield2</sound>
+		<sound>hitShield3</sound>
+	</hitShieldSounds>
+	<missSounds>
+		<sound>miss</sound>
+	</missSounds>
+	<weaponArt>rk_emberspray</weaponArt>  
+	<iconImage>missile_charge</iconImage>
+</weaponBlueprint>
+<!-- REF: FLak Charger
+<weaponBlueprint name="SHOTGUN_CHARGE">
+	<type>BURST</type>
+	<drone_targetable>1</drone_targetable> 
+	<flavorType>Physical Projectile Blast</flavorType>
+	<drone_targetable>1</drone_targetable>
+	<title>Flak Charger</title>
+	<tip>tip_charge</tip>
+	<short>Flak Charge</short>
+	<desc>A specialized Flak cannon that can charge up to 3 shots!</desc>
+	<tooltip>Fires a blast of debris across a random area doing up to 3 damage.</tooltip>
+	<radius>45</radius>
+	<damage>1</damage>
+	<simultaneousFire>true</simultaneousFire>
+	<shots>1</shots>
+	<sp>0</sp>
+	<fireChance>0</fireChance>
+	<breachChance>2</breachChance>
+	<cooldown>3.5</cooldown>
+	<power>2</power>
+	<chargeLevels>3</chargeLevels>
+	<cost>65</cost>
+	<bp>10</bp>
+	<speed>26</speed>
+	<rarity>4</rarity>
+	<spin>720</spin>
+	<projectiles>
+		<projectile count="1" fake="false">debris_med</projectile>
+	</projectiles>
+	<launchSounds>
+		<sound>flak</sound>
+	</launchSounds>
+	<hitShipSounds>
+		<sound>flakImpact1</sound>
+		<sound>flakImpact2</sound>
+		<sound>flakImpact3</sound>
+		<sound>flakImpact4</sound>
+	</hitShipSounds>
+	<hitShieldSounds>
+		<sound>hitShield1</sound>
+		<sound>hitShield2</sound>
+		<sound>hitShield3</sound>
+	</hitShieldSounds>
+	<missSounds>
+		<sound>miss</sound>
+	</missSounds>
+	<weaponArt>shotgun_charge</weaponArt>  
+	<iconImage>missile_charge</iconImage>
+</weaponBlueprint> -->
+<weaponBlueprint name="RK_FIRE_FLAK_EMBERS">
+	<type>BURST</type>
+	<flavorType>Physical Projectile Blast</flavorType>
+	<drone_targetable>1</drone_targetable>
+	<title>Ignited Flak Gun</title>
+	<short>Fire Flak</short>
+	<tip>tip_flak</tip>
+	<desc>SHOULD NEVER SEE Fires flaming projectile with 100% fire.</desc>
+	<tooltip>Fires a blast of debris across a random area doing up to 7 damage.</tooltip>
+
+	<radius>140</radius>
+	<damage>0</damage>
+	<sysDamage>0</sysDamage>
+	<persDamage>1</persDamage>
+
+	<spin>720</spin>
+	<shots>1</shots>
+	<sp>0</sp>
+
+	<fireChance>10</fireChance>
+	<breachChance>0</breachChance>
+	<cooldown>1</cooldown>
+	<power>3</power>
+	<cost>999</cost>
+	<bp>10</bp>
+
+	<speed>25</speed>
+	<rarity>0</rarity>
+	<projectiles>
+		<projectile count="1" fake="false">rk_emberspray_ember</projectile>
+		<projectile count="1" fake="true">debris_small</projectile>
+	</projectiles>
+	<launchSounds>
+		<sound>flak</sound>
+	</launchSounds>
+	<hitShipSounds>
+		<sound>flakImpact1</sound>
+		<sound>flakImpact2</sound>
+		<sound>flakImpact3</sound>
+		<sound>flakImpact4</sound>
+	</hitShipSounds>
+	<hitShieldSounds>
+		<sound>hitShield1</sound>
+		<sound>hitShield2</sound>
+		<sound>hitShield3</sound>
+	</hitShieldSounds>
+	<missSounds>
+		<sound>miss</sound>
+	</missSounds>
+	<weaponArt>rk_emberspray</weaponArt> 
+	<!-- <weaponArt>rk_emberspray_fixvolley</weaponArt> -->
+	<iconImage>flak</iconImage>
+</weaponBlueprint>
+<!-- REF: Fire Flak
+<weaponBlueprint name="SHOTGUN_FIRE">
+	<type>BURST</type>
+	<flavorType>Physical Projectile Blast</flavorType>
+	<drone_targetable>1</drone_targetable>
+	<title>Ignited Flak Gun</title>
+	<short>Fire Flak</short>
+	<tip>tip_flak</tip>
+	<desc>Fires 4 flaming projectiles that have an increased chance to start a fire.</desc>
+	<tooltip>Fires a blast of debris across a random area doing up to 7 damage.</tooltip>
+	<radius>55</radius>
+	<damage>1</damage>
+	<spin>720</spin>
+	<shots>1</shots>
+	<sp>0</sp>
+	<fireChance>8</fireChance>
+	<breachChance>0</breachChance>
+	<cooldown>15</cooldown>
+	<power>3</power>
+	<cost>80</cost>
+	<bp>10</bp>
+	<speed>26</speed>
+	<rarity>5</rarity>
+	<projectiles>
+		<projectile count="1" fake="false">debris_large_fire</projectile>
+		<projectile count="3" fake="false">debris_med</projectile>
+		<projectile count="6" fake="true">debris_small</projectile>
+	</projectiles>
+	<launchSounds>
+		<sound>flak</sound>
+	</launchSounds>
+	<hitShipSounds>
+		<sound>flakImpact1</sound>
+		<sound>flakImpact2</sound>
+		<sound>flakImpact3</sound>
+		<sound>flakImpact4</sound>
+	</hitShipSounds>
+	<hitShieldSounds>
+		<sound>hitShield1</sound>
+		<sound>hitShield2</sound>
+		<sound>hitShield3</sound>
+	</hitShieldSounds>
+	<missSounds>
+		<sound>miss</sound>
+	</missSounds>
+	<weaponArt>shotgun_fire</weaponArt> 
+	<iconImage>flak</iconImage>
 </weaponBlueprint> -->
 
 <weaponBlueprint name="RK_OXY_FIREFILL_MISSILES">
@@ -2523,6 +2861,70 @@ Targeting specific systems, even has conditions:
 	<weaponArt>missiles_fire</weaponArt>
 	<iconImage>missile</iconImage>
 </weaponBlueprint> -->
+
+<weaponBlueprint name="RK_OXY_FIREFILL_MISSILES_ELITE">
+	<type>MISSILES</type>
+	<title>Elite Chimney</title>
+	<short>Chimney+</short>
+	<desc>(RK Scorch gear) Chimney with slightly more speed and accuracy. [style[color:ff3377]]Each shot ignites your Weapons room![[/style]]</desc>
+	<tip>RK_lore_RK_OXY_FIREFILL_MISSILES</tip>
+	<!-- <drone_targetable>1</drone_targetable> -->
+	<damage>3</damage>
+
+	<fireChance>10</fireChance>
+	<mv-fireFill/>
+
+	<breachChance>0</breachChance>
+	<stun>4</stun>
+
+	<mv-aiSystemTarget system="any"/>
+	<!-- <mv-aoe>
+		<sysDamage>1</sysDamage>
+		<persDamage>1</persDamage>
+	</mv-aoe> -->
+
+	<accuracyMod>25</accuracyMod>
+	<missiles>2</missiles>
+
+	<!-- ref speeds: mine=15 ion=30 missile=50, lasers 60, Hull 75, Hull2 90. -->
+    <speed>35</speed>		<!-- REFS: Mines = 15 speed. Phase ion (the slowest) = 25. Flak = 26 -->
+	<shots>1</shots>
+	<sp>10</sp>
+	<cooldown>14</cooldown>		<!-- REFS: Hermes(MISSILES_3): 15s, loot Hades 17s, Hades: 18s -->
+	<power>2</power>
+	<cost>100</cost>
+	<bp>6</bp>
+
+	<spawnCrew>
+		<number>1</number>
+		<race>rk_bottledoxygen</race>
+		<name>OXY</name>
+		<lifetime>15</lifetime>
+		<noSlot>true</noSlot>
+	</spawnCrew>
+	<crewSpawnChance>10</crewSpawnChance>
+
+	<rarity>0</rarity>
+	<image>rk_missile_firefill_oxygen</image>
+	
+	<launchSounds>
+		<sound>smallMissile1</sound>
+		<sound>smallMissile2</sound>
+	</launchSounds>
+	<hitShipSounds>
+		<sound>explosion_heavy</sound>
+	</hitShipSounds>
+	<hitShieldSounds>
+		<sound>hitShield1</sound>
+		<sound>hitShield2</sound>
+		<sound>hitShield3</sound>
+	</hitShieldSounds>
+	<missSounds>
+		<sound>miss</sound>
+	</missSounds>
+	<weaponArt>rk_misslauncher_firefill_oxygen_elite</weaponArt>
+	<iconImage>missile</iconImage>
+</weaponBlueprint>
 
 <!-- Console "LOAD MU_ROYAL_FIGHTER 8" to retest burn speed -->
 <weaponBlueprint name="RK_FOCUS_FIRE">
@@ -2740,14 +3142,14 @@ REFS: Dirk, Partisan, Gungnir, TRC's focus_fire, TRC_FOCUS_CONSERVATIVE (Poniard
 	<flavorType>Pinpoint</flavorType>
 	<title>'BPS Letter'</title>
 	<short>'BPS Lett.'</short>
-	<desc>(RK BPS gear) A weaker but more annoying Dirk, from a joint RadiKal team: lights fires, breaches, stuns, and hacks all at once.</desc>
+	<desc>(RK BPS gear) A weaker but more annoying Dirk, from a joint RadiKal team: lights fires, breaches (ignore tooltip adjusted chance), stuns, and hacks all at once.</desc>
 	<tip>RK_lore_RK_BPS_FOCUS_STATUS</tip>
 	<damage>1</damage>
 	<sysDamage>0</sysDamage>
 	<persDamage>0</persDamage>
 	<sp>1</sp>
 
-	<mv-hack duration="2.5"/>			<!-- REFS: Gungnir 6s(17s CD, length 85, loot.) -->
+	<mv-hack duration="2"/>			<!-- REFS: Gungnir 6s(17s CD, length 85, loot.) -->
 
 	<fireChance>10</fireChance>
 	<breachChance>10</breachChance>
@@ -3381,12 +3783,12 @@ REFS: Dirk, Partisan, Gungnir, TRC's focus_fire, TRC_FOCUS_CONSERVATIVE (Poniard
 	<tip>tip_bombs</tip>
 	<title>Shotphaser Drone</title>
 	<short>Shotph.</short>
-	<desc>(RK Punk gear) Fires 2 accelerated phase ions at the enemy ship, with low accuracy. Can wrecks Shields and disrupt systems, with a chance to stun.</desc>
+	<desc>(RK Punk gear) Fires 2 accelerated phase ions at the enemy ship, with low accuracy. Can wreck Shields and disrupt systems, with a chance to stun.</desc>
 	<power>3</power>
 	<cooldown>1000</cooldown>
 	<dodge>0</dodge>
 	<speed>8</speed>
-	<cost>90</cost>
+	<cost>80</cost>
 	<bp>3</bp>
 	<droneImage>rk_drone_shotphaser</droneImage>
 	<weaponBlueprint>RK_DRONE_SHOTPHASER</weaponBlueprint>
@@ -3652,7 +4054,7 @@ Theseus Missile Drone (TRC_COMBAT_MISSILE), Sally's spiders drone (Forgotten Rac
 <shipBlueprint name="PLAYER_SHIP_DJMOD_RAMMER_2" layout="djmod_rammer_b" img="djmod_rammer_b">
 	<class>RadiKal Bam Cruiser</class>
 	<name>RAMBADAM</name>
-	<desc>This RadiKal Bam flagship sacrifices various defenses for quick, blind, hardly sustainable destruction. Max weapons power: 10.</desc>
+	<desc>Max weapons power: 10. This RadiKal Bam flagship sacrifices various defenses for quick, blind, hardly sustainable destruction.</desc>
 	<!-- <unlock>Win with layout A to unlock this ship.</unlock> -->
 	<unlock id="ship_PLAYER_SHIP_DJMOD_RAMMER_2_unlock"/>
 	<systemList>
@@ -3667,7 +4069,7 @@ Theseus Missile Drone (TRC_COMBAT_MISSILE), Sally's spiders drone (Forgotten Rac
 		<doors max="2" power="1" room="1" start="false" img="room_doors_10">
 			<slot>
 				<direction>up</direction>
-				<number>0</number>
+				<number>1</number>
 			</slot>
 		</doors>
 		<drones max="8" power="2" room="16" start="true" img="room_drones_14" />
@@ -3693,7 +4095,7 @@ Theseus Missile Drone (TRC_COMBAT_MISSILE), Sally's spiders drone (Forgotten Rac
 		</pilot>
 		<sensors power="1" room="0" start="false" img="room_sensors">
 			<slot>
-				<direction>up</direction>
+				<direction>down</direction>
 				<number>1</number>
 			</slot>
 		</sensors>
@@ -3727,6 +4129,9 @@ Theseus Missile Drone (TRC_COMBAT_MISSILE), Sally's spiders drone (Forgotten Rac
 	<health amount="25" />
 	<maxPower amount="10" />
 	<aug name="LOCKED_DJMOD_COMBAT_SHIPVORE_RAM" />
+
+	<!-- <shieldImage>fr_player_gigantic</shieldImage>		NB: don't include "shields1" -->
+	<shieldImage>djmod_rammer_a</shieldImage>
 </shipBlueprint>
 
 
@@ -3787,7 +4192,7 @@ Theseus Missile Drone (TRC_COMBAT_MISSILE), Sally's spiders drone (Forgotten Rac
 		<temporal power="1" max="3" room="27" start="false" img="room_temporal_3" />
 		<weapons power="2" max="8" room="29" start="true" img="room_weapons_5">
 			<slot>
-				<direction>up</direction>
+				<direction>right</direction>
 				<number>1</number>
 			</slot>
 		</weapons>
@@ -3879,6 +4284,93 @@ Theseus Missile Drone (TRC_COMBAT_MISSILE), Sally's spiders drone (Forgotten Rac
 	<health amount="30" />
 	<maxPower amount="7" />
 	<aug name="RK_OWN_HARMONY_ON" />
+
+	<shieldImage>djmod_punker_a</shieldImage>
+</shipBlueprint>
+
+<shipBlueprint name="PLAYER_SHIP_DJMOD_PUNKER_3" layout="djmod_punker_c" img="djmod_punker_c">
+	<class>RadiKal Punk Cruiser</class>
+	<name>Techno Bulwark</name>
+	<desc>Max drones power: 10. This ship's previous captains were all killed or locked up for armed robbery, burglary, grand theft ship, kidnapping and ransom, illegal manufacturing, or unauthorized gambling. All for drone parts. Be better.</desc>
+	<unlock id="ship_PLAYER_SHIP_DJMOD_PUNKER_3_unlock"/>
+	<systemList>
+		<artillery power="1" max="3" room="15" start="true" weapon="DJMOD_ARTILLERY_LASER_PARTICLE" img="room_artillery_3" />
+		<battery power="1" room="9" start="true" img="room_battery" />
+		<cloaking power="1" room="13" start="false" img="room_cloaking" />
+		<clonebay power="1" room="10" start="false">
+			<slot>
+				<number>3</number>
+			</slot>
+		</clonebay>
+		<doors power="1" room="22" start="true" img="room_doors">
+			<slot>
+				<direction>up</direction>
+				<number>1</number>
+			</slot>
+		</doors>
+		<drones power="4" max="10" room="25" start="true" img="room_drones_15" />
+		<engines power="1" room="2" start="true" img="room_engines_2">
+			<slot>
+				<direction>down</direction>
+				<number>2</number>
+			</slot>
+		</engines>
+		<hacking power="2" room="14" start="true" img="room_hacking_8" />
+		<medbay power="1" room="10" start="false" img="room_medbay_3">
+			<slot>
+				<number>3</number>
+			</slot>
+		</medbay>
+		<mind power="1" room="20" start="false" img="room_mind_5" />
+		<oxygen power="1" room="12" start="false" img="room_oxygen" />
+		<pilot power="1" room="16" start="true" img="room_pilot_2">
+			<slot>
+				<direction>right</direction>
+				<number>1</number>
+			</slot>
+		</pilot>
+		<sensors power="1" room="8" start="true" img="room_sensors_3">
+			<slot>
+				<direction>right</direction>
+				<number>1</number>
+			</slot>
+		</sensors>
+		<shields power="1" max="8" room="3" start="true" img="room_shields_2">
+			<slot>
+				<direction>left</direction>
+				<number>0</number>
+			</slot>
+		</shields>
+		<teleporter power="1" room="7" start="false" />
+		<temporal power="1" room="11" start="false" />
+		<weapons power="2" room="4" start="true" img="room_weapons">
+			<slot>
+				<direction>up</direction>
+				<number>1</number>
+			</slot>
+		</weapons>
+	</systemList>
+	<weaponSlots>2</weaponSlots>
+	<droneSlots>4</droneSlots>
+	<weaponList missiles="0" count="2">
+		<weapon name="MODULAR_LASER_BASE_BIO" />
+	</weaponList>
+	<droneList drones="20" count="4">
+		<!-- <drone name="RK_ATKD_SHOTPHASER" /> -->
+		<drone name="MENDER" />
+		<drone name="FOREMAN_BOARDER_CHAOS" />
+	</droneList>
+	<health amount="30" />
+	<maxPower amount="8" />
+	<!-- <crewCount amount="1" class="technodirector" />
+	<crewCount amount="1" class="technomender" />
+	<crewCount amount="1" class="technoatom" />
+	<crewCount amount="1" class="technoavatar" /> -->
+	<aug name="RK_COMBAT_OFFENSE_DISABLER" />
+	<aug name="GAMBLING_MACHINE" />
+	<aug name="EX_DRONE_SPEED" />
+
+	<shieldImage>djmod_punker_a</shieldImage>
 </shipBlueprint>
 
 
@@ -4031,13 +4523,15 @@ Theseus Missile Drone (TRC_COMBAT_MISSILE), Sally's spiders drone (Forgotten Rac
 	<maxPower amount="8" />
 	<aug name="RK_SCORCH_SELF_2" />
 	<aug name="EX_BACKUP_DNA" />
+	
+	<shieldImage>rk_scorcher_a</shieldImage>
 </shipBlueprint>
 
 <shipBlueprint name="PLAYER_SHIP_RK_SCORCHER_3" layout="rk_scorcher_c" img="rk_scorcher_c">
 	<class>RadiKal Scorch Cruiser</class>
 	<name>Air Phoenix</name>
 	<unlock id="ship_PLAYER_SHIP_RK_SCORCHER_3_unlock"/>
-	<desc>An assistant said "Why can't this have an Oxygen system? Ship looks like it needs to jump or fall apart real quick. And don't you think that bird is a bit MFK-like?" Their body was never found. Max Weapons power: 10.</desc>
+	<desc>Max Weapons power: 10. An assistant said "Why can't this have an Oxygen system? Ship looks like it needs to jump or fall apart real quick. And don't you think that bird is a bit MFK-like?" Their body was never found.</desc>
 	<systemList>
 		<artillery power="1" max="4" room="18" start="true" weapon="DJMOD_ARTILLERY_MISSILE_FIRE" img="room_artillery_6" />
 		<battery power="1" room="17" start="false" img="room_battery_3" />
@@ -4104,11 +4598,13 @@ Theseus Missile Drone (TRC_COMBAT_MISSILE), Sally's spiders drone (Forgotten Rac
 	<maxPower amount="7" />
 	<aug name="RK_ENEMIES_CAN_BURN" />
 	<aug name="RK_SCORCH_PREIGNITER" />
+	
+	<shieldImage>rk_scorcher_a</shieldImage>
 </shipBlueprint>
 
 
 <shipBlueprint name="PLAYER_SHIP_DJMOD_SCORCH" layout="djmod_scorch" img="djmod_scorch">
-	<class>RadiKal Scorch Cruiser</class>
+	<class>RK Scorch Prototype Cruiser</class>
 	<name>Scorcher Prototype</name>
 	<unlock id="ship_PLAYER_SHIP_DJMOD_SCORCH_unlock"/>
 	<desc>This prototype RadiKal Scorch flagship was made obsolete by a newer version.</desc>
@@ -4180,6 +4676,8 @@ Theseus Missile Drone (TRC_COMBAT_MISSILE), Sally's spiders drone (Forgotten Rac
 	<maxPower amount="8" />
 	<aug name="RK_SCORCH_SELF" />
 	<aug name="RK_ENEMIES_CAN_BURN" />
+	
+	<shieldImage>rk_scorcher_a</shieldImage>
 </shipBlueprint>
 
 
@@ -4328,6 +4826,87 @@ Theseus Missile Drone (TRC_COMBAT_MISSILE), Sally's spiders drone (Forgotten Rac
 	<aug name="RK_ARROGANCE_SHIELD" />
 </shipBlueprint>
 
+
+<shipBlueprint name="PLAYER_SHIP_RK_CREWSER_DEFROMORIUS" layout="rk_crewser_defromorius" img="rk_crewser_defromorius">
+	<class>Defromorius' Crewser</class>
+	<name>Multideth</name>
+	<desc>To destroy the Harmony, Defromorius commissioned this alternate RK Punk flagship for its reactor and artillery support. Has far too many ways to kill and deal damage for its own good, but "--Pain: builds character--".</desc>
+	<unlock>Consult the advice of a certain tormented amalgam about a certain artifact to unlock this ship.</unlock>
+	<systemList>
+		<artillery power="2" max="3" room="7" start="true" weapon="DJMOD_ARTILLERY_LASER_PARTICLE" img="room_artillery_6" />
+		<battery power="1" room="14" start="false" img="room_battery_4" />
+		<cloaking power="1" room="2" start="false" img="room_cloaking_13" />
+		<clonebay power="1" room="8" start="false">
+			<slot>
+				<number>1</number>
+			</slot>
+		</clonebay>
+		<doors power="2" room="23" start="true" img="room_doors_rk_1x1_ns">
+			<slot>
+				<direction>up</direction>
+				<number>0</number>
+			</slot>
+		</doors>
+		<drones power="2" max="8" room="19" start="false" img="room_drones_16" />
+		<engines power="2" room="13" start="true" img="room_engines_8">
+			<slot>
+				<direction>left</direction>
+				<number>2</number>
+			</slot>
+		</engines>
+		<hacking power="1" room="9" start="true" img="room_hacking_10" />
+		<medbay power="2" room="8" start="true" img="room_medbay">
+			<slot>
+				<number>1</number>
+			</slot>
+		</medbay>
+		<mind power="1" room="10" start="true" img="room_mind_6" />
+		<oxygen power="1" room="15" start="true" img="room_oxygen_7" />
+		<pilot power="2" room="0" start="true" img="room_pilot_2">
+			<slot>
+				<direction>right</direction>
+				<number>1</number>
+			</slot>
+		</pilot>
+		<sensors power="2" room="4" start="true" img="room_sensors">
+			<slot>
+				<direction>down</direction>
+				<number>1</number>
+			</slot>
+		</sensors>
+		<shields power="2" max="8" room="18" start="false" img="room_shields_13">
+			<slot>
+				<direction>down</direction>
+				<number>3</number>
+			</slot>
+		</shields>
+		<teleporter power="2" room="1" start="true" />
+		<temporal power="1" room="22" start="true" />
+		<weapons power="4" room="3" start="true" img="room_weapons_7">
+			<slot>
+				<direction>up</direction>
+				<number>1</number>
+			</slot>
+		</weapons>
+	</systemList>
+	<weaponSlots>4</weaponSlots>
+	<droneSlots>2</droneSlots>
+	<weaponList missiles="5" count="4">
+		<weapon name="RK_KILLALL_BEAM_ELITE" />
+		<weapon name="RK_HEAVY_POPPER_2" />
+	</weaponList>
+	<droneList drones="10" count="2" />
+	<health amount="30" />
+	<maxPower amount="8" />
+	<!-- <crewCount amount="1" class="unique_rk_defromorius" />
+	<crewCount amount="1" class="rk_stable_hologram" />
+	<crewCount amount="1" class="slug_knight" />
+	<crewCount amount="1" class="human_legion_pyro" /> -->
+	<aug name="RK_OWN_HARMONY_ON" />
+	<aug name="RK_SCORCH_SELF" />
+	
+	<shieldImage>djmod_punker_a</shieldImage>
+</shipBlueprint>
 
 </FTL>
 

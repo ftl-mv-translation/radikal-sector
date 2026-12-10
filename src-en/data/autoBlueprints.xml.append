@@ -120,12 +120,17 @@ SEE ALSO: MV's BLUELIST_CREW_NOFIRE in hyperspace.xml
 <blueprintList name="RK_LIST_CREW_RADIKALS">
 	<name>rk_weaponlike</name>
 
+	<name>rk_stable_hologram</name>
+	<name>rk_stable_hologram_reviving</name>
 	<name>unique_rk_defromorius</name>
 
 	<name>rk_fireghost</name>
 </blueprintList>
 <blueprintList name="RK_LIST_CREW_RADIKALS_NO_UNIQUES">
 	<name>rk_weaponlike</name>
+	
+	<name>rk_stable_hologram</name>
+	<name>rk_stable_hologram_reviving</name>
 
 	<name>rk_fireghost</name>
 </blueprintList>
@@ -136,7 +141,14 @@ SEE ALSO: MV's BLUELIST_CREW_NOFIRE in hyperspace.xml
 	<name>rk_weaponlike</name>
 </blueprintList>
 <blueprintList name="RK_LIST_CREW_RK_PUNK">
+	<name>rk_stable_hologram</name>
+	<name>rk_stable_hologram_reviving</name>
+
 	<name>unique_rk_defromorius</name>
+</blueprintList>
+<blueprintList name="RK_LIST_CREW_RK_PUNK_NO_UNIQUES">
+	<name>rk_stable_hologram</name>
+	<name>rk_stable_hologram_reviving</name>
 </blueprintList>
 <blueprintList name="RK_LIST_CREW_RK_SCORCH">
 	<name>rk_fireghost</name>
@@ -466,12 +478,55 @@ Alphabetical order, not strength level order. Free Mantis and some others are se
 	<name>unique_mafan</name>
 </blueprintList>
 
+<blueprintList name="RK_LIST_BETTER_TEMP_OSMIHOLO">
+	<name>rk_stable_hologram</name>
+	<name>rk_stable_hologram_reviving</name>
+</blueprintList>
+
 <!-- Everyone who has NO defined downgrade goes here to become a Morph. Use as whitelist to avoid temp modded crew issues.
 Debated using a blacklist instead, to make it auto-work on modded crew, but sounds risky. -->
 <blueprintList name="RK_LIST_DEMICLONER_TO_DEFAULT">
 	<!-- <name>blob</name>		the final product. Not demicloned at all. -->
 	<name>unique_ooj</name>
 	<name>rk_weaponlike</name>
+
+	<name>techno</name>
+	<name>technoengi</name>
+	<name>technolanius</name>
+	<name>technoancient</name>
+	<name>technoavatar</name>
+	<name>technobattle</name>
+	<name>technobattle2</name>
+	<name>technoboarderion</name>
+	<name>technorepair</name>
+	<name>technodoctor</name>
+	<name>technomanning</name>
+	<name>technorecon</name>
+	<name>technoconstructor</name>
+	<name>technoproducer</name>
+	<name>technograzier</name>
+	<name>technoatom</name>
+	<name>technodirector</name>
+	<name>technomender</name>
+	<name>technoroomba</name>
+	<name>technoa55</name>
+	<name>technogana</name>
+
+	<name>gold</name>
+	<name>goldsoldier</name>
+	<name>golddefend</name>
+	<name>goldcrusader</name>
+	<name>goldsentinel</name>
+	<name>goldsuzerain</name>
+	<name>goldwarlord</name>
+	<name>goldsabo</name>
+	<name>goldwelder</name>
+	<name>goldpraetor</name>
+	<name>goldcultivator</name>
+	<name>goldtoxic</name>
+	<name>goldampere</name>
+	<name>goldroyal</name>
+	<name>goldqueen</name>
 
 
 	<name>cognitive</name>
@@ -740,7 +795,7 @@ For Demicloners End.
 	<name>RK_BPS_SHIELD_OVER_MATTER</name>
 </blueprintList>
 
-<!-- By subfaction  -->
+<!-- By subfaction - Mostly for reference, not used. -->
 <blueprintList name="SHOP_ITEM_RK_ALL_AUGMENTS">
 	<name>RK_COMBAT_AUTO_SYS_REPAIR</name>
 	<name>RK_BAM_DIVINE_ARMOR</name>
@@ -806,7 +861,21 @@ For Demicloners End.
 	<name>RK_BPS_SHIELD_OVER_MATTER</name>
 </blueprintList>
 
-<blueprintList name="GIFTLIST_RK_ALL_NON_PROBLEMATIC_AUGMENTS">		<!-- Doesn't have the most problematic ones -->
+<!-- _CHEAP are for discount gear events -->
+<blueprintList name="SHOP_ITEM_RK_CHEAP_AUGMENTS">
+	<name>RK_COMBAT_HACK_FLEET</name>
+	<name>RK_COMBAT_OXYGENIZER</name>
+</blueprintList>
+<blueprintList name="SHOP_ITEM_RK_CHEAP_CREW">
+	<name>rk_weaponlike</name>
+</blueprintList>
+<blueprintList name="SHOP_ITEM_RK_CHEAP_WEAPONS">
+	<name>RK_HEAVY_POPPER_1</name>
+	<name>RK_BOMBLAUNCHER_ANTIBIO_REPAIR</name>
+	<name>RK_BOMBLAUNCHER_OXYBOTTLE</name>
+</blueprintList>
+
+<blueprintList name="GIFTLIST_RK_ALL_NON_PROBLEMATIC_AUGMENTS">
 	<name>RK_COMBAT_AUTO_SYS_REPAIR</name>
 	<name>RK_BAM_DIVINE_ARMOR</name>
 	<name>DJMOD_COMBAT_SHIPVORE_RAM</name>
@@ -816,7 +885,7 @@ For Demicloners End.
 	<name>EX_RK_CHOKING_IS_FINE</name>
 
 	<name>RK_ARROGANCE_SHIELD</name>
-	<name>RK_COMBAT_ACE_CONSOLE</name>
+	<!-- <name>RK_COMBAT_ACE_CONSOLE</name> -->
 	<name>RK_COMBAT_OFFENSE_DISABLER</name>
 	<name>RK_COMBAT_DEFENSE_REMOVER</name>
 	<name>RK_COMBAT_HACK_FLEET</name>
@@ -864,6 +933,7 @@ RK and RK-thematic WEAPON lists
 ============================================================= -->
 <blueprintList name="LIST_WEAPONS_RADIKAL">
 	<name>DJMOD_BAM_FISSUREBEAM</name>
+	<name>DJMOD_BAM_FISSUREBEAM_ELITE</name>
 	<name>RK_HEAVY_POPPER_1</name>
 	<name>RK_HEAVY_POPPER_2</name>
 	<name>RK_HEAVY_POPPER_3</name>
@@ -878,8 +948,10 @@ RK and RK-thematic WEAPON lists
 	<name>RK_SHOTPHASER</name>
 
 	<name>RK_BOMBLAUNCHER_OXYBOTTLE</name>
+	<name>RK_FIRE_FLAK</name>
 	<name>RK_FOCUS_FIRE</name>
 	<name>RK_OXY_FIREFILL_MISSILES</name>
+	<name>RK_OXY_FIREFILL_MISSILES_ELITE</name>
 	<name>DJMOD_RAIN_OF_FIRE</name>
 	
 	<name>RK_BPS_FOCUS_STATUS</name>
@@ -901,6 +973,7 @@ RK and RK-thematic WEAPON lists
 	<name>RK_SHOTPHASER</name>
 
 	<name>RK_BOMBLAUNCHER_OXYBOTTLE</name>
+	<name>RK_FIRE_FLAK</name>
 	<name>RK_FOCUS_FIRE</name>
 	<name>RK_OXY_FIREFILL_MISSILES</name>
 	<name>DJMOD_RAIN_OF_FIRE</name>
@@ -933,6 +1006,7 @@ RK and RK-thematic WEAPON lists
 	<name>RK_SHOTPHASER</name>
 
 	<name>RK_BOMBLAUNCHER_OXYBOTTLE</name>
+	<name>RK_FIRE_FLAK</name>
 	<name>RK_FOCUS_FIRE</name>
 	<name>RK_OXY_FIREFILL_MISSILES</name>
 	<name>DJMOD_RAIN_OF_FIRE</name>
@@ -956,6 +1030,7 @@ RK and RK-thematic WEAPON lists
 
 <blueprintList name="SHOP_ITEM_WEAPONS_RK_SCORCH">
 	<name>RK_BOMBLAUNCHER_OXYBOTTLE</name>
+	<name>RK_FIRE_FLAK</name>
 	<name>RK_FOCUS_FIRE</name>
 	<name>RK_OXY_FIREFILL_MISSILES</name>
 	<name>DJMOD_RAIN_OF_FIRE</name>
@@ -985,6 +1060,7 @@ RK and RK-thematic WEAPON lists
 	<name>RK_SHOTPHASER</name>
 
 	<name>RK_BOMBLAUNCHER_OXYBOTTLE</name>
+	<name>RK_FIRE_FLAK</name>
 	<name>RK_FOCUS_FIRE</name>
 	<name>RK_OXY_FIREFILL_MISSILES</name>
 	<name>DJMOD_RAIN_OF_FIRE</name>
@@ -1280,6 +1356,67 @@ RK and RK-thematic WEAPON lists
 	<name>zoltan_osmian</name>
 </blueprintList>
 
+<blueprintList name="RK_LIST_HIDEOUT_AUGMENTS_SHIP">
+	<name>ANTI_VIRUS</name>
+	<name>PDS_DISABLE</name>
+	<name>SYSTEM_CASING_NEW</name>
+
+	<name>ANTICOAL_AUG</name>
+
+	<name>KERNEL_REPLICATOR</name>
+	<name>SOLAR_PANELS</name>
+	<name>WOOD_PLATING</name>
+
+	<name>ENERGY_SHIELD</name>
+
+	<name>CRYSTAL_ARMOR</name>
+
+	<name>REGEN_ARMOR</name>
+
+	<name>ROCK_ARMOR</name>
+
+	<name>MODULAR_STORE</name>
+
+	<name>ASTROMETRICS</name>
+	<name>EX_PAYLOAD_CREATOR</name>
+	<name>FTL_JUMPER_SCANNER</name>
+	<name>SUICIDE_BUTTON</name>		<!-- 15 dmg to both ships -->
+</blueprintList>
+
+<blueprintList name="RK_LIST_HIDEOUT_AUGMENTS_CREW">
+	<name>CREW_FIREARMS</name>
+	<name>NANOBOT_DEFENSE_SYSTEM</name>
+	<name>SPEED_SUITS</name>
+	
+	<name>DEATH_VESTS</name>
+
+	<name>NANITE_GAS</name>
+	<name>REGEN_GAS</name>
+	<name>TOXIC_GAS</name>
+	
+	<name>MORPH_DATABASE</name>
+
+	<name>CARETAKER_BUFF</name>
+	<name>SPORE_AIR_BUFF</name>
+
+	<name>CREW_STIMS</name>
+	<name>SUPER_CREW_STIMS</name>
+	<name>SUZERAIN_CREW_STIMS</name>
+
+	<name>SLUG_GEL</name>
+	<name>HEKTAR_GEL</name>
+
+	<name>OSMIAN_BATTERIES</name>
+
+	<name>UNION_JACKETS</name>
+</blueprintList>
+
+<blueprintList name="RK_LIST_HIDEOUT_AUGMENTS_CHAOS">
+	<name>ANTICOAL_AUG_CHAOS</name>
+	<name>CHAOS</name>
+	<name>RHYME_SHIELDS</name>
+</blueprintList>
+
 <!-- 
 ==================================================================================================================================
 ==================================================================================================================================
@@ -1298,8 +1435,8 @@ RK and RK-thematic WEAPON lists
 		<mind power="1" max="2" room="6" start="false" />
 		<oxygen power="1" max="1" room="3" start="true" />
 		<pilot power="1" max="1" room="2" start="true" />
-		<shields power="3" max="6" room="0" start="true" />
-		<weapons power="2" max="3" room="5" start="true" />
+		<shields power="3" max="5" room="0" start="true" />
+		<weapons power="1" max="3" room="5" start="true" />
 
 		<clonebay power="1" max="2" room="7" start="false" />
 		<medbay power="1" max="2" room="7" start="false" />
@@ -1315,7 +1452,7 @@ RK and RK-thematic WEAPON lists
 		<weapon name="ENERGY_2_PLAYER" />
 		<weapon name="LIST_WEAPONS_ZOLTAN" />
 	</weaponList>
-	<!-- Drone powercosts: 1, 2, 3, ? -->
+	<!-- Drone powercosts: 1, 2.      3, ? -->
 	<droneList drones="6" count="2">
 		<drone name="REPAIR" />
 		<drone name="COMBAT_1_LASER" />
@@ -1323,7 +1460,7 @@ RK and RK-thematic WEAPON lists
 		<drone name="LIST_DRONES_ZOLTAN" /> -->
 	</droneList>
 	<health amount="10" />
-	<maxPower amount="10" />
+	<maxPower amount="9" />
 	<crewCount amount="4" max="6" class="zoltan" />
 	<boardingAI>sabotage</boardingAI>
 	<aug name="ANCIENT_SHIELD" />
@@ -1355,11 +1492,11 @@ RK and RK-thematic WEAPON lists
 <shipBlueprint name="RK_A_ZOLTAN_POLICE_NUMBER2" layout="mu_zoltan_investigator" img="mu_zoltan_investigator_elite">
 	<class>A-RK.S.S. Peace-Keeping Quartermaster</class>
 	<systemList>
-		<engines power="2" max="4" room="4" start="true" />
+		<engines power="2" max="3" room="4" start="true" />
 		<oxygen power="1" max="2" room="3" start="true" />
 		<pilot power="1" max="3" room="1" start="true" />
-			<shields power="4" max="7" room="5" start="true" />
-		<weapons power="2" max="6" room="2" start="true" />
+			<shields power="4" max="6" room="5" start="true" />
+		<weapons power="2" max="5" room="2" start="true" />
 
 		<cloaking power="1" max="2" room="0" start="true" />
 		<drones power="3" max="4" room="6" start="true" />
@@ -1374,7 +1511,7 @@ RK and RK-thematic WEAPON lists
 		<weapon name="ENERGY_2_PLAYER" />
 		<weapon name="LIST_WEAPONS_ZOLTAN" />
 	</weaponList>
-	<!-- Drone powercosts: 1, 2, 3, ? -->
+	<!-- Drone powercosts: 1, 2.          3, ? -->
 	<droneList drones="3" count="2">
 		<drone name="REPAIR" />
 		<drone name="COMBAT_1_BEAM" />
@@ -1419,12 +1556,12 @@ RK and RK-thematic WEAPON lists
 		<medbay power="1" max="2" room="4" start="true" />
 		<oxygen power="1" max="2" room="2" start="true" />
 		<pilot power="1" max="2" room="3" start="true" />
-			<shields power="5" max="8" room="0" start="true" />
+			<shields power="5" max="7" room="0" start="true" />
 		<teleporter power="1" max="2" room="1" start="false" />
 		<weapons power="3" max="6" room="7" start="true" />
 
 		<clonebay power="1" max="2" room="4" start="true" />
-		<drones power="5" max="7" room="5" start="true" />
+		<drones power="6" max="7" room="5" start="true" />
 
 		<!-- <mind power="1" max="3" room="0" start="false" /> 		It's Shields, Not enough rooms -->
 	</systemList>
@@ -1437,15 +1574,15 @@ RK and RK-thematic WEAPON lists
 		<weapon name="MISSILES_2" />
 		<weapon name="LIST_WEAPONS_ZOLTAN" />
 	</weaponList>
-	<!-- Drone powercosts: 1, 2, 3, (2) -->
-	<droneList drones="12" count="3">
+	<!-- Drone powercosts: 1, 2, 3.    (2, ?) -->
+	<droneList drones="8" count="3">
 		<drone name="REPAIR" />
 		<drone name="ENERGY_1_AMP2" />
 		<drone name="BATTLETOG2_BOARDER" />
 		<!-- <drone name="COMBAT_1_BEAM" /> -->
 		<!-- <drone name="LIST_DRONES_ZOLTAN" /> -->
 	</droneList>
-	<health amount="22" />
+	<health amount="20" />
 	<maxPower amount="16" />
 	<crewCount amount="6" max="8" class="zoltan" />
 	<boardingAI>sabotage</boardingAI>
@@ -1922,6 +2059,9 @@ RK and RK-thematic WEAPON lists
 	<aug name="NO_GHOST" />
 	<aug name="UPG_WEAPONS_PERFORMANCE" />		<!-- NOT the right one for player, but has enemy combat icon. -->
 	<aug name="RK_ARROGANCE_SHIELD" />
+
+	<!-- TEMP TESTING -->
+	<aug name="INTERNAL_RK_BEAM_BALANCER" />
 </shipBlueprint>
 <!-- <shipBlueprint name="MU_AUTO_INSTIGATOR" layout="mu_auto_instigator" img="mu_auto_instigator">
 	<class>Auto-Instigator</class>
@@ -2660,8 +2800,12 @@ LIST_CREW_PARAGON_UNIQUE
 </mod:findName>
 <mod:findName type="blueprintList" name="LIST_CREW_ALIENS">
 	<mod-append:name>rk_weaponlike</mod-append:name>
-	<mod-append:name>rk_fireghost</mod-append:name>
+	
+	<mod-append:name>rk_stable_hologram</mod-append:name>
+	<mod-append:name>rk_stable_hologram_reviving</mod-append:name>
 	<mod-append:name>unique_rk_defromorius</mod-append:name>
+
+	<mod-append:name>rk_fireghost</mod-append:name>
 </mod:findName>
 <!-- 
 LIST_CREW_PETS
@@ -2675,10 +2819,13 @@ LIST_CREW_SEPARATIST_FUGITIVE
 <mod:findName type="blueprintList" name="LIST_CREW_METAL">
 	<mod-append:name>unique_rk_defromorius</mod-append:name>
 </mod:findName>
-<!-- 
-LIST_CREW_POWER
--->
+
+<mod:findName type="blueprintList" name="LIST_CREW_POWER">
+	<mod-append:name>rk_stable_hologram</mod-append:name>
+</mod:findName>
+
 <mod:findName type="blueprintList" name="LIST_CREW_ELITE">
+	<mod-append:name>rk_stable_hologram</mod-append:name>
 	<mod-append:name>rk_fireghost</mod-append:name>
 </mod:findName>
 <!-- 
@@ -2710,7 +2857,7 @@ LIST_CREW_HARMONY
 LIST_CREW_DEFENDER
 LIST_VARIANT_SEPARATIST
 -->
-<mod:findName type="blueprintList" name="LIST_CREW_NOTHARMONY">
+<mod:findName type="blueprintList" name="LIST_CREW_NOTHARMONY">		<!-- Separatists, Turzil -->
 	<mod-append:name>unique_rk_defromorius</mod-append:name>
 </mod:findName>
 <!-- 
@@ -2790,8 +2937,14 @@ LIST_CREW_QUEEN
 
 LIST_BUTLER and other drone lists...
 LIST_CREW_MORPH and all the other morph lists...
-
 -->
+
+
+<mod:findName type="blueprintList" name="LIST_CREW_PIRATE_ELITE_RANDOM">
+	<mod-append:name>rk_fireghost</mod-append:name>
+</mod:findName>
+
+
 <mod:findName type="blueprintList" name="LIST_CREW_UNIQUE_CRAPBUCKET">
 	<mod-append:name>unique_rk_defromorius</mod-append:name>
 </mod:findName>
@@ -2819,6 +2972,7 @@ LIST_CREW_MORPH and all the other morph lists...
 	<name>EX_RK_CHOKING_IS_FINE</name>
 	
 	<name>DJMOD_BAM_FISSUREBEAM</name>
+	<name>DJMOD_BAM_FISSUREBEAM_ELITE</name>
 	<name>RK_HEAVY_POPPER_1</name>
 	<name>RK_HEAVY_POPPER_2</name>
 	<name>RK_HEAVY_POPPER_3</name>
@@ -2856,8 +3010,10 @@ LIST_CREW_MORPH and all the other morph lists...
 	<name>RK_WEAPONS_ON_FIRE</name>
 	
 	<name>RK_BOMBLAUNCHER_OXYBOTTLE</name>
+	<name>RK_FIRE_FLAK</name>
 	<name>RK_FOCUS_FIRE</name>
 	<name>RK_OXY_FIREFILL_MISSILES</name>
+	<name>RK_OXY_FIREFILL_MISSILES_ELITE</name>
 	<name>DJMOD_RAIN_OF_FIRE</name>
 </blueprintList>
 <blueprintList name="JUDGELIST_ROCK_RK_BPS_EQUIPMENT">
@@ -2868,17 +3024,6 @@ LIST_CREW_MORPH and all the other morph lists...
 	<name>DJMOD_LASER_BPS</name>
 	<name>DJMOD_LASER_BPS_ELITE</name>
 </blueprintList>
-
-<!-- REF: Darkest Desire v4.1.4 for MV v5.5.1:
-<blueprintList name="JUDGELIST_ROCK_DEEPONE_GEAR">
-	<name>DEEPONE_JELLYFISH</name>
-	<name>DEEPONE_JELLYFISH_ELITE</name>
-	<name>TWILIGHT_INEXORABLE</name>
-	<name>TWILIGHT_INEXORABLE_PLAYER</name>
-	<name>SHOTGUN_DARKGOD</name>
-	<name>LASER_DARKGOD</name>
-	...
-</blueprintList> -->
 
 <!-- (Marker straight from MV)
 ////////////////////////////////////////////////////////////////////////////////////
@@ -2951,6 +3096,7 @@ LIST_SLAVES_GREAT
 	<mod-append:name>RK_SHOTPHASER</mod-append:name>
 
 	<mod-append:name>RK_BOMBLAUNCHER_OXYBOTTLE</mod-append:name>
+	<mod-append:name>RK_FIRE_FLAK</mod-append:name>
 	<mod-append:name>RK_FOCUS_FIRE</mod-append:name>
 	<mod-append:name>RK_OXY_FIREFILL_MISSILES</mod-append:name>
 	<mod-append:name>DJMOD_RAIN_OF_FIRE</mod-append:name>
@@ -2985,8 +3131,12 @@ LIST_SLAVES_GREAT
 </mod:findName>
 
 <mod:findName type="blueprintList" name="LIST_CONTRABAND_WEP_SMUGGLER_DELUXE">
+	<mod-append:name>DJMOD_BAM_FISSUREBEAM_ELITE</mod-append:name>
+	
 	<mod-append:name>RK_KILLALL_BEAM_ELITE</mod-append:name>
 	<mod-append:name>RK_RAIN_OF_ION_ELITE</mod-append:name>
+	
+	<mod-append:name>RK_OXY_FIREFILL_MISSILES_ELITE</mod-append:name>
 	
 	<mod-append:name>DJMOD_LASER_BPS_ELITE</mod-append:name>
 </mod:findName>
@@ -3054,6 +3204,7 @@ LIST_SLAVES_GREAT
 -->
 <mod:findName type="blueprintList" name="LIST_WEAPONS_ALL">
 	<mod-append:name>DJMOD_BAM_FISSUREBEAM</mod-append:name>
+	<mod-append:name>DJMOD_BAM_FISSUREBEAM_ELITE</mod-append:name>
 	<mod-append:name>RK_HEAVY_POPPER_1</mod-append:name>
 	<mod-append:name>RK_HEAVY_POPPER_2</mod-append:name>
 	<mod-append:name>RK_HEAVY_POPPER_3</mod-append:name>
@@ -3068,8 +3219,10 @@ LIST_SLAVES_GREAT
 	<mod-append:name>RK_SHOTPHASER</mod-append:name>
 
 	<mod-append:name>RK_BOMBLAUNCHER_OXYBOTTLE</mod-append:name>
+	<mod-append:name>RK_FIRE_FLAK</mod-append:name>
 	<mod-append:name>RK_FOCUS_FIRE</mod-append:name>
 	<mod-append:name>RK_OXY_FIREFILL_MISSILES</mod-append:name>
+	<mod-append:name>RK_OXY_FIREFILL_MISSILES_ELITE</mod-append:name>
 	<mod-append:name>DJMOD_RAIN_OF_FIRE</mod-append:name>
 
 	<mod-append:name>RK_BPS_FOCUS_STATUS</mod-append:name>
@@ -3081,6 +3234,7 @@ LIST_SLAVES_GREAT
 <!-- MV says: "doesnt include enemy weapons, god killer, or alternative variants of weapons with multiple kinds" -->
 <mod:findName type="blueprintList" name="LIST_WEAPONS_ALL_CRAPBUCKET">
 	<mod-append:name>DJMOD_BAM_FISSUREBEAM</mod-append:name>
+	<mod-append:name>DJMOD_BAM_FISSUREBEAM_ELITE</mod-append:name>
 	<mod-append:name>RK_HEAVY_POPPER_1</mod-append:name>
 	<mod-append:name>RK_HEAVY_POPPER_2</mod-append:name>
 	<mod-append:name>RK_HEAVY_POPPER_3</mod-append:name>
@@ -3088,17 +3242,22 @@ LIST_SLAVES_GREAT
 
 	<mod-append:name>RK_BOMBLAUNCHER_ANTIBIO_REPAIR</mod-append:name>
 	<mod-append:name>RK_KILLALL_BEAM</mod-append:name>
+	<mod-append:name>RK_KILLALL_BEAM_ELITE</mod-append:name>
 	<mod-append:name>RK_MISSLAUNCHER_2_BATTERY</mod-append:name>
 	<mod-append:name>RK_RAIN_OF_ION</mod-append:name>
+	<mod-append:name>RK_RAIN_OF_ION_ELITE</mod-append:name>
 	<mod-append:name>RK_SHOTPHASER</mod-append:name>
 
 	<mod-append:name>RK_BOMBLAUNCHER_OXYBOTTLE</mod-append:name>
+	<mod-append:name>RK_FIRE_FLAK</mod-append:name>
 	<mod-append:name>RK_FOCUS_FIRE</mod-append:name>
 	<mod-append:name>RK_OXY_FIREFILL_MISSILES</mod-append:name>
+	<mod-append:name>RK_OXY_FIREFILL_MISSILES_ELITE</mod-append:name>
 	<mod-append:name>DJMOD_RAIN_OF_FIRE</mod-append:name>
 
 	<mod-append:name>RK_BPS_FOCUS_STATUS</mod-append:name>
 	<mod-append:name>DJMOD_LASER_BPS</mod-append:name>
+	<mod-append:name>DJMOD_LASER_BPS_ELITE</mod-append:name>
 </mod:findName>
 
 <!-- MV just says: "blast proof augment". Huh? -->
@@ -3106,6 +3265,7 @@ LIST_SLAVES_GREAT
 	<mod-append:name>RK_UNLOADER</mod-append:name>
 	<mod-append:name>RK_MISSLAUNCHER_2_BATTERY</mod-append:name>
 	<mod-append:name>RK_OXY_FIREFILL_MISSILES</mod-append:name>
+	<mod-append:name>RK_OXY_FIREFILL_MISSILES_ELITE</mod-append:name>
 	<mod-append:name>DJMOD_RAIN_OF_FIRE</mod-append:name>
 </mod:findName>
 
@@ -3157,6 +3317,7 @@ BLUELIST_RIFT
 
 	<mod-append:name>RK_BOMBLAUNCHER_OXYBOTTLE</mod-append:name>
 	<mod-append:name>RK_OXY_FIREFILL_MISSILES</mod-append:name>
+	<mod-append:name>RK_OXY_FIREFILL_MISSILES_ELITE</mod-append:name>
 	<mod-append:name>DJMOD_RAIN_OF_FIRE</mod-append:name>
 </mod:findName>
 
@@ -3196,12 +3357,14 @@ BLUELIST_WEAPONS_RECYCLER
 <!--MV says "does not include pinpoints" -->
 <mod:findName type="blueprintList" name="BLUELIST_BEAMS_ALL">
 	<mod-append:name>DJMOD_BAM_FISSUREBEAM</mod-append:name>
+	<mod-append:name>DJMOD_BAM_FISSUREBEAM_ELITE</mod-append:name>
 	<mod-append:name>RK_KILLALL_BEAM</mod-append:name>
 	<mod-append:name>RK_KILLALL_BEAM_ELITE</mod-append:name>
 </mod:findName>
 
 <mod:findName type="blueprintList" name="BLUELIST_BEAMS_DAMAGE">
 	<mod-append:name>DJMOD_BAM_FISSUREBEAM</mod-append:name>
+	<mod-append:name>DJMOD_BAM_FISSUREBEAM_ELITE</mod-append:name>
 </mod:findName>
 
 <mod:findName type="blueprintList" name="BLUELIST_FOCUS_ALL">
@@ -3216,10 +3379,12 @@ BLUELIST_WEAPONS_RECYCLER
 
 <mod:findName type="blueprintList" name="BLUELIST_WEAPONS_BEAM_POWERFUL">
 	<mod-append:name>DJMOD_BAM_FISSUREBEAM</mod-append:name>
+	<mod-append:name>DJMOD_BAM_FISSUREBEAM_ELITE</mod-append:name>
 </mod:findName>
 
 <mod:findName type="blueprintList" name="BLUELIST_WEAPONS_HEAVY">
 	<mod-append:name>DJMOD_BAM_FISSUREBEAM</mod-append:name>
+	<mod-append:name>DJMOD_BAM_FISSUREBEAM_ELITE</mod-append:name>
 	<mod-append:name>RK_HEAVY_POPPER_1</mod-append:name>
 	<mod-append:name>RK_HEAVY_POPPER_2</mod-append:name>
 	<mod-append:name>RK_HEAVY_POPPER_3</mod-append:name>
@@ -3229,6 +3394,7 @@ BLUELIST_WEAPONS_RECYCLER
 
 <mod:findName type="blueprintList" name="BLUELIST_WEAPONS_FIRE_ALL">
 	<mod-append:name>DJMOD_BAM_FISSUREBEAM</mod-append:name>
+	<mod-append:name>DJMOD_BAM_FISSUREBEAM_ELITE</mod-append:name>
 	<mod-append:name>RK_HEAVY_POPPER_1</mod-append:name>
 	<mod-append:name>RK_HEAVY_POPPER_2</mod-append:name>
 	<mod-append:name>RK_HEAVY_POPPER_3</mod-append:name>
@@ -3237,8 +3403,10 @@ BLUELIST_WEAPONS_RECYCLER
 	<mod-append:name>RK_RAIN_OF_ION_ELITE</mod-append:name>
 
 	<mod-append:name>RK_BOMBLAUNCHER_OXYBOTTLE</mod-append:name>
+	<mod-append:name>RK_FIRE_FLAK</mod-append:name>
 	<mod-append:name>RK_FOCUS_FIRE</mod-append:name>
 	<mod-append:name>RK_OXY_FIREFILL_MISSILES</mod-append:name>
+	<mod-append:name>RK_OXY_FIREFILL_MISSILES_ELITE</mod-append:name>
 	<mod-append:name>DJMOD_RAIN_OF_FIRE</mod-append:name>
 	
 	<mod-append:name>RK_BPS_FOCUS_STATUS</mod-append:name>
@@ -3300,6 +3468,7 @@ BLUELIST_WEAPONS_RECYCLER
 <!-- Seems redundant with BLUELIST_WEAPONS_FIRE_ALL above, especially since both include artilleries... -->
 <mod:findName type="blueprintList" name="BLUELIST_FIRE_ALL">
 	<mod-append:name>DJMOD_BAM_FISSUREBEAM</mod-append:name>
+	<mod-append:name>DJMOD_BAM_FISSUREBEAM_ELITE</mod-append:name>
 	<mod-append:name>RK_HEAVY_POPPER_1</mod-append:name>
 	<mod-append:name>RK_HEAVY_POPPER_2</mod-append:name>
 	<mod-append:name>RK_HEAVY_POPPER_3</mod-append:name>
@@ -3308,8 +3477,10 @@ BLUELIST_WEAPONS_RECYCLER
 	<mod-append:name>RK_RAIN_OF_ION_ELITE</mod-append:name>
 
 	<mod-append:name>RK_BOMBLAUNCHER_OXYBOTTLE</mod-append:name>
+	<mod-append:name>RK_FIRE_FLAK</mod-append:name>
 	<mod-append:name>RK_FOCUS_FIRE</mod-append:name>
 	<mod-append:name>RK_OXY_FIREFILL_MISSILES</mod-append:name>
+	<mod-append:name>RK_OXY_FIREFILL_MISSILES_ELITE</mod-append:name>
 	<mod-append:name>DJMOD_RAIN_OF_FIRE</mod-append:name>
 	
 	<mod-append:name>RK_BPS_FOCUS_STATUS</mod-append:name>
@@ -3323,12 +3494,17 @@ BLUELIST_WEAPONS_RECYCLER
 <!-- Here we go again?... -->
 <mod:findName type="blueprintList" name="BLUELIST_FIRE_NONBALLISTIC">
 	<mod-append:name>DJMOD_BAM_FISSUREBEAM</mod-append:name>
+	<mod-append:name>DJMOD_BAM_FISSUREBEAM_ELITE</mod-append:name>
 	<mod-append:name>RK_HEAVY_POPPER_1</mod-append:name>
 	<mod-append:name>RK_HEAVY_POPPER_2</mod-append:name>
 	<mod-append:name>RK_HEAVY_POPPER_3</mod-append:name>
+
 	<mod-append:name>RK_RAIN_OF_ION</mod-append:name>
 	<mod-append:name>RK_RAIN_OF_ION_ELITE</mod-append:name>
+	
+	<mod-append:name>RK_FIRE_FLAK</mod-append:name>
 	<mod-append:name>RK_FOCUS_FIRE</mod-append:name>
+
 	<mod-append:name>RK_BPS_FOCUS_STATUS</mod-append:name>
 	<mod-append:name>DJMOD_LASER_BPS</mod-append:name>
 	<mod-append:name>DJMOD_LASER_BPS_ELITE</mod-append:name>
@@ -3337,6 +3513,7 @@ BLUELIST_WEAPONS_RECYCLER
 <mod:findName type="blueprintList" name="BLUELIST_FIRE_BALLISTIC">
 	<mod-append:name>RK_BOMBLAUNCHER_OXYBOTTLE</mod-append:name>
 	<mod-append:name>RK_OXY_FIREFILL_MISSILES</mod-append:name>
+	<mod-append:name>RK_OXY_FIREFILL_MISSILES_ELITE</mod-append:name>
 	<mod-append:name>DJMOD_RAIN_OF_FIRE</mod-append:name>
 
 	<mod-append:name>DJMOD_ARTILLERY_MISSILE_FIRE</mod-append:name>
@@ -3444,8 +3621,11 @@ BLUELIST_PHEROMONES
 	<mod-append:name>DJMOD_RAIN_OF_FIRE</mod-append:name>
 	<mod-append:name>DJMOD_LASER_BPS</mod-append:name>
 </mod:findName>
+
+<mod:findName type="blueprintList" name="SHOP_ITEM_SYLVAN_CHARGE">
+	<mod-append:name>RK_FIRE_FLAK</mod-append:name>
+</mod:findName>
 <!-- 
-SHOP_ITEM_SYLVAN_CHARGE
 SHOP_ITEM_SYLVAN_RECYCLER
  -->
 <mod:findName type="blueprintList" name="SHOP_ITEM_SYLVAN_PIERCE">
@@ -3458,6 +3638,7 @@ SHOP_ITEM_SYLVAN_RECYCLER
 	<mod-append:name>RK_RAIN_OF_ION</mod-append:name>
 
 	<mod-append:name>RK_BOMBLAUNCHER_OXYBOTTLE</mod-append:name>
+	<mod-append:name>RK_FIRE_FLAK</mod-append:name>
 	<mod-append:name>RK_FOCUS_FIRE</mod-append:name>
 	<mod-append:name>RK_OXY_FIREFILL_MISSILES</mod-append:name>
 	<mod-append:name>DJMOD_RAIN_OF_FIRE</mod-append:name>
@@ -3610,11 +3791,21 @@ SHOP_ITEM_SYLVAN_MISSILES_BURST
 	 
 	<mod-append:name>RK_BOMBLAUNCHER_OXYBOTTLE</mod-append:name>
 </mod:findName>
-<!-- the desert starts receding...
-SHOP_ITEM_SYLVAN_MINELAUNCHER
-SHOP_ITEM_SYLVAN_FLAK
-SHOP_ITEM_SYLVAN_FLAK_ELEMENTAL
-SHOP_ITEM_SYLVAN_ATTRIBUTE				Still Flaks.
+<!--
+SHOP_ITEM_SYLVAN_MINELAUNCHER 
+-->
+<mod:findName type="blueprintList" name="SHOP_ITEM_SYLVAN_FLAK">
+	<mod-append:name>RK_FIRE_FLAK</mod-append:name>
+</mod:findName>
+
+<mod:findName type="blueprintList" name="SHOP_ITEM_SYLVAN_FLAK_ELEMENTAL">
+	<mod-append:name>RK_FIRE_FLAK</mod-append:name>
+</mod:findName>
+
+<mod:findName type="blueprintList" name="SHOP_ITEM_SYLVAN_ATTRIBUTE">		<!-- Still Flaks. -->
+	<mod-append:name>RK_FIRE_FLAK</mod-append:name>
+</mod:findName>
+<!-- the desert starts receding...	
 SHOP_ITEM_SYLVAN_RUSTY_LASER
 SHOP_ITEM_SYLVAN_RUSTY_MISSILES
 SHOP_ITEM_SYLVAN_KERNEL_STANDARD

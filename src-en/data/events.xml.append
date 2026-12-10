@@ -451,23 +451,22 @@ Clean choice-event template for copy-paste:
 /////////////////////////////////////////////////////////////////////////////////////////////////////////
 -->
 <!-- Using a switcher because loc_sector_count is dumb for S1 and S2. NOT REALLY WORKING. CONSOLES FINE THOUGH.
- Leaving for when i try to fix this again, and just in case. -->
+Leaving for when i try to fix this again, and just in case. -->
 <event name="RK_A_OUTSIDE_POLICE_INTRO_QUEST_START_SWITCHER">
-	<!-- <loadEventList seeded="false" first="false" generate="false"> 	generate=true needed to spawn the map marker. -->
+	<!-- generate=true IS needed to spawn the map marker. -->
 	<loadEventList seeded="false" first="false" generate="true">
 		<event name="RK_A_OUTSIDE_POLICE_INTRO_QUEST_START" req="rk_a_outside_police_intro_done" lvl="0" max_lvl="0"/>
 		<!-- unique="true" for beacons is only within the sector, not the run!
 		<event name="RK_A_OUTSIDE_POLICE_INTRO_QUEST_START"/> -->
 		
 		<event name="FILLER_LIST" req="rk_a_outside_police_intro_done" lvl="1"/>
-		<!-- <event name="FILLER_LIST"/> -->
 	</loadEventList>
 </event>
 
 <event name="RK_A_OUTSIDE_POLICE_INTRO_QUEST_START">
-<!-- <event name="RK_A_OUTSIDE_POLICE_INTRO_QUEST_START" unique="true"> -->
-	<!-- No beacon marker, police checks must be ambushes. TEMP FOR DEBUGGING-->
-	<!-- <beaconType id="map_icon_task" global="true">
+	<!-- No beacon marker, police checks must be ambushes. -->
+	<!-- TEMP FOR DEBUGGING
+	<beaconType id="map_icon_task" global="true">
 		<color r="255" g="255" b="140" a="1.0"/>
 		<unvisitedTooltip>RK_A POLICE INTRO</unvisitedTooltip>
 		<visitedTooltip>Explored location. Nothing left of interest.</visitedTooltip>
@@ -486,7 +485,6 @@ Clean choice-event template for copy-paste:
 
 	<metaVariable name="rk_a_outside_police_intro_done" op="add" val="1"/>
 
-	<!-- <choice req="DJMOD_HAS_RADIKAL_GEAR" lvl="0" max_lvl="0" hidden="true" blue="false"> -->
 	<choice req="RK_HAS_GEAR_SURRENDERABLE_TO_RK_A" lvl="0" max_lvl="0" hidden="true" blue="false">
 		<text>You do not have any removable RadiKal (RK) gear.</text>
 		<event load="OPTION_INVALID"/>
@@ -545,7 +543,8 @@ Clean choice-event template for copy-paste:
 												These guys don't mess around. You quickly prepare to fight!</text>
 											<environment type="PDS" target="player"/>
 											<ship hostile="true"/>
-											<damage amount="1" system="engines" effect="breach" force="true"/>
+											<!-- <damage amount="1" system="engines" effect="breach" force="true"/> -->
+											<damage amount="1" system="engines" force="true"/>
 											<damage amount="-1"/>
 											
 											<choice hidden="true">
@@ -594,7 +593,6 @@ Clean choice-event template for copy-paste:
 											
 											<choice hidden="true">
 												<text>Let's do this!</text>
-												<!-- <event load="RK_A_OUTSIDE_POLICE_RK_DETECTED_ATTACK"/> 	Untested -->
 												<event><loadEvent seeded="false">RK_A_OUTSIDE_POLICE_RK_DETECTED_ATTACK</loadEvent></event>
 											</choice>
 										</event>
@@ -607,35 +605,7 @@ Clean choice-event template for copy-paste:
 			</choice>
 		</event>
 	</choice>
-
-	<!-- <choice req="DJMOD_HAS_RADIKAL_GEAR" lvl="1" hidden="true" blue="true">
-		<text>...I don't like this one bit. Attack!</text>
-		<event name="RK_A_OUTSIDE_POLICE_RK_DETECTED_ATTACK">
-			<text>You don't even have time to give the order. That ship must have been scanning you since the moment you jumped in. And they have already decided to eliminate you!
-				
-				"Judgement be passed on you, despicable Chaos sympathising terrorists. I never could find the ones directly responsible, but at least you will pay for Zeta-708T56-C Secundus's Northern Moonbase!"
-			
-			They power up their weapons (which seem tailored to destroy RK ships) and simultaneously eject an auxiliary ship with big engines and cannons, which quickly goes some distance away to provide artillery support.
-			Whoever they are, these guys don't mess around!</text>
-			<environment type="PDS" target="player"/>
-			<ship hostile="true"/>
-
-			<choice hidden="true">
-				<text>Continue...</text>
-				<event>
-					<text>A sudden explosion also makes your ears ring. They must have used some sort of combat augment on your Engines!</text>
-					<damage amount="1" system="engines" effect="breach" force="true"/>
-					<damage amount="-1"/>
-					
-					<choice hidden="true">
-						<text>Continue...</text>
-						<event load="COMBAT_CHECK"/>
-					</choice>
-				</event>
-			</choice>
-		</event>
-	</choice> -->
-	<!-- <choice req="DJMOD_HAS_RADIKAL_GEAR" lvl="1" hidden="true" blue="true"> -->
+	
 	<choice hidden="true">
 		<text>...I don't like this one bit. Try to run!</text>
 		<event><loadEvent>RK_A_OUTSIDE_POLICE_RK_DETECTED_ATTACK</loadEvent></event>
@@ -653,8 +623,9 @@ Clean choice-event template for copy-paste:
 </ship>
 
 <event name="RK_A_OUTSIDE_POLICE_NUMBER2_QUEST_START">
-	<!-- No beacon marker, police checks must be ambushes. TEMP FOR DEBUGGING-->
-	<!-- <beaconType id="map_icon_task" global="true">
+	<!-- No beacon marker, police checks must be ambushes. -->
+	<!-- TEMP FOR DEBUGGING
+	<beaconType id="map_icon_task" global="true">
 		<color r="255" g="255" b="140" a="1.0"/>
 		<unvisitedTooltip>RK_A POLICE 2</unvisitedTooltip>
 		<visitedTooltip>Explored location. Nothing left of interest.</visitedTooltip>
@@ -670,10 +641,6 @@ Clean choice-event template for copy-paste:
 	<text>A ship with [style[color:ff3377]]specialized offensive, defensive and intelligence equipment[[/style]] is here, apparently on high alert judging by how fast they hail you.</text>
 	<ship load="SHIP_RK_A_ZOLTAN_POLICE_NUMBER2" hostile="false"/>
 
-	<!-- <choice req="DJMOD_HAS_RADIKAL_GEAR" lvl="0" max_lvl="0" hidden="true" blue="false">
-		<text>You do not have any RadiKal (RK) gear at all. That might have just saved you.</text>
-		<event load="OPTION_INVALID"/>
-	</choice> -->
 	<choice req="RK_HAS_GEAR_SURRENDERABLE_TO_RK_A" lvl="0" max_lvl="0" hidden="true" blue="false">
 		<text>You do not have any removable RadiKal (RK) gear.</text>
 		<event load="OPTION_INVALID"/>
@@ -685,7 +652,6 @@ Clean choice-event template for copy-paste:
 		<event load="OPTION_INVALID"/>
 	</choice>
 
-	<!-- <choice req="DJMOD_HAS_RADIKAL_GEAR" lvl="0" max_lvl="0" hidden="true" blue="false"> -->
 	<choice hidden="true">
 		<text>Take the hail</text>
 		<event>
@@ -714,8 +680,8 @@ Clean choice-event template for copy-paste:
 								These guys don't mess around. You quickly prepare to fight!</text>
 							<environment type="PDS" target="player"/>
 							<ship hostile="true"/>
-							<damage amount="2" system="engines" effect="breach" force="true"/>
-							<damage amount="-2"/>
+							<damage amount="1" system="engines" effect="breach" force="true"/>
+							<damage amount="-1"/>
 							
 							<choice hidden="true">
 								<text>Continue...</text>
@@ -823,8 +789,9 @@ Clean choice-event template for copy-paste:
 </ship>
 
 <event name="RK_A_OUTSIDE_POLICE_NUMBER3_QUEST_START">
-	<!-- No beacon marker, police checks must be ambushes. TEMP FOR DEBUGGING-->
-	<!-- <beaconType id="map_icon_task" global="true">
+	<!-- No beacon marker, police checks must be ambushes. -->
+	<!-- TEMP FOR DEBUGGING
+	<beaconType id="map_icon_task" global="true">
 		<color r="255" g="255" b="140" a="1.0"/>
 		<unvisitedTooltip>RK_A POLICE 3</unvisitedTooltip>
 		<visitedTooltip>Explored location. Nothing left of interest.</visitedTooltip>
@@ -840,10 +807,6 @@ Clean choice-event template for copy-paste:
 	<text>A ship with [style[color:ff3377]]specialized offensive, defensive and intelligence equipment[[/style]] is here, apparently on high alert judging by how fast they hail you.</text>
 	<ship load="SHIP_RK_A_ZOLTAN_POLICE_NUMBER3" hostile="false"/>
 
-	<!-- <choice req="DJMOD_HAS_RADIKAL_GEAR" lvl="0" max_lvl="0" hidden="true" blue="false">
-		<text>You do not have any RadiKal (RK) gear at all. That might have just saved you.</text>
-		<event load="OPTION_INVALID"/>
-	</choice> -->
 	<choice req="RK_HAS_GEAR_SURRENDERABLE_TO_RK_A" lvl="0" max_lvl="0" hidden="true" blue="false">
 		<text>You do not have any removable RadiKal (RK) gear.</text>
 		<event load="OPTION_INVALID"/>
@@ -855,7 +818,6 @@ Clean choice-event template for copy-paste:
 		<event load="OPTION_INVALID"/>
 	</choice>
 
-	<!-- <choice req="DJMOD_HAS_RADIKAL_GEAR" lvl="0" max_lvl="0" hidden="true" blue="false"> -->
 	<choice hidden="true">
 		<text>Take the hail</text>
 		<event>
@@ -887,8 +849,8 @@ Clean choice-event template for copy-paste:
 								These guys don't mess around. You quickly prepare to fight!</text>
 							<environment type="PDS" target="player"/>
 							<ship hostile="true"/>
-							<damage amount="3" system="engines" effect="breach" force="true"/>
-							<damage amount="-3"/>
+							<damage amount="2" system="engines" effect="breach" force="true"/>
+							<damage amount="-2"/>
 							
 							<choice hidden="true">
 								<text>Continue...</text>
@@ -1130,8 +1092,55 @@ Clean choice-event template for copy-paste:
 
 	<choice hidden="true">
 		<text>If we're on the same side, why wait so long to fire that thing?</text>
-		<event>
+		<event name="RK_OUTSIDE_STORE_CHOICES">
 			<text>"Thhhhis specialized equipment just wasn't charged yet, silly. Do you even know how much Long-Cloaking slows down weapon chhhharge? Anyway, thhhhat was some good fighting right thhhhere! Safe to say I trust you withhh our goods, shhhhould you want some."</text>
+			
+			<choice req="rk_hard_discount_purchase" lvl="0" max_lvl="0">
+				<text>(Buy a hard-discount RK gear first. Can only be done once)</text>
+				<event>
+					<text>The budget-minded captain's way to get your foot in the door!</text>
+					<item_modify>
+						<item type="scrap" min="-15" max="-20"/>
+					</item_modify>
+
+					<choice hidden="true">
+						<text>Continue...</text>
+
+						<event>
+							<text>Hopefully this will prove useful. Now, what were we saying...</text>
+							<augment name="SHOP_ITEM_RK_CHEAP_AUGMENTS"/>
+							<variable name="rk_hard_discount_purchase" op="set" val="1"/>
+
+							<choice hidden="true">
+								<text>Continue...</text>
+								<event><loadEvent>RK_OUTSIDE_STORE_CHOICES</loadEvent></event>
+							</choice>
+						</event>
+
+						<event>
+							<text>Hopefully this will prove useful. Now, what were we saying...</text>
+							<crewMember amount="1" combat="2" class="SHOP_ITEM_RK_CHEAP_CREW"/>
+							<variable name="rk_hard_discount_purchase" op="set" val="1"/>
+
+							<choice hidden="true">
+								<text>Continue...</text>
+								<event><loadEvent>RK_OUTSIDE_STORE_CHOICES</loadEvent></event>
+							</choice>
+						</event>
+
+						<event>
+							<text>Hopefully this will prove useful. Now, what were we saying...</text>
+							<weapon name="SHOP_ITEM_RK_CHEAP_WEAPONS"/>
+							<variable name="rk_hard_discount_purchase" op="set" val="1"/>
+
+							<choice hidden="true">
+								<text>Continue...</text>
+								<event><loadEvent>RK_OUTSIDE_STORE_CHOICES</loadEvent></event>
+							</choice>
+						</event>
+					</choice>
+				</event>
+			</choice>
 			
 			<choice hidden="true">
 				<text>Interesting. Show me the goods.</text>
@@ -1151,9 +1160,8 @@ Clean choice-event template for copy-paste:
 
 			<choice req="DJMOD_NO_COORDS_NO_VISIT_RADIKAL_SECTOR" lvl="1" hidden="false" blue="true">
 				<text>Actually, I want to get more involved. I want to go to the source.</text>
-				
 				<event>
-					<text>"Heh! I like your enthhhusiasm. Take thhhhese reroute coordinates to the RadiKal Sector and keep up your whole 'not dying' thhhhing!
+					<text>"Heh! I like your enthhhusiasm. Take thhhhese reroute coordinates to the RadiKal Sector, and keep up your whole 'not dying' thhhhing!
 						
 						Won't be thhhhat easy, mind you, but it will give you access to the best stuff."</text>
 					<item_modify>
@@ -1637,6 +1645,22 @@ Clean choice-event template for copy-paste:
 			</choice>
 		</event>
 	</choice>
+	<choice req="DJMOD_BAM_FISSUREBEAM_ELITE" hidden="false">
+		<text>Surrender your Elite Bada beam.</text>
+		<event>
+			<text>You send them the illegal gear, which they immediately lock up in cargo.</text>
+			<remove name="DJMOD_BAM_FISSUREBEAM_ELITE"/>
+			<item_modify>
+				<item type="scrap" min="15" max="15"/>
+			</item_modify>
+			<variable name="rk_a_outside_police_surrendered_gear" op="add" val="1"/>
+
+			<choice hidden="true">
+				<text>Continue...</text>
+				<event><loadEvent seeded="false">RK_SURRENDER_GEAR_TO_RK_A</loadEvent></event>
+			</choice>
+		</event>
+	</choice>
 	<choice req="RK_HEAVY_POPPER_1" hidden="false">
 		<text>Surrender your Heavy Popper MK I laser.</text>
 		<event>
@@ -1833,11 +1857,44 @@ Clean choice-event template for copy-paste:
 		</event>
 	</choice>
 
+	<choice req="RK_FIRE_FLAK" hidden="false">
+		<text>Surrender your Emberspray flak.</text>
+		<event>
+			<text>You send them the illegal gear, which they immediately lock up in cargo.</text>
+			<remove name="RK_FIRE_FLAK"/>
+			<item_modify>
+				<item type="scrap" min="15" max="15"/>
+			</item_modify>
+			<variable name="rk_a_outside_police_surrendered_gear" op="add" val="1"/>
+
+			<choice hidden="true">
+				<text>Continue...</text>
+				<event><loadEvent seeded="false">RK_SURRENDER_GEAR_TO_RK_A</loadEvent></event>
+			</choice>
+		</event>
+	</choice>
+
 	<choice req="RK_OXY_FIREFILL_MISSILES" hidden="false">
 		<text>Surrender your Chimney launcher.</text>
 		<event>
 			<text>You send them the illegal gear, which they immediately lock up in cargo.</text>
 			<remove name="RK_OXY_FIREFILL_MISSILES"/>
+			<item_modify>
+				<item type="scrap" min="15" max="15"/>
+			</item_modify>
+			<variable name="rk_a_outside_police_surrendered_gear" op="add" val="1"/>
+
+			<choice hidden="true">
+				<text>Continue...</text>
+				<event><loadEvent seeded="false">RK_SURRENDER_GEAR_TO_RK_A</loadEvent></event>
+			</choice>
+		</event>
+	</choice>
+	<choice req="RK_OXY_FIREFILL_MISSILES_ELITE" hidden="false">
+		<text>Surrender your Elite Chimney launcher.</text>
+		<event>
+			<text>You send them the illegal gear, which they immediately lock up in cargo.</text>
+			<remove name="RK_OXY_FIREFILL_MISSILES_ELITE"/>
 			<item_modify>
 				<item type="scrap" min="15" max="15"/>
 			</item_modify>
@@ -2011,7 +2068,7 @@ Clean choice-event template for copy-paste:
 							</choice>
 						</event>
 					</choice>
-					<choice req="rk_a_outside_police_surrendered_gear" lvl="3" hidden="true" blue="true">
+					<choice req="rk_a_outside_police_surrendered_gear" lvl="2" hidden="true" blue="true">
 						<text>Continue...</text>
 						<event>
 							<text>But now, a final explosion is coming from their ship: apparently the gear you surrendered inexplicably just blew up in their hold!</text>
@@ -2195,6 +2252,7 @@ If used in eventList, list must have a non-unique option!-->
 	<event load="RADIKAL_ENSLAVED_GOODEND_MANTIS"/>
 	<!-- Give 2 Vexos WORKS -->
 	<event load="RADIKAL_ENSLAVED_GOODEND_RK_WEAPONLIKE"/>
+	<event load="RADIKAL_ENSLAVED_GOODEND_RK_STABLE_HOLOGRAM"/>
 	<event load="RADIKAL_ENSLAVED_GOODEND_RK_FIREGHOST"/>
 
 	<event load="RADIKAL_ENSLAVED_BADEND_LOSTSUN"/>
@@ -2241,6 +2299,13 @@ If used in eventList, list must have a non-unique option!-->
 <event name="RADIKAL_ENSLAVED_GOODEND_RK_WEAPONLIKE">
 	<text>They bring you the slave (actually a pair of them) and remove their restraints, apparently relieved to get rid of him. "Drive." is all they say. You diplomatically nod and welcome them aboard.</text> 
 	<crewMember amount="2" combat="2" class="rk_weaponlike"/>
+	<choice>
+		<text>I think they'll fit right in.</text>
+		<event load="REPUTATION_UPDATE_SLAVER"/>
+	</choice>
+</event><event name="RADIKAL_ENSLAVED_GOODEND_RK_STABLE_HOLOGRAM">
+	<text>They bring you the slave and remove his restraints, apparently relieved to get rid of him. "I wasn't stuck in there with them. They were stuck in there with me." says the freshly freed troublesome slave. You diplomatically nod and welcome them aboard.</text> 
+	<crewMember amount="1" combat="2" class="rk_stable_hologram"/>
 	<choice>
 		<text>I think they'll fit right in.</text>
 		<event load="REPUTATION_UPDATE_SLAVER"/>
@@ -2325,6 +2390,20 @@ If used in eventList, list must have a non-unique option!-->
 		<event load="REPUTATION_UPDATE_SLAVER"/>
 	</choice>
 </event>
+<event name="RADIKAL_ENSLAVED_BADEND_RK_STABLE_HOLOGRAM">
+	<text>They bring you the slave and remove his restraints so quickly that you haven't even transferred all the scrap yet. Unfortunately the troublemaker doesn't seem to like the way some of your crew look at him, and starts punching! 
+	You interrupt the scrap transfer and watch the slavers immediately jump away, leaving you to deal with him.</text>
+	<item_modify>
+		<item type="scrap" min="10" max="20"/>
+	</item_modify>
+	<instantEscape/>
+	
+	<boarders min="1" max="1" class="rk_stable_hologram"/>
+	<choice>
+		<text>So that's why he was so cheap.</text>
+		<event load="REPUTATION_UPDATE_SLAVER"/>
+	</choice>
+</event>
 <event name="RADIKAL_ENSLAVED_BADEND_RK_FIREGHOST">
 	<text>They bring you the slave and remove his restraints so quickly that you haven't even transferred all the scrap yet. Unfortunately the troublemaker doesn't seem to like the way some of your crew look at him, and starts punching! 
 	You interrupt the scrap transfer and watch the slavers immediately jump away, leaving you to deal with him.</text>
@@ -2386,6 +2465,16 @@ If used in eventList, list must have a non-unique option!-->
 											</item_modify>
 										</event>
 									</choice>
+									<choice req="DJMOD_BAM_FISSUREBEAM_ELITE" hidden="true">
+										<text>Sell them your Elite Bada beam for 210~.</text>
+										<event>
+											<text>You try to hide your satisfaction while they transfer the excessive payment, but also hope some unfortunate encounter won't make you regret the sale in the near future. They leave without a word.</text>
+											<remove name="DJMOD_BAM_FISSUREBEAM_ELITE"/>
+											<item_modify>
+												<item type="scrap" min="210" max="210"/>
+											</item_modify>
+										</event>
+									</choice>
 									<choice req="RK_HEAVY_POPPER_1" hidden="true">
 										<text>Sell them your Heavy Popper MK I laser for 90~.</text>
 										<event>
@@ -2407,12 +2496,12 @@ If used in eventList, list must have a non-unique option!-->
 										</event>
 									</choice>
 									<choice req="RK_HEAVY_POPPER_3" hidden="true">
-										<text>Sell them your Heavy Popper MK III laser for 180~.</text>
+										<text>Sell them your Heavy Popper MK III laser for 165~.</text>
 										<event>
 											<text>You try to hide your satisfaction while they transfer the excessive payment, but also hope some unfortunate encounter won't make you regret the sale in the near future. They leave without a word.</text>
 											<remove name="RK_HEAVY_POPPER_3"/>
 											<item_modify>
-												<item type="scrap" min="180" max="180"/>
+												<item type="scrap" min="165" max="165"/>
 											</item_modify>
 										</event>
 									</choice>
@@ -2509,6 +2598,17 @@ If used in eventList, list must have a non-unique option!-->
 										</event>
 									</choice>
 
+									<choice req="RK_FIRE_FLAK" hidden="true">
+										<text>Sell them your Emberspray flak for 105~.</text>
+										<event>
+											<text>You try to hide your satisfaction while they transfer the excessive payment, but also hope some unfortunate encounter won't make you regret the sale in the near future. They leave without a word.</text>
+											<remove name="RK_FIRE_FLAK"/>
+											<item_modify>
+												<item type="scrap" min="105" max="105"/>
+											</item_modify>
+										</event>
+									</choice>
+
 									<choice req="RK_OXY_FIREFILL_MISSILES" hidden="true">
 										<text>Sell them your Chimney launcher for 105~.</text>
 										<event>
@@ -2516,6 +2616,16 @@ If used in eventList, list must have a non-unique option!-->
 											<remove name="RK_OXY_FIREFILL_MISSILES"/>
 											<item_modify>
 												<item type="scrap" min="105" max="105"/>
+											</item_modify>
+										</event>
+									</choice>
+									<choice req="RK_OXY_FIREFILL_MISSILES_ELITE" hidden="true">
+										<text>Sell them your Elite Chimney launcher for 150~.</text>
+										<event>
+											<text>You try to hide your satisfaction while they transfer the excessive payment, but also hope some unfortunate encounter won't make you regret the sale in the near future. They leave without a word.</text>
+											<remove name="RK_OXY_FIREFILL_MISSILES_ELITE"/>
+											<item_modify>
+												<item type="scrap" min="150" max="150"/>
 											</item_modify>
 										</event>
 									</choice>
@@ -2688,6 +2798,16 @@ If used in eventList, list must have a non-unique option!-->
 											</item_modify>
 										</event>
 									</choice>
+									<choice req="DJMOD_BAM_FISSUREBEAM_ELITE" hidden="true">
+										<text>Sell them your Elite Bada beam for 210~.</text>
+										<event>
+											<text>You try to hide your satisfaction while they transfer the excessive payment, but also hope some unfortunate encounter won't make you regret the sale in the near future. They leave without a word.</text>
+											<remove name="DJMOD_BAM_FISSUREBEAM_ELITE"/>
+											<item_modify>
+												<item type="scrap" min="210" max="210"/>
+											</item_modify>
+										</event>
+									</choice>
 									<choice req="RK_HEAVY_POPPER_1" hidden="true">
 										<text>Sell them your Heavy Popper MK I laser for 90~.</text>
 										<event>
@@ -2709,12 +2829,12 @@ If used in eventList, list must have a non-unique option!-->
 										</event>
 									</choice>
 									<choice req="RK_HEAVY_POPPER_3" hidden="true">
-										<text>Sell them your Heavy Popper MK III laser for 180~.</text>
+										<text>Sell them your Heavy Popper MK III laser for 165~.</text>
 										<event>
 											<text>You try to hide your satisfaction while they transfer the excessive payment, but also hope some unfortunate encounter won't make you regret the sale in the near future. They leave without a word.</text>
 											<remove name="RK_HEAVY_POPPER_3"/>
 											<item_modify>
-												<item type="scrap" min="180" max="180"/>
+												<item type="scrap" min="165" max="165"/>
 											</item_modify>
 										</event>
 									</choice>
@@ -2810,6 +2930,17 @@ If used in eventList, list must have a non-unique option!-->
 											</item_modify>
 										</event>
 									</choice>
+
+									<choice req="RK_FIRE_FLAK" hidden="true">
+										<text>Sell them your Emberspray flak for 105~.</text>
+										<event>
+											<text>You try to hide your satisfaction while they transfer the excessive payment, but also hope some unfortunate encounter won't make you regret the sale in the near future. They leave without a word.</text>
+											<remove name="RK_FIRE_FLAK"/>
+											<item_modify>
+												<item type="scrap" min="105" max="105"/>
+											</item_modify>
+										</event>
+									</choice>
 									
 									<choice req="RK_OXY_FIREFILL_MISSILES" hidden="true">
 										<text>Sell them your Chimney launcher for 105~.</text>
@@ -2818,6 +2949,16 @@ If used in eventList, list must have a non-unique option!-->
 											<remove name="RK_OXY_FIREFILL_MISSILES"/>
 											<item_modify>
 												<item type="scrap" min="105" max="105"/>
+											</item_modify>
+										</event>
+									</choice>
+									<choice req="RK_OXY_FIREFILL_MISSILES_ELITE" hidden="true">
+										<text>Sell them your Elite Chimney launcher for 150~.</text>
+										<event>
+											<text>You try to hide your satisfaction while they transfer the excessive payment, but also hope some unfortunate encounter won't make you regret the sale in the near future. They leave without a word.</text>
+											<remove name="RK_OXY_FIREFILL_MISSILES_ELITE"/>
+											<item_modify>
+												<item type="scrap" min="150" max="150"/>
 											</item_modify>
 										</event>
 									</choice>
@@ -3749,7 +3890,7 @@ _LASERS version updated 5.5.1, re-copypaste the others completely, based on this
 	<choice hidden="true">
 		<text>Bam</text>
 		<event>
-			<text>They transfer the weapon and wish you safe travels.</text> 
+			<text>They transfer the weapon and wish you safe travels.</text>
 			<weapon name="GIFTLIST_FITTING_LASER_BAM"/>
 			<choice hidden="true">
 				<text>Continue...</text>

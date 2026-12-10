@@ -191,7 +191,8 @@ To make normal nebula instead (debugging?), disable all that and make prefix "NE
 	...
 </event> -->
 <!-- <event name="NEBULA_RKS_FIGHT_LEAD_TITANS" > -->
-<event name="NEBULA_LIGHT_RKS_FIGHT_LEAD_TITANS" unique="true">
+<!-- <event name="NEBULA_LIGHT_RKS_FIGHT_LEAD_TITANS" unique="true"> -->
+<event name="NEBULA_LIGHT_RKS_FIGHT_LEAD_TITANS">
 	<preventQuest/>
 	<text>Right after jumping in, you notice an imposing Shell ship jumping away, leaving behind a few crates and a message for you: "Run while you can! Deathhhh is hhhere, we only got away with our lives thhhanks to smart hhhhacking!"
 		The only other ship here is a small RadiKal Bam dropship collecting the crates in a hurry, but now that they've noticed you it seems like they're moving to attack!
@@ -232,7 +233,7 @@ To make normal nebula instead (debugging?), disable all that and make prefix "NE
 	<choice hidden="true">
 		<text>Defend yourself!</text>
 		<event>
-			<text>You prepare for combat as your floor is immediately wrecked by a very bulky enemy teleporting in...</text>
+			<text>You prepare for combat as [style[color:ff3377]]your floor is immediately wrecked[[/style]] by a very bulky enemy teleporting in...</text>
 			<ship hostile="true"/>
 			<!-- They DO get augment effects. -->
 			<boarders min="1" max="1" class="crystal"/>
@@ -283,7 +284,7 @@ To make normal nebula instead (debugging?), disable all that and make prefix "NE
     </event>
     <event>
         <text>Unfortunately they found you and will not give up!
-			You prepare for combat as your floor is immediately wrecked by a very bulky enemy teleporting in...</text>
+			You prepare for combat as [style[color:ff3377]]your floor is immediately wrecked[[/style]] by a very bulky enemy teleporting in...</text>
 		<ship hostile="true"/>
 		<boarders min="1" max="1" class="crystal"/>
         <choice hidden="true">
@@ -298,7 +299,7 @@ To make normal nebula instead (debugging?), disable all that and make prefix "NE
 	</event>
 	<event>
 		<text>They keep gaining ground on you. Unable to escape now, you're forced to fight!
-			You prepare for combat as your floor is immediately wrecked by a very bulky enemy teleporting in...</text>
+			You prepare for combat as [style[color:ff3377]]your floor is immediately wrecked[[/style]] by a very bulky enemy teleporting in...</text>
 		<ship hostile="true"/>
 		<boarders min="1" max="1" class="crystal"/>
 		<choice hidden="true">
@@ -390,7 +391,8 @@ To make normal nebula instead (debugging?), disable all that and make prefix "NE
 
 
 <!-- Hardly skippable fight with "Gravespred" RK Punk ship -->
-<event name="RKS_FIGHT_GRAVESPRED" unique="true">
+<!-- <event name="RKS_FIGHT_GRAVESPRED" unique="true"> -->
+<event name="RKS_FIGHT_GRAVESPRED">
 	<preventQuest/>
 	<text>This beacon is unpopulated, save for a RK Punk auto-ship that immediately maneuvers towards you.
 		"#--LIFEFORMS DETECTED: RESUMING PURGE."
@@ -572,7 +574,8 @@ To make normal nebula instead (debugging?), disable all that and make prefix "NE
 
 
 <!-- Hardly skippable fight with "Weapons On Fire" RK Scorch ship -->
-<event name="RKS_FIGHT_WOF" unique="true">
+<!-- <event name="RKS_FIGHT_WOF" unique="true"> -->
+<event name="RKS_FIGHT_WOF">
 	<preventQuest/>
 	<text>Your ship has barely finished the jump but you're already in front of a small but furious-looking RK Scorch ship, shouting fast on open comms.
 		"Here they are! You shouldn't have messed with our deliveries, dirty Merc! Don't even try to deny it. Die! Burn!"
@@ -1370,7 +1373,6 @@ To make normal nebula instead (debugging?), disable all that and make prefix "NE
 				<event>
 					<text>You grab the weapon.</text>
 					<weapon name="RANDOM"/>
-					<!-- <variable name="rks_hideout_getweapon_used" op="set" val="1"/> -->
 
 					<choice req="rks_hideout_multibenefit" hidden="false" blue="true">
 						<text>(Speeder) Do something else.</text>
@@ -1448,6 +1450,150 @@ To make normal nebula instead (debugging?), disable all that and make prefix "NE
 		</event>
 	</choice>
 
+	<choice req="rks_hideout_getaugment" lvl="0" max_lvl="0" hidden="false" blue="false">
+		<text>Build an Augment Warehouse. [The fleet accelerates for 1 turn] [Some augments will be available for free in any run.]</text>
+		<event>
+			<text>Your drones get to work creating the storage areas, maintenance tools, and locks.
+			</text>
+			<item_modify>
+                <item type="scrap" min="-160" max="-160"/>
+				<item type="fuel" min="-15" max="-15"/>
+				<item type="missiles" min="-4" max="-4"/>
+				<item type="drones" min="-10" max="-10"/>
+            </item_modify>
+			<modifyPursuit amount="1"/>
+			<metaVariable name="rks_hideout_getaugment" op="set" val="1"/>
+
+			<choice req="rks_hideout_instabenefit" hidden="false" blue="true">
+				<text>(Accelerator) Do something else.</text>
+				<event><loadEvent>NEBULA_LIGHT_RKS_HIDEOUT</loadEvent></event>
+			</choice>
+			
+			<choice>
+				<text>Watch your drones work from the window and leave.</text>
+				<event/>
+			</choice>
+		</event>
+	</choice>
+	<choice req="RKS_HIDEOUT_CAN_GETAUGMENT" hidden="false" blue="false">
+		<text>(Augment Warehouse) Get a free augment.</text>
+		<event>
+			<text>Recoverable augments have been located, but there's only time to restore and install one onto your ship.</text>
+			<variable name="rks_hideout_getaugment_used" op="set" val="1"/>
+			
+			<choice>
+				<text>Choose a Hyperspeed augment</text>
+				<event>
+					<text>You grab the augment.</text>
+					<augment name="SHOP_ITEM_SYLVAN_AUGMENTS_HYPERSPEED"/>
+
+					<choice req="rks_hideout_multibenefit" hidden="false" blue="true">
+						<text>(Speeder) Do something else.</text>
+						<event><loadEvent>NEBULA_LIGHT_RKS_HIDEOUT</loadEvent></event>
+					</choice>
+					<choice>
+						<text>Leave.</text>
+						<event/>
+					</choice>
+				</event>
+			</choice>
+			<choice>
+				<text>Choose a Smuggled augment</text>
+				<event>
+					<text>You grab the augment.</text>
+					<augment name="LIST_CONTRABAND_AUGMENT_SMUGGLER"/>
+
+					<choice req="rks_hideout_multibenefit" hidden="false" blue="true">
+						<text>(Speeder) Do something else.</text>
+						<event><loadEvent>NEBULA_LIGHT_RKS_HIDEOUT</loadEvent></event>
+					</choice>
+					<choice>
+						<text>Leave.</text>
+						<event/>
+					</choice>
+				</event>
+			</choice>
+			<choice req="rks_hideout_morechoices_1" hidden="false" blue="true">
+				<text>Choose a Crew-focused augment</text>
+				<event>
+					<text>You grab the augment.</text>
+					<augment name="RK_LIST_HIDEOUT_AUGMENTS_CREW"/>
+
+					<choice req="rks_hideout_multibenefit" hidden="false" blue="true">
+						<text>(Speeder) Do something else.</text>
+						<event><loadEvent>NEBULA_LIGHT_RKS_HIDEOUT</loadEvent></event>
+					</choice>
+					<choice>
+						<text>Leave.</text>
+						<event/>
+					</choice>
+				</event>
+			</choice>
+			<choice req="rks_hideout_morechoices_1" hidden="false" blue="true">
+				<text>Choose a Ship-focused augment</text>
+				<event>
+					<text>You grab the augment.</text>
+					<augment name="RK_LIST_HIDEOUT_AUGMENTS_SHIP"/>
+
+					<choice req="rks_hideout_multibenefit" hidden="false" blue="true">
+						<text>(Speeder) Do something else.</text>
+						<event><loadEvent>NEBULA_LIGHT_RKS_HIDEOUT</loadEvent></event>
+					</choice>
+					<choice>
+						<text>Leave.</text>
+						<event/>
+					</choice>
+				</event>
+			</choice>
+			<choice req="rks_hideout_morechoices_2" hidden="false" blue="true">
+				<text>Choose a random augment</text>
+				<event>
+					<text>You grab the augment.</text>
+					<augment name="RANDOM"/>
+
+					<choice req="rks_hideout_multibenefit" hidden="false" blue="true">
+						<text>(Speeder) Do something else.</text>
+						<event><loadEvent>NEBULA_LIGHT_RKS_HIDEOUT</loadEvent></event>
+					</choice>
+					<choice>
+						<text>Leave.</text>
+						<event/>
+					</choice>
+				</event>
+			</choice>
+			<choice req="rks_hideout_morechoices_2" hidden="false" blue="true">
+				<text>Choose a RadiKal augment</text>
+				<event>
+					<text>You grab the augment.</text>
+					<augment name="SHOP_ITEM_RK_ALL_AUGMENTS"/>
+
+					<choice req="rks_hideout_multibenefit" hidden="false" blue="true">
+						<text>(Speeder) Do something else.</text>
+						<event><loadEvent>NEBULA_LIGHT_RKS_HIDEOUT</loadEvent></event>
+					</choice>
+					<choice>
+						<text>Leave.</text>
+						<event/>
+					</choice>
+				</event>
+			</choice>
+			
+			<choice>
+				<text>Forfeit this, and do something else.</text>
+				<event><loadEvent>NEBULA_LIGHT_RKS_HIDEOUT</loadEvent></event>
+			</choice>
+
+			<choice>
+				<text>We're done with the Hideout for this run. Do something onboard the ship.</text>
+				<event load="STORAGE_CHECK"/>
+			</choice>
+			<choice>
+				<text>We're done with the Hideout for this run. Leave.</text>
+				<event/>
+			</choice>
+		</event>
+	</choice>
+
 	<!-- <choice>
 		<text>Build a long-range jump ramp. [The fleet accelerates for 1 turn] [You can jump to any beacon from here]</text>
 		<event>
@@ -1488,6 +1634,7 @@ To make normal nebula instead (debugging?), disable all that and make prefix "NE
 					<metaVariable name="rks_hideout_scavenge" op="set" val="0"/>
 					<metaVariable name="rks_hideout_recruit" op="set" val="0"/>
 					<metaVariable name="rks_hideout_getweapon" op="set" val="0"/>
+					<metaVariable name="rks_hideout_getaugment" op="set" val="0"/>
 
 					<choice>
 						<text>Do something onboard the ship.</text>
@@ -1545,7 +1692,6 @@ To make normal nebula instead (debugging?), disable all that and make prefix "NE
 				After a thorough search, you find their RK augment! You're supposed to drop it off at a Zoltan Police Station, but keeping it could help with your more important mission.
 			</text>
 			<augment name="GIFTLIST_RK_ALL_NON_PROBLEMATIC_AUGMENTS"/>
-			<!-- <augment name="SHOP_ITEM_RK_ALL_AUGMENTS"/> -->
 
 			<choice hidden="true">
 				<text>Nice!</text>
@@ -1664,7 +1810,7 @@ To make normal nebula instead (debugging?), disable all that and make prefix "NE
 				All of the machinery suddenly freezes just short of complete structural failure.
 			</text>
 			<item_modify>
-				<item type="scrap" min="-60" max="-60"/>
+				<item type="scrap" min="-50" max="-50"/>
 			</item_modify>
 			<damage amount="999"/>
 			<damage amount="-1"/>
@@ -1688,6 +1834,11 @@ To make normal nebula instead (debugging?), disable all that and make prefix "NE
 					<choice req="shields" lvl="1" blue="false" hidden="false">
 						<text>Upgrade my Shields</text>
 						<event load="RKS_UPGRADE_SHIELDS_BY_2"/>
+					</choice>
+
+					<choice req="lily_ablative_armor" lvl="1" blue="false" hidden="false">
+						<text>Upgrade my Ablative Armor (LI)</text>
+						<event load="RKS_UPGRADE_LI_ABLATIVE_BY_2"/>
 					</choice>
 
 					<choice req="weapons" lvl="1" blue="false" hidden="false">
@@ -1716,7 +1867,7 @@ To make normal nebula instead (debugging?), disable all that and make prefix "NE
 		<event>
 			<text>"Acceptance stated. Who cares, existence is pain anyway. You would do well to find us stuff to destroy. Else, your own stuff will do."</text>
 			<item_modify>
-				<item type="scrap" min="-60" max="-80"/>
+				<item type="scrap" min="-80" max="-60"/>
 			</item_modify>
 			<crewMember amount="2" all_skills="1" class="rk_weaponlike"/>
 
@@ -1766,6 +1917,10 @@ To make normal nebula instead (debugging?), disable all that and make prefix "NE
 	<text load="RKS_GARAGE_BAM_FINISHED_TEXT"/>
 	<store>STORE_RKS_GARAGE_BAM</store>
 </event>
+<event name="RKS_UPGRADE_LI_ABLATIVE_BY_2">
+	<text load="RKS_GARAGE_BAM_FINISHED_TEXT"/>
+	<store>STORE_RKS_GARAGE_BAM</store>
+</event>
 <event name="RKS_UPGRADE_WEAPONS_BY_2">
 	<text load="RKS_GARAGE_BAM_FINISHED_TEXT"/>
 	<store>STORE_RKS_GARAGE_BAM</store>
@@ -1809,7 +1964,8 @@ To make normal nebula instead (debugging?), disable all that and make prefix "NE
 	<text>"Thank. Needed metal to live. Ghosts attacked immediately. Will help." With everyone from the wreck dealt with, you scrap the ships and prepare to jump.</text>
 	<autoReward level="MED">standard</autoReward>
 </event> -->
-<event name="RKS_GARAGE_PUNK_LIMIT">
+
+<!-- <event name="RKS_GARAGE_PUNK_LIMIT">
 	<preventQuest/>
     <environment type="pulsar"/>
 	<text>The nearby pulsar briefly distracts you before you are hailed by a strange kind of workshop.
@@ -1831,10 +1987,12 @@ To make normal nebula instead (debugging?), disable all that and make prefix "NE
 	<choice hidden="true">
 		<text>We can handle anything, bring it on!</text>
 		<event>
-			<text>You aim your weapons at the Lanius. The moment that you do, it goes berserk. A fight breaks out! The Ghosts head for cover rather than help you.</text>
+			<text>You aim your weapons at the Lanius. The moment that you do, it goes berserk. A fight breaks out! The Ghosts head for cover rather than help you.
+
+				((IF TRIGG NOT TRIGD, MAKE GARAGE AN AUTO))
+			</text>
 			<boarders amount="1" class="lanius_welder"/>
 			
-			<!-- If doesn't trigger, make the Garage an auto-ship -->
 			<triggeredEvent event="RKS_GARAGE_PUNK_LIMIT_WIN" thisFight="false" clearOnJump="true">
 				<enemyCrew amount="0" includeClonebay="false"/>
 			</triggeredEvent>
@@ -1877,7 +2035,7 @@ To make normal nebula instead (debugging?), disable all that and make prefix "NE
 		<text>Increase crew limit by 2.</text>
 		<event load="STORAGE_CHECK"/>
 	</choice>
-</event>
+</event> -->
 
 
 <!-- Uses Multi-ship -->
@@ -1905,7 +2063,7 @@ To make normal nebula instead (debugging?), disable all that and make prefix "NE
 				
 				They perform the upgrade, or rather they throw a giant sphere of reactive slime full of nanomachines, nuclear fuel and who knows what else directly at the hull closest to your reactor, then watch expectantly.</text>
 			<item_modify>
-				<item type="scrap" min="-160" max="-160"/>
+				<item type="scrap" min="-130" max="-130"/>
 				<item type="fuel" min="-4" max="-4"/>
 				<item type="drones" min="-4" max="-4"/>
 			</item_modify>
@@ -1922,7 +2080,7 @@ To make normal nebula instead (debugging?), disable all that and make prefix "NE
 		<event>
 			<text>"Huh? Do you often answer offers with your own offers? Were you like, a CEO or politician before the whole Renegade gig? I- ... You know what? That's a lot of scrap, and we've been waiting for someone to take the deal forever. I want to see some other stars for once. Should do me some good."</text>
 			<item_modify>
-				<item type="scrap" min="-60" max="-80"/>
+				<item type="scrap" min="-80" max="-60"/>
 			</item_modify>
 			<crewMember amount="1" all_skills="1" class="rk_fireghost"/>
 

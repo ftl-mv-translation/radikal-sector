@@ -6,7 +6,7 @@ The x and y coordinates in sheets are SPRITES not pixels, starting BOTTOM LEFT. 
 -->
 
 <!-- **************************************************************************************************************
-				BUFFS & DEBUFFS
+				BUFFS & DEBUFFS (on CREW)
 **************************************************************************************************************-->
 
 <!-- REF MV v5.5.1
@@ -20,6 +20,13 @@ The x and y coordinates in sheets are SPRITES not pixels, starting BOTTOM LEFT. 
 <anim name="rk_lead_titans_buff">
 	<sheet>rk_lead_titans_buff</sheet>
 	<desc length="1" x="0" y="0"/>
+	<time>1.0</time>
+</anim>
+
+<animSheet name="rk_generic_dot" w="96" h="32" fw="32" fh="32">people/rk_generic_dot.png</animSheet>
+<anim name="rk_generic_dot">
+	<sheet>rk_generic_dot</sheet>
+	<desc length="3" x="0" y="0"/>
 	<time>1.0</time>
 </anim>
 
@@ -47,6 +54,23 @@ The x and y coordinates in sheets are SPRITES not pixels, starting BOTTOM LEFT. 
 	<sheet>rk_dread_deck_debuff</sheet>
 	<desc length="11" x="0" y="0"/>
 	<time>1.0</time>
+</anim>
+
+<!-- **************************************************************************************************************
+				BUFFS & DEBUFFS (in ROOMS)
+**************************************************************************************************************-->
+
+<animSheet name="rk_hazard_uptor_protect" w="35" h="35" fw="35" fh="35">effects/rk_hazard_uptor_protect.png</animSheet>
+<anim name="rk_hazard_uptor_protect">
+	<sheet>rk_hazard_uptor_protect</sheet>
+	<desc length="1" x="0" y="0"/>
+	<time>1</time>
+</anim>
+<animSheet name="rk_hazard_uptor_fragilize" w="35" h="35" fw="35" fh="35">effects/rk_hazard_uptor_fragilize.png</animSheet>
+<anim name="rk_hazard_uptor_fragilize">
+	<sheet>rk_hazard_uptor_fragilize</sheet>
+	<desc length="1" x="0" y="0"/>
+	<time>1</time>
 </anim>
 
 <!-- **************************************************************************************************************
@@ -396,6 +420,253 @@ Below, modified sheet to accomodate added projectile.
 RK Punk crew
 ===================================================================================================
 -->
+
+<!-- based on zoltan_osmian_hologram aka the things Osmians can spam-summon 
+<animSheet name="zoltan_osmian_hologram" w="280" h="490" fw="35" fh="35">people/zoltan_osmian_hologram_base.png</animSheet> -->
+<animSheet name="rk_stable_hologram" w="280" h="490" fw="35" fh="35">people/rk_stable_hologram_base.png</animSheet>
+<anim name="rk_stable_hologram_clone">
+	<sheet>rk_stable_hologram</sheet>
+	<desc length="1" x="0" y="0"/>
+	<time>0.5</time>
+</anim>
+<anim name="rk_stable_hologram_death_right">
+	<sheet>rk_stable_hologram</sheet>
+	<desc length="5" x="0" y="13"/>
+	<time>0.5</time>
+</anim>
+<anim name="rk_stable_hologram_death_left">
+	<sheet>rk_stable_hologram</sheet>
+	<desc length="5" x="0" y="13"/>
+	<time>0.5</time>
+</anim>
+<anim name="rk_stable_hologram_walk_down">
+	<sheet>rk_stable_hologram</sheet>
+	<desc length="4" x="0" y="12"/>
+	<time>1.0</time>
+</anim>
+<anim name="rk_stable_hologram_walk_right">
+	<sheet>rk_stable_hologram</sheet>
+	<desc length="4" x="4" y="12"/>
+	<time>1.0</time>
+</anim>
+<anim name="rk_stable_hologram_walk_up">
+	<sheet>rk_stable_hologram</sheet>
+	<desc length="4" x="0" y="11"/>
+	<time>1.0</time>
+</anim>
+<anim name="rk_stable_hologram_walk_left">
+	<sheet>rk_stable_hologram</sheet>
+	<desc length="4" x="4" y="11"/>
+	<time>1.0</time>
+</anim>
+<anim name="rk_stable_hologram_shoot_down">
+	<sheet>rk_stable_hologram</sheet>
+	<desc length="3" x="0" y="10"/>
+	<time>1.0</time>
+</anim>
+<anim name="rk_stable_hologram_shoot_right">
+	<sheet>rk_stable_hologram</sheet>
+	<desc length="3" x="3" y="10"/>
+	<time>1.0</time>
+</anim>
+<anim name="rk_stable_hologram_shoot_up">
+	<sheet>rk_stable_hologram</sheet>
+	<desc length="3" x="2" y="0"/>
+	<time>1.0</time>
+</anim>
+<anim name="rk_stable_hologram_shoot_left">
+	<sheet>rk_stable_hologram</sheet>
+	<desc length="3" x="5" y="0"/>
+	<time>1.0</time>
+</anim>
+<anim name="rk_stable_hologram_fire_down">
+	<sheet>rk_stable_hologram</sheet>
+	<desc length="4" x="0" y="9"/>
+	<time>1.0</time>
+</anim>
+<anim name="rk_stable_hologram_fire_right">
+	<sheet>rk_stable_hologram</sheet>
+	<desc length="4" x="4" y="9"/>
+	<time>1.0</time>
+</anim>
+<anim name="rk_stable_hologram_fire_up">
+	<sheet>rk_stable_hologram</sheet>
+	<desc length="4" x="0" y="8"/>
+	<time>1.0</time>
+</anim>
+<anim name="rk_stable_hologram_fire_left">
+	<sheet>rk_stable_hologram</sheet>
+	<desc length="4" x="4" y="8"/>
+	<time>1.0</time>
+</anim>
+<anim name="rk_stable_hologram_repair">
+	<sheet>rk_stable_hologram</sheet>
+	<desc length="8" x="0" y="7"/>
+	<time>1.0</time>
+</anim>
+<anim name="rk_stable_hologram_punch_up">
+	<sheet>rk_stable_hologram</sheet>
+	<desc length="6" x="0" y="5"/>
+	<time>1.0</time>
+</anim>
+<anim name="rk_stable_hologram_punch_down">
+	<sheet>rk_stable_hologram</sheet>
+	<desc length="6" x="0" y="6"/>
+	<time>1.0</time>
+</anim>
+<anim name="rk_stable_hologram_teleport">
+	<sheet>rk_stable_hologram</sheet>
+	<desc length="8" x="0" y="2"/>
+	<time>0.5</time>
+</anim>
+<anim name="rk_stable_hologram_type_right">
+	<sheet>rk_stable_hologram</sheet>
+	<desc length="4" x="0" y="4"/>
+	<time>1</time>
+</anim>
+<anim name="rk_stable_hologram_type_left">
+	<sheet>rk_stable_hologram</sheet>
+	<desc length="4" x="4" y="4"/>
+	<time>1</time>
+</anim>
+<anim name="rk_stable_hologram_type_up">
+	<sheet>rk_stable_hologram</sheet>
+	<desc length="4" x="0" y="3"/>
+	<time>1</time>
+</anim>
+<anim name="rk_stable_hologram_type_down">
+	<sheet>rk_stable_hologram</sheet>
+	<desc length="4" x="4" y="3"/>
+	<time>1</time>
+</anim>
+<anim name="rk_stable_hologram_portrait">
+	<sheet>rk_stable_hologram</sheet>
+	<desc length="1" x="0" y="0"/>
+	<time>1</time>
+</anim>
+
+<animSheet name="rk_stable_hologram_reviving" w="280" h="490" fw="35" fh="35">people/rk_stable_hologram_reviving_base.png</animSheet>
+<anim name="rk_stable_hologram_reviving_clone">
+	<sheet>rk_stable_hologram_reviving</sheet>
+	<desc length="1" x="0" y="0"/>
+	<time>0.5</time>
+</anim>
+<anim name="rk_stable_hologram_reviving_death_right">
+	<sheet>rk_stable_hologram_reviving</sheet>
+	<desc length="5" x="0" y="13"/>
+	<time>0.5</time>
+</anim>
+<anim name="rk_stable_hologram_reviving_death_left">
+	<sheet>rk_stable_hologram_reviving</sheet>
+	<desc length="5" x="0" y="13"/>
+	<time>0.5</time>
+</anim>
+<anim name="rk_stable_hologram_reviving_walk_down">
+	<sheet>rk_stable_hologram_reviving</sheet>
+	<desc length="4" x="0" y="12"/>
+	<time>1.0</time>
+</anim>
+<anim name="rk_stable_hologram_reviving_walk_right">
+	<sheet>rk_stable_hologram_reviving</sheet>
+	<desc length="4" x="4" y="12"/>
+	<time>1.0</time>
+</anim>
+<anim name="rk_stable_hologram_reviving_walk_up">
+	<sheet>rk_stable_hologram_reviving</sheet>
+	<desc length="4" x="0" y="11"/>
+	<time>1.0</time>
+</anim>
+<anim name="rk_stable_hologram_reviving_walk_left">
+	<sheet>rk_stable_hologram_reviving</sheet>
+	<desc length="4" x="4" y="11"/>
+	<time>1.0</time>
+</anim>
+<anim name="rk_stable_hologram_reviving_shoot_down">
+	<sheet>rk_stable_hologram_reviving</sheet>
+	<desc length="3" x="0" y="10"/>
+	<time>1.0</time>
+</anim>
+<anim name="rk_stable_hologram_reviving_shoot_right">
+	<sheet>rk_stable_hologram_reviving</sheet>
+	<desc length="3" x="3" y="10"/>
+	<time>1.0</time>
+</anim>
+<anim name="rk_stable_hologram_reviving_shoot_up">
+	<sheet>rk_stable_hologram_reviving</sheet>
+	<desc length="3" x="2" y="0"/>
+	<time>1.0</time>
+</anim>
+<anim name="rk_stable_hologram_reviving_shoot_left">
+	<sheet>rk_stable_hologram_reviving</sheet>
+	<desc length="3" x="5" y="0"/>
+	<time>1.0</time>
+</anim>
+<anim name="rk_stable_hologram_reviving_fire_down">
+	<sheet>rk_stable_hologram_reviving</sheet>
+	<desc length="4" x="0" y="9"/>
+	<time>1.0</time>
+</anim>
+<anim name="rk_stable_hologram_reviving_fire_right">
+	<sheet>rk_stable_hologram_reviving</sheet>
+	<desc length="4" x="4" y="9"/>
+	<time>1.0</time>
+</anim>
+<anim name="rk_stable_hologram_reviving_fire_up">
+	<sheet>rk_stable_hologram_reviving</sheet>
+	<desc length="4" x="0" y="8"/>
+	<time>1.0</time>
+</anim>
+<anim name="rk_stable_hologram_reviving_fire_left">
+	<sheet>rk_stable_hologram_reviving</sheet>
+	<desc length="4" x="4" y="8"/>
+	<time>1.0</time>
+</anim>
+<anim name="rk_stable_hologram_reviving_repair">
+	<sheet>rk_stable_hologram_reviving</sheet>
+	<desc length="8" x="0" y="7"/>
+	<time>1.0</time>
+</anim>
+<anim name="rk_stable_hologram_reviving_punch_up">
+	<sheet>rk_stable_hologram_reviving</sheet>
+	<desc length="6" x="0" y="5"/>
+	<time>1.0</time>
+</anim>
+<anim name="rk_stable_hologram_reviving_punch_down">
+	<sheet>rk_stable_hologram_reviving</sheet>
+	<desc length="6" x="0" y="6"/>
+	<time>1.0</time>
+</anim>
+<anim name="rk_stable_hologram_reviving_teleport">
+	<sheet>rk_stable_hologram_reviving</sheet>
+	<desc length="8" x="0" y="2"/>
+	<time>0.5</time>
+</anim>
+<anim name="rk_stable_hologram_reviving_type_right">
+	<sheet>rk_stable_hologram_reviving</sheet>
+	<desc length="4" x="0" y="4"/>
+	<time>1</time>
+</anim>
+<anim name="rk_stable_hologram_reviving_type_left">
+	<sheet>rk_stable_hologram_reviving</sheet>
+	<desc length="4" x="4" y="4"/>
+	<time>1</time>
+</anim>
+<anim name="rk_stable_hologram_reviving_type_up">
+	<sheet>rk_stable_hologram_reviving</sheet>
+	<desc length="4" x="0" y="4"/>
+	<time>1</time>
+</anim>
+<anim name="rk_stable_hologram_reviving_type_down">
+	<sheet>rk_stable_hologram_reviving</sheet>
+	<desc length="4" x="4" y="4"/>
+	<time>1</time>
+</anim>
+<anim name="rk_stable_hologram_reviving_portrait">
+	<sheet>rk_stable_hologram_reviving</sheet>
+	<desc length="1" x="0" y="0"/>
+	<time>1</time>
+</anim>
+
 
 <!-- Unique RK based on blobrock aka "Morph imitating a Rockman" -->
 <FTL>
@@ -821,6 +1092,17 @@ Bam
 	<chargeImage>weapon_beams/beam_hull_2_glow.png</chargeImage>
 </weaponAnim> -->
 
+<animSheet name="djmod_bam_fissurebeam_elite" w="980" h="87" fw="70" fh="87">weapon_radikal/djmod_bam_fissurebeam_elite.png</animSheet>
+<weaponAnim name="djmod_bam_fissurebeam_elite">
+	<sheet>djmod_bam_fissurebeam_elite</sheet>
+	<desc length="14" x="0" y="0"/>
+	<chargedFrame>1</chargedFrame>
+	<fireFrame>2</fireFrame>
+	<firePoint  x="39" y="55"/>
+	<mountPoint x="12" y="66"/>
+	<chargeImage>weapons/djmod_bam_fissurebeam_glow.png</chargeImage>
+</weaponAnim>
+
 
 <animSheet name="rk_laser_heavy_popper" w="45" h="27" fw="45" fh="27">projectiles/rk_laser_heavy_popper.png</animSheet>
 <anim name="rk_laser_heavy_popper">
@@ -1086,6 +1368,62 @@ Scorch
 	<time>1.0</time>
 </anim> -->
 
+<!-- Emberspray -->
+
+<animSheet name="rk_emberspray_ember" w="18" h="18" fw="18" fh="18">projectiles/rk_emberspray_ember.png</animSheet>
+<anim name="rk_emberspray_ember">
+	<sheet>rk_emberspray_ember</sheet>
+	<desc length="1" x="0" y="0"/>
+	<time>1.0</time>
+</anim>
+
+<animSheet name="rk_emberspray_charges" w="196" h="69" fw="49" fh="69">weapon_radikal/rk_emberspray_charges.png</animSheet>
+<anim name="rk_emberspray_charges">
+	<sheet>rk_emberspray_charges</sheet>
+	<desc length="4" x="0" y="0"/>
+	<time>1.0</time>
+</anim>
+<animSheet name="rk_emberspray" w="245" h="69" fw="49" fh="69">weapon_radikal/rk_emberspray.png</animSheet>
+<weaponAnim name="rk_emberspray">
+	<sheet>rk_emberspray</sheet>
+	<desc length="5" x="0" y="0"/>
+	<chargedFrame>1</chargedFrame>
+	<fireFrame>2</fireFrame>
+	<firePoint  x="22" y="9" charge="0"/>		<!-- WTF is charge="6"? Offset per charge? -->
+	<mountPoint x="5" y="30"/>
+	<chargeImage>weapon_radikal/rk_emberspray_glow.png</chargeImage>
+	<boost>rk_emberspray_charges</boost>
+</weaponAnim>
+<!-- REF: Flak Charger
+<animSheet name="shotgun_charge_charges" w="120" h="52" fw="40" fh="52">weapon_flak/shotgun_charge_charges.png</animSheet>
+<anim name="shotgun_charge_charges">
+	<sheet>shotgun_charge_charges</sheet>
+	<desc length="3" x="0" y="0"/>
+	<time>1.0</time>
+</anim>
+<animSheet name="shotgun_charge" w="800" h="52" fw="40" fh="52">weapon_flak/shotgun_charge.png</animSheet>
+<weaponAnim name="shotgun_charge">
+	<sheet>shotgun_charge</sheet>
+	<desc length="20" x="0" y="0"/>
+	<chargedFrame>1</chargedFrame>
+	<fireFrame>2</fireFrame>
+	<firePoint  x="19" y="9" charge="6"/>
+	<mountPoint x="5" y="26"/>
+	<chargeImage>weapon_flak/shotgun_charge_glow.png</chargeImage>
+	<boost>shotgun_charge_charges</boost>
+</weaponAnim> -->
+<!-- <animSheet name="rk_emberspray_fixvolley" w="245" h="69" fw="49" fh="69">weapon_radikal/rk_emberspray.png</animSheet>
+<weaponAnim name="rk_emberspray_fixvolley">
+	<sheet>rk_emberspray_fixvolley</sheet>
+	<desc length="5" x="0" y="0"/>
+	<chargedFrame>1</chargedFrame>
+	<fireFrame>2</fireFrame>
+	<firePoint  x="0" y="0"/>
+	<mountPoint x="5" y="30"/>
+	<chargeImage>weapon_radikal/rk_emberspray_glow.png</chargeImage>
+	<boost>rk_emberspray_charges</boost>
+</weaponAnim> -->
+
 <animSheet name="rk_missile_firefill_oxygen" w="23" h="66" fw="23" fh="66">projectiles/rk_missile_firefill_oxygen.png</animSheet>
 <anim name="rk_missile_firefill_oxygen">
 	<sheet>rk_missile_firefill_oxygen</sheet>
@@ -1121,6 +1459,18 @@ Scorch
 	<mountPoint x="8" y="41"/>
 	<chargeImage>weapon_missile/missiles_fire_glow.png</chargeImage>
 </weaponAnim> -->
+
+<animSheet name="rk_misslauncher_firefill_oxygen_elite" w="280" h="67" fw="40" fh="67">weapon_radikal/rk_misslauncher_firefill_oxygen_elite.png</animSheet>
+<weaponAnim name="rk_misslauncher_firefill_oxygen_elite">
+	<sheet>rk_misslauncher_firefill_oxygen_elite</sheet>
+	<desc length="7" x="0" y="0"/>
+	<chargedFrame>4</chargedFrame>
+	<fireFrame>5</fireFrame>
+	<!-- <firePoint  x="21" y="31"/> -->
+	<firePoint  x="21" y="6"/>
+	<mountPoint x="8" y="45"/>
+	<chargeImage>weapon_radikal/rk_misslauncher_firefill_oxygen_glow.png</chargeImage>
+</weaponAnim>
 
 <animSheet name="rk_focus_fire" w="228" h="70" fw="38" fh="70">weapon_radikal/rk_focus_fire.png</animSheet>
 <weaponAnim name="rk_focus_fire">

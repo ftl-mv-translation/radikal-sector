@@ -59,6 +59,7 @@ mods.rk.augmentsAntiRKWeaponsShouldReactTo = {
 }
 mods.rk.weaponsAntiRKWeaponsShouldReactTo = {
     "DJMOD_BAM_FISSUREBEAM",
+    "DJMOD_BAM_FISSUREBEAM_ELITE",
     "RK_HEAVY_POPPER_1",
     "RK_HEAVY_POPPER_2",
     "RK_HEAVY_POPPER_3",
@@ -73,8 +74,10 @@ mods.rk.weaponsAntiRKWeaponsShouldReactTo = {
     "RK_SHOTPHASER",
 
     "RK_BOMBLAUNCHER_OXYBOTTLE",
+    "RK_FIRE_FLAK",
     "RK_FOCUS_FIRE",
     "RK_OXY_FIREFILL_MISSILES",
+    "RK_OXY_FIREFILL_MISSILES_ELITE",
     "DJMOD_RAIN_OF_FIRE",
 
     "RK_BPS_FOCUS_STATUS",

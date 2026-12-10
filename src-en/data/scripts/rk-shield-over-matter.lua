@@ -42,7 +42,6 @@ local function handle_auto_reshield(shipManager, projectile, location, damage, f
     -- Check for auto-reshield augments
     -- print("Handle Auto-reshield")
 
-    
     for augName, reshieldData in pairs(autoReshieldAugs) do
         -- print("Auto-reshield: loop")
         if shipManager:HasAugmentation(augName) > 0 then
@@ -157,6 +156,11 @@ script.on_internal_event(Defines.InternalEvents.DAMAGE_AREA_HIT, function(shipMa
     -- We check Defines.InternalEvents.DAMAGE_AREA's result.
     if not okForReshield then
         --print("SOM reshield not OK")
+        return Defines.Chain.CONTINUE
+    end
+
+    if damage.iDamage <= 0 then
+        --print("SOM 0dmg thru 1st func")
         return Defines.Chain.CONTINUE
     end
 
