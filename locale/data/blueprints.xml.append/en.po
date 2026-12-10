@@ -91,7 +91,119 @@ msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_weaponlike\"]/powerList/power[5]"
 msgstr "Learns Weapons and Combat extremely fast"
 
-#: src-en/data/blueprints.xml.append:127
+#: src-en/data/blueprints.xml.append:139
+msgid ""
+"data/blueprints.xml.append$//crewBlueprint[@name=\"rk_stable_hologram\"]/desc"
+msgstr ""
+"(RK Punk) 'Just Holograms to whom the Punk gave better emitters for sentience and durability'. Somehow, you know that's at best not the full picture, at worst complete BS.\n"
+"\t\tNo longer counts as a Zoltan Osmian Hologram.\n"
+"\t\n"
+"\t\tInherited stats: cannot heal or be cloned, passes through doors"
+
+#: src-en/data/blueprints.xml.append:144
+msgid ""
+"data/blueprints.xml.append$//crewBlueprint[@name=\"rk_stable_hologram\"]/title"
+msgstr "Stab-holo"
+
+#: src-en/data/blueprints.xml.append:145
+msgid ""
+"data/blueprints.xml.append$//crewBlueprint[@name=\"rk_stable_hologram\"]/short"
+msgstr "S-holo"
+
+#: src-en/data/blueprints.xml.append:148
+msgid ""
+"data/blueprints.xml.append$//crewBlueprint[@name=\"rk_stable_hologram\"]/powerList/power[1]"
+msgstr ""
+"Active Ability: Inflict Madness on [style[color:ff3377]]everyone[[/style]] "
+"in the room. Enemies also lose health every second."
+
+#: src-en/data/blueprints.xml.append:149
+msgid ""
+"data/blueprints.xml.append$//crewBlueprint[@name=\"rk_stable_hologram\"]/powerList/power[2]"
+msgstr ""
+"On death (except in events), 'Remakes' itself over 10 seconds of weakness, "
+"dealing 1 hull damage. [style[color:ff3377]]Madness, mind control, and being"
+" stunned or Remaking disable Remake[[/style]]"
+
+#: src-en/data/blueprints.xml.append:150
+msgid ""
+"data/blueprints.xml.append$//crewBlueprint[@name=\"rk_stable_hologram\"]/powerList/power[3]"
+msgstr "Health is 75"
+
+#: src-en/data/blueprints.xml.append:151
+msgid ""
+"data/blueprints.xml.append$//crewBlueprint[@name=\"rk_stable_hologram\"]/powerList/power[4]"
+msgstr "58% hazard resistance"
+
+#: src-en/data/blueprints.xml.append:152
+msgid ""
+"data/blueprints.xml.append$//crewBlueprint[@name=\"rk_stable_hologram\"]/powerList/power[5]"
+msgstr ""
+"COMBO: With Demicloners, spawns an Osmian Hologram who lives 25 seconds, "
+"even with Clonebay"
+
+#: src-en/data/blueprints.xml.append:153
+msgid ""
+"data/blueprints.xml.append$//crewBlueprint[@name=\"rk_stable_hologram\"]/powerList/power[6]"
+msgstr "Provides 1 power and can man systems at lvl2 skill level"
+
+#: src-en/data/blueprints.xml.append:163
+msgid ""
+"data/blueprints.xml.append$//crewBlueprint[@name=\"rk_stable_hologram_reviving\"]/desc"
+msgstr ""
+"(RK Punk) 'Just Holograms to whom the Punk gave better emitters for sentience and durability'. Somehow, you know that's at best not the full picture, at worst complete BS.\n"
+"\t\tNo longer counts as a Zoltan Osmian Hologram.\n"
+"\t\n"
+"\t\tInherited stats: cannot heal or be cloned, 17% hazard resistance, passes through doors"
+
+#: src-en/data/blueprints.xml.append:168
+msgid ""
+"data/blueprints.xml.append$//crewBlueprint[@name=\"rk_stable_hologram_reviving\"]/title"
+msgstr "Stab-holo"
+
+#: src-en/data/blueprints.xml.append:169
+msgid ""
+"data/blueprints.xml.append$//crewBlueprint[@name=\"rk_stable_hologram_reviving\"]/short"
+msgstr "S-holo"
+
+#: src-en/data/blueprints.xml.append:172
+msgid ""
+"data/blueprints.xml.append$//crewBlueprint[@name=\"rk_stable_hologram_reviving\"]/powerList/power[1]"
+msgstr ""
+"Active Ability: Inflict Madness on [style[color:ff3377]]everyone[[/style]] "
+"in the room. Enemies also lose health every second."
+
+#: src-en/data/blueprints.xml.append:173
+msgid ""
+"data/blueprints.xml.append$//crewBlueprint[@name=\"rk_stable_hologram_reviving\"]/powerList/power[2]"
+msgstr ""
+"On death, 'Remakes' itself over 10 seconds of weakness, dealing 1 hull "
+"damage. [style[color:ff3377]]Madness, mind control, and being stunned or "
+"Remaking disable Remake[[/style]]"
+
+#: src-en/data/blueprints.xml.append:174
+msgid ""
+"data/blueprints.xml.append$//crewBlueprint[@name=\"rk_stable_hologram_reviving\"]/powerList/power[3]"
+msgstr "Health is 75"
+
+#: src-en/data/blueprints.xml.append:175
+msgid ""
+"data/blueprints.xml.append$//crewBlueprint[@name=\"rk_stable_hologram_reviving\"]/powerList/power[4]"
+msgstr "58% hazard resistance"
+
+#: src-en/data/blueprints.xml.append:176
+msgid ""
+"data/blueprints.xml.append$//crewBlueprint[@name=\"rk_stable_hologram_reviving\"]/powerList/power[5]"
+msgstr ""
+"COMBO: With Demicloners, spawns an Osmian Hologram who lives 25 seconds, "
+"even with Clonebay"
+
+#: src-en/data/blueprints.xml.append:177
+msgid ""
+"data/blueprints.xml.append$//crewBlueprint[@name=\"rk_stable_hologram_reviving\"]/powerList/power[6]"
+msgstr "Provides 1 power and can man systems at lvl2 skill level"
+
+#: src-en/data/blueprints.xml.append:189
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"unique_rk_defromorius\"]/desc"
 msgstr ""
@@ -100,44 +212,44 @@ msgstr ""
 "\n"
 "\tInherited stats: 0.5x stun and movement speed, 2.7x repair speed, drains oxygen."
 
-#: src-en/data/blueprints.xml.append:132
+#: src-en/data/blueprints.xml.append:194
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"unique_rk_defromorius\"]/title"
 msgstr "Tormented Amalgam"
 
-#: src-en/data/blueprints.xml.append:133
+#: src-en/data/blueprints.xml.append:195
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"unique_rk_defromorius\"]/short"
 msgstr "Amalgam"
 
-#: src-en/data/blueprints.xml.append:136
+#: src-en/data/blueprints.xml.append:198
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"unique_rk_defromorius\"]/powerList/power[1]"
 msgstr ""
 "Active Ability: It and allies on the same ship take 0.7x damage from "
 "everything, and deal 1.5x damage. [Lasts 10 seconds. Cooldown 10 seconds.]"
 
-#: src-en/data/blueprints.xml.append:137
+#: src-en/data/blueprints.xml.append:199
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"unique_rk_defromorius\"]/powerList/power[2]"
 msgstr "Health increased to 311. Is cloned at 0.5x speed"
 
-#: src-en/data/blueprints.xml.append:138
+#: src-en/data/blueprints.xml.append:200
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"unique_rk_defromorius\"]/powerList/power[3]"
 msgstr "Takes 0.2x damage from hazards"
 
-#: src-en/data/blueprints.xml.append:139
+#: src-en/data/blueprints.xml.append:201
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"unique_rk_defromorius\"]/powerList/power[4]"
 msgstr "Attacks in melee combat at 2x speed"
 
-#: src-en/data/blueprints.xml.append:140
+#: src-en/data/blueprints.xml.append:202
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"unique_rk_defromorius\"]/powerList/power[5]"
 msgstr "Remains controllable with Punk Harmony"
 
-#: src-en/data/blueprints.xml.append:156
+#: src-en/data/blueprints.xml.append:218
 msgid "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_fireghost\"]/desc"
 msgstr ""
 "(RK Scorch) An Uptor is made of Alpha Gouls megapressed together. Can cause solar yoctoflares from its own body often.\n"
@@ -145,94 +257,94 @@ msgstr ""
 "\n"
 "\tInherited Alpha Goul stats: hazard immune, ignores doors, 2x sabotage speed."
 
-#: src-en/data/blueprints.xml.append:161
+#: src-en/data/blueprints.xml.append:223
 msgid "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_fireghost\"]/title"
 msgstr "Uptor"
 
-#: src-en/data/blueprints.xml.append:162
+#: src-en/data/blueprints.xml.append:224
 msgid "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_fireghost\"]/short"
 msgstr "Uptor"
 
-#: src-en/data/blueprints.xml.append:165
+#: src-en/data/blueprints.xml.append:227
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_fireghost\"]/powerList/power[1]"
 msgstr ""
 "Active Ability: Start a fire in a random room [style[color:ff3377]]on both "
 "ships[[/style]]. Short cooldown"
 
-#: src-en/data/blueprints.xml.append:168
+#: src-en/data/blueprints.xml.append:230
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_fireghost\"]/powerList/power[2]"
 msgstr "Max Health is increased to 165"
 
-#: src-en/data/blueprints.xml.append:169
+#: src-en/data/blueprints.xml.append:231
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_fireghost\"]/powerList/power[3]"
 msgstr "Can't split, repair or extinguish"
 
-#: src-en/data/blueprints.xml.append:170
+#: src-en/data/blueprints.xml.append:232
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_fireghost\"]/powerList/power[4]"
 msgstr ""
 "Current system is immune to fire. Current enemy system takes 1.6x fire "
 "damage instead"
 
-#: src-en/data/blueprints.xml.append:171
+#: src-en/data/blueprints.xml.append:233
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_fireghost\"]/powerList/power[5]"
 msgstr "Movement speed 1.1x"
 
-#: src-en/data/blueprints.xml.append:172
+#: src-en/data/blueprints.xml.append:234
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_fireghost\"]/powerList/power[6]"
 msgstr "Inflicts 1.5x damage in crew combat"
 
-#: src-en/data/blueprints.xml.append:188
+#: src-en/data/blueprints.xml.append:250
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_bottledoxygen\"]/desc"
 msgstr "A bottle of oxygen. Refills oxygen."
 
-#: src-en/data/blueprints.xml.append:190
+#: src-en/data/blueprints.xml.append:252
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_bottledoxygen\"]/title"
 msgstr "Bottled O2"
 
-#: src-en/data/blueprints.xml.append:191
+#: src-en/data/blueprints.xml.append:253
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_bottledoxygen\"]/short"
 msgstr "B. O2"
 
-#: src-en/data/blueprints.xml.append:194
+#: src-en/data/blueprints.xml.append:256
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_bottledoxygen\"]/powerList/power[1]"
 msgstr "Refills oxygen very quickly"
 
-#: src-en/data/blueprints.xml.append:195
+#: src-en/data/blueprints.xml.append:257
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_bottledoxygen\"]/powerList/power[2]"
 msgstr "Can explode for 30 crew damage and 60% chance to start a fire"
 
-#: src-en/data/blueprints.xml.append:196
+#: src-en/data/blueprints.xml.append:258
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_bottledoxygen\"]/powerList/power[3]"
 msgstr "Can be moved if an ally is in the room"
 
-#: src-en/data/blueprints.xml.append:197
+#: src-en/data/blueprints.xml.append:259
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_bottledoxygen\"]/powerList/power[4]"
 msgstr "Cannot do anything else"
 
-#: src-en/data/blueprints.xml.append:198
+#: src-en/data/blueprints.xml.append:260
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_bottledoxygen\"]/powerList/power[5]"
 msgstr "Max Health is 50, immune to hazards"
 
-#: src-en/data/blueprints.xml.append:228
+#: src-en/data/blueprints.xml.append:290
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"DJMOD_COMBAT_SHIPVORE_RAM\"]/title"
 msgstr "Shipvore Ram"
 
-#: src-en/data/blueprints.xml.append:229
+#: src-en/data/blueprints.xml.append:291
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"DJMOD_COMBAT_SHIPVORE_RAM\"]/desc"
 msgstr ""
@@ -250,12 +362,12 @@ msgstr ""
 "\n"
 "\t\tCan be reinforced at empty beacons for some ~, to survive the next Full Power use. (Does not use up the beacon)"
 
-#: src-en/data/blueprints.xml.append:248
+#: src-en/data/blueprints.xml.append:310
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"LOCKED_DJMOD_COMBAT_SHIPVORE_RAM\"]/title"
 msgstr "Shipvore Ram"
 
-#: src-en/data/blueprints.xml.append:249
+#: src-en/data/blueprints.xml.append:311
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"LOCKED_DJMOD_COMBAT_SHIPVORE_RAM\"]/desc"
 msgstr ""
@@ -272,12 +384,12 @@ msgstr ""
 "\n"
 "\t\tThe ship was built around this locked version that survives Full Power use. Also gives 9% faster shield recharge and chance to ignore hull damage."
 
-#: src-en/data/blueprints.xml.append:268
+#: src-en/data/blueprints.xml.append:330
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_CREW_ARE_BOMBS_OFF\"]/title"
 msgstr "Charged Belts (Off)"
 
-#: src-en/data/blueprints.xml.append:269
+#: src-en/data/blueprints.xml.append:331
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_CREW_ARE_BOMBS_OFF\"]/desc"
 msgstr ""
@@ -290,12 +402,12 @@ msgstr ""
 "\n"
 "\tCOMBO: Makes any crew a fire source for Plasma Teleporter. ]"
 
-#: src-en/data/blueprints.xml.append:282
+#: src-en/data/blueprints.xml.append:344
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_CREW_ARE_BOMBS_ON\"]/title"
 msgstr "Charged Belts"
 
-#: src-en/data/blueprints.xml.append:283
+#: src-en/data/blueprints.xml.append:345
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_CREW_ARE_BOMBS_ON\"]/desc"
 msgstr ""
@@ -306,12 +418,12 @@ msgstr ""
 "\n"
 "\tCOMBO: Makes any crew a fire source for Plasma Teleporter."
 
-#: src-en/data/blueprints.xml.append:296
+#: src-en/data/blueprints.xml.append:358
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_COMBAT_AUTO_SYS_REPAIR\"]/title"
 msgstr "A.E.R.A. Second Wind"
 
-#: src-en/data/blueprints.xml.append:297
+#: src-en/data/blueprints.xml.append:359
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_COMBAT_AUTO_SYS_REPAIR\"]/desc"
 msgstr ""
@@ -322,11 +434,11 @@ msgstr ""
 "\t\t\n"
 "\t\tYou can also trigger this via the Toggle Menu anytime for 1{."
 
-#: src-en/data/blueprints.xml.append:310
+#: src-en/data/blueprints.xml.append:372
 msgid "data/blueprints.xml.append$//augBlueprint[@name=\"RK_LEAD_TITANS\"]/title"
 msgstr "Lead Titans"
 
-#: src-en/data/blueprints.xml.append:311
+#: src-en/data/blueprints.xml.append:373
 msgid "data/blueprints.xml.append$//augBlueprint[@name=\"RK_LEAD_TITANS\"]/desc"
 msgstr ""
 "(RK Bam gear) Someone had the insane idea to weave motile fiber-lead into muscles. \n"
@@ -339,12 +451,12 @@ msgstr ""
 "\t\n"
 "\t\t[style[color:ff3377]]WARNING: Can't be toggled Off.[[/style]] Can scrap itself at empty beacons."
 
-#: src-en/data/blueprints.xml.append:326
+#: src-en/data/blueprints.xml.append:388
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_BAM_DIVINE_ARMOR\"]/title"
 msgstr "Thicker Hull"
 
-#: src-en/data/blueprints.xml.append:327
+#: src-en/data/blueprints.xml.append:389
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_BAM_DIVINE_ARMOR\"]/desc"
 msgstr ""
@@ -355,12 +467,12 @@ msgstr ""
 "\n"
 "\t\tCOMBO: your Heavy Popper weapons don't damage you."
 
-#: src-en/data/blueprints.xml.append:341
+#: src-en/data/blueprints.xml.append:403
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_PERSISTENCE_SHIELD\"]/title"
 msgstr "Persistence Shield"
 
-#: src-en/data/blueprints.xml.append:342
+#: src-en/data/blueprints.xml.append:404
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_PERSISTENCE_SHIELD\"]/desc"
 msgstr ""
@@ -372,12 +484,12 @@ msgstr ""
 "\t\tActivate from the Toggle Menu to instantly restore all your Supershield layers. [Uses 1 {]\n"
 "\t\tCannot be activated again until you rebuild its capacitor at an empty beacon for 7~. [Does not consume the empty beacon]"
 
-#: src-en/data/blueprints.xml.append:394
+#: src-en/data/blueprints.xml.append:456
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_ARROGANCE_SHIELD\"]/title"
 msgstr "Arrogance Shield"
 
-#: src-en/data/blueprints.xml.append:395
+#: src-en/data/blueprints.xml.append:457
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_ARROGANCE_SHIELD\"]/desc"
 msgstr ""
@@ -387,12 +499,12 @@ msgstr ""
 "\t\tOn your ship, your crew-drones also gain 3 HP/second while enemy crew-drones lose that much.\n"
 "\t\t[style[color:ff3377]]WARNING: Reduces Shield charge speed by 30% and Weapons charge speed by 8%.[[/style]]"
 
-#: src-en/data/blueprints.xml.append:406
+#: src-en/data/blueprints.xml.append:468
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_COMBAT_DEFENSE_REMOVER\"]/title"
 msgstr "Vulnerabilizer"
 
-#: src-en/data/blueprints.xml.append:407
+#: src-en/data/blueprints.xml.append:469
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_COMBAT_DEFENSE_REMOVER\"]/desc"
 msgstr ""
@@ -402,12 +514,12 @@ msgstr ""
 "\t\tAll effects end after 40 to 75 seconds, based on how many droneparts you choose to use.\n"
 "\t\t[Uses 1-2 | and 3 reactor power. Emergency Generator can apply.]"
 
-#: src-en/data/blueprints.xml.append:419
+#: src-en/data/blueprints.xml.append:481
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_COMBAT_OFFENSE_DISABLER\"]/title"
 msgstr "Offense Disabler"
 
-#: src-en/data/blueprints.xml.append:420
+#: src-en/data/blueprints.xml.append:482
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_COMBAT_OFFENSE_DISABLER\"]/desc"
 msgstr ""
@@ -420,12 +532,12 @@ msgstr ""
 "\t\tCorruptor (from \"Darkest Desire\"),\n"
 "\t\tand Turrets (from \"The Old Guard\")."
 
-#: src-en/data/blueprints.xml.append:448
+#: src-en/data/blueprints.xml.append:510
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_COMBAT_HACK_FLEET\"]/title"
 msgstr "Enigmashin"
 
-#: src-en/data/blueprints.xml.append:449
+#: src-en/data/blueprints.xml.append:511
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_COMBAT_HACK_FLEET\"]/desc"
 msgstr ""
@@ -440,11 +552,11 @@ msgstr ""
 "\t\t2| + hacking 2 = 65% / 15% / 5% / +?\n"
 "\t\t3| + hacking 3 = 45% / 30% / 5% / +???"
 
-#: src-en/data/blueprints.xml.append:465
+#: src-en/data/blueprints.xml.append:527
 msgid "data/blueprints.xml.append$//augBlueprint[@name=\"RK_DREAD_DECK\"]/title"
 msgstr "Dread Deck"
 
-#: src-en/data/blueprints.xml.append:466
+#: src-en/data/blueprints.xml.append:528
 msgid "data/blueprints.xml.append$//augBlueprint[@name=\"RK_DREAD_DECK\"]/desc"
 msgstr ""
 "(RK Punk gear) Doesn't directly do anything, but seasoned crew start praying and social distancing whenever this augment shows up.\n"
@@ -453,12 +565,12 @@ msgstr ""
 "\t\tYour crew have 1.6x healing from most sources, 2x cloning speed, and lose no skills from cloning.\n"
 "\t\t[style[color:ff3377]]WARNING: All crew in the same room as any of your crew has 0.5x healing[[/style]] (does not stack) [style[color:ff3377]]and cannot be cloned![[/style]] [This debuff is purple smoke]"
 
-#: src-en/data/blueprints.xml.append:477
+#: src-en/data/blueprints.xml.append:539
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_SUPER_DEFENDERS\"]/title"
 msgstr "Defense Kits"
 
-#: src-en/data/blueprints.xml.append:478
+#: src-en/data/blueprints.xml.append:540
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_SUPER_DEFENDERS\"]/desc"
 msgstr ""
@@ -466,12 +578,12 @@ msgstr ""
 "\n"
 "\t\tOn your ship, your crew have 0.75x damage taken, 1.3x repair speed, 1.3x movement speed, and a 4 HP/second heal while idle (not even manning)."
 
-#: src-en/data/blueprints.xml.append:488
+#: src-en/data/blueprints.xml.append:550
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_OWN_HARMONY_ON\"]/title"
 msgstr "Punk Harmony"
 
-#: src-en/data/blueprints.xml.append:489
+#: src-en/data/blueprints.xml.append:551
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_OWN_HARMONY_ON\"]/desc"
 msgstr ""
@@ -483,12 +595,12 @@ msgstr ""
 "\n"
 "\tAt empty beacons, you can grow a Separatist for 25~, 1{ and 1| (or two Separatists for more resources), but [style[color:ff3377]]the rebel fleet accelerates for 1 turn[[/style]]"
 
-#: src-en/data/blueprints.xml.append:501
+#: src-en/data/blueprints.xml.append:563
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_OWN_HARMONY_OFF\"]/title"
 msgstr "Punk Harmony (OFF)"
 
-#: src-en/data/blueprints.xml.append:502
+#: src-en/data/blueprints.xml.append:564
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_OWN_HARMONY_OFF\"]/desc"
 msgstr ""
@@ -500,19 +612,19 @@ msgstr ""
 "\n"
 "\tAt empty beacons, you can grow a Separatist for 25~, 1{ and 1|, but [style[color:ff3377]]the rebel fleet accelerates for 1 turn[[/style]]"
 
-#: src-en/data/blueprints.xml.append:529
+#: src-en/data/blueprints.xml.append:591
 msgid "data/blueprints.xml.append$//augBlueprint[@name=\"FIRE_IMMUNITY\"]/title"
 msgstr "Fire Immunity"
 
-#: src-en/data/blueprints.xml.append:530
+#: src-en/data/blueprints.xml.append:592
 msgid "data/blueprints.xml.append$//augBlueprint[@name=\"FIRE_IMMUNITY\"]/desc"
 msgstr "Systems take 100% less fire damage."
 
-#: src-en/data/blueprints.xml.append:541
+#: src-en/data/blueprints.xml.append:603
 msgid "data/blueprints.xml.append$//augBlueprint[@name=\"RK_SCORCH_SELF\"]/title"
 msgstr "Scorched Earth (T1)"
 
-#: src-en/data/blueprints.xml.append:542
+#: src-en/data/blueprints.xml.append:604
 msgid "data/blueprints.xml.append$//augBlueprint[@name=\"RK_SCORCH_SELF\"]/desc"
 msgstr ""
 "(RK Scorch gear) Your crew take 0.6x fire damage and get 3x extinguishing. While extinguishing, they also heal 2 HP/second, +2 per powered level in O2.\n"
@@ -523,12 +635,12 @@ msgstr ""
 "\t\n"
 "\tCan be upgraded twice at empty beacons, increasing the fire resistance and gaining an effect."
 
-#: src-en/data/blueprints.xml.append:558
+#: src-en/data/blueprints.xml.append:620
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_SCORCH_SELF_2\"]/title"
 msgstr "Blazing Earth (T2)"
 
-#: src-en/data/blueprints.xml.append:559
+#: src-en/data/blueprints.xml.append:621
 msgid "data/blueprints.xml.append$//augBlueprint[@name=\"RK_SCORCH_SELF_2\"]/desc"
 msgstr ""
 "(RK Scorch gear) [Tier 2 Scorched Earth] Your crew take 0.45x fire damage and get 3x extinguishing. While extinguishing, they also heal 2 HP/second, +2 per powered level in O2.\n"
@@ -540,12 +652,12 @@ msgstr ""
 "\t\n"
 "\tCan be upgraded once at empty beacons, increasing the fire resistances and O2 production."
 
-#: src-en/data/blueprints.xml.append:577
+#: src-en/data/blueprints.xml.append:639
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_SCORCH_SELF_3\"]/title"
 msgstr "Erupting Earth (T3)"
 
-#: src-en/data/blueprints.xml.append:578
+#: src-en/data/blueprints.xml.append:640
 msgid "data/blueprints.xml.append$//augBlueprint[@name=\"RK_SCORCH_SELF_3\"]/desc"
 msgstr ""
 "(RK Scorch gear) [Tier 3 Scorched Earth] Your crew take 0.3x fire damage and get 3x extinguishing. While extinguishing, they also heal 2 HP/second, +2 per powered level in O2.\n"
@@ -555,12 +667,12 @@ msgstr ""
 "\t\n"
 "\tCOMBO: Can activate Plasma Teleporter at no extra cost."
 
-#: src-en/data/blueprints.xml.append:593
+#: src-en/data/blueprints.xml.append:655
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_COMBAT_SCORCH_ENEMY\"]/title"
 msgstr "Plasma Teleporter"
 
-#: src-en/data/blueprints.xml.append:594
+#: src-en/data/blueprints.xml.append:656
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_COMBAT_SCORCH_ENEMY\"]/desc"
 msgstr ""
@@ -574,12 +686,12 @@ msgstr ""
 "\tCOMBO: Charged Belts / Martyr Vests make all crew fire sources.\n"
 "\tCOMBO: any Scorched Earth lets you pick effect strength, without needing a fire source."
 
-#: src-en/data/blueprints.xml.append:609
+#: src-en/data/blueprints.xml.append:671
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_ENEMIES_CAN_BURN\"]/title"
 msgstr "Flammabilizer-Immune"
 
-#: src-en/data/blueprints.xml.append:610
+#: src-en/data/blueprints.xml.append:672
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_ENEMIES_CAN_BURN\"]/desc"
 msgstr ""
@@ -590,12 +702,12 @@ msgstr ""
 "\n"
 "\tBoth toggle modes make enemies move 15% slower in fire (up to 60% with 3 power in O2) [Does not stack]."
 
-#: src-en/data/blueprints.xml.append:621
+#: src-en/data/blueprints.xml.append:683
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_ENEMIES_BURN_MORE\"]/title"
 msgstr "Flammabilizer-Damage"
 
-#: src-en/data/blueprints.xml.append:622
+#: src-en/data/blueprints.xml.append:684
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_ENEMIES_BURN_MORE\"]/desc"
 msgstr ""
@@ -606,12 +718,12 @@ msgstr ""
 "\n"
 "\tBoth toggle modes make enemies move 15% slower in fire (up to 60% with 3 power in O2) [Does not stack]."
 
-#: src-en/data/blueprints.xml.append:634
+#: src-en/data/blueprints.xml.append:696
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_COMBAT_OXYGENIZER\"]/title"
 msgstr "Oxygenizer"
 
-#: src-en/data/blueprints.xml.append:635
+#: src-en/data/blueprints.xml.append:697
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_COMBAT_OXYGENIZER\"]/desc"
 msgstr ""
@@ -620,12 +732,12 @@ msgstr ""
 "\tPuts both ships in an atmosphere, making breaches and open vents fill oxygen instead of depleting it. [Uses 2}]\n"
 "\tCan also be done at empty beacons. [Uses 1}]"
 
-#: src-en/data/blueprints.xml.append:645
+#: src-en/data/blueprints.xml.append:707
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_SCORCH_PREIGNITER\"]/title"
 msgstr "Scorch Pre-Igniter"
 
-#: src-en/data/blueprints.xml.append:646
+#: src-en/data/blueprints.xml.append:708
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_SCORCH_PREIGNITER\"]/desc"
 msgstr ""
@@ -635,12 +747,12 @@ msgstr ""
 "\t\t\n"
 "\t\tCOMBO: Increases \"Weapons On Fire\" augment's max extra bonus to 20%"
 
-#: src-en/data/blueprints.xml.append:657
+#: src-en/data/blueprints.xml.append:719
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_WEAPONS_ON_FIRE\"]/title"
 msgstr "Weapons On Fire"
 
-#: src-en/data/blueprints.xml.append:658
+#: src-en/data/blueprints.xml.append:720
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_WEAPONS_ON_FIRE\"]/desc"
 msgstr ""
@@ -651,21 +763,21 @@ msgstr ""
 "\n"
 "\t\tCOMBO: Scorch Preigniter increases the maximum extra bonus to 20%"
 
-#: src-en/data/blueprints.xml.append:670
+#: src-en/data/blueprints.xml.append:732
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_WEAPONS_ON_FIRE_TEMP\"]/title"
 msgstr "Weapons On Fire"
 
-#: src-en/data/blueprints.xml.append:671
+#: src-en/data/blueprints.xml.append:733
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_WEAPONS_ON_FIRE_TEMP\"]/desc"
 msgstr "YOU SHOULD NEVER SEE THIS 1% weapon fire rate."
 
-#: src-en/data/blueprints.xml.append:689
+#: src-en/data/blueprints.xml.append:751
 msgid "data/blueprints.xml.append$//augBlueprint[@name=\"RK_BPS_SURVEYOR\"]/title"
 msgstr "RK Surveyor"
 
-#: src-en/data/blueprints.xml.append:690
+#: src-en/data/blueprints.xml.append:752
 msgid "data/blueprints.xml.append$//augBlueprint[@name=\"RK_BPS_SURVEYOR\"]/desc"
 msgstr ""
 "(RK BPS gear) The ingenuity of RadiKals from all subfactions lets you deep-search most empty beacons, at a non-negligible cost.\n"
@@ -673,12 +785,12 @@ msgstr ""
 "\t\tYou can choose to retrieve/steal the random weapon or augment found, [style[color:ff3377]]accelerating the fleet 1 turn[[/style]].\n"
 "\t\tOr just leave it there without affecting the fleet, getting back some of the cost."
 
-#: src-en/data/blueprints.xml.append:701
+#: src-en/data/blueprints.xml.append:763
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_BPS_SHIELD_OVER_MATTER\"]/title"
 msgstr "Shield Over Matter"
 
-#: src-en/data/blueprints.xml.append:702
+#: src-en/data/blueprints.xml.append:764
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_BPS_SHIELD_OVER_MATTER\"]/desc"
 msgstr ""
@@ -686,12 +798,12 @@ msgstr ""
 "\t\t\n"
 "\t\tWhenever you take hull damage, it has a 50% chance to restore 1 layer of Energy Shields but then [style[color:ff3377]]the room that was hit also catches fire (on top of any fire chance from the weapon that did the damage)[[/style]]."
 
-#: src-en/data/blueprints.xml.append:730
+#: src-en/data/blueprints.xml.append:792
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_COMBAT_ACE_CONSOLE\"]/title"
 msgstr "Hacker Ace's Console"
 
-#: src-en/data/blueprints.xml.append:731
+#: src-en/data/blueprints.xml.append:793
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_COMBAT_ACE_CONSOLE\"]/desc"
 msgstr ""
@@ -703,12 +815,12 @@ msgstr ""
 "\t\n"
 "\t\tYou looted this from a MFK Hacker Ace."
 
-#: src-en/data/blueprints.xml.append:755
+#: src-en/data/blueprints.xml.append:817
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_A_STANDARD_SUITE\"]/title"
 msgstr "Anti-RK Standard Issue"
 
-#: src-en/data/blueprints.xml.append:756
+#: src-en/data/blueprints.xml.append:818
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_A_STANDARD_SUITE\"]/desc"
 msgstr ""
@@ -720,78 +832,78 @@ msgstr ""
 "\t\t[style[color:ff3377]]FTL charge speed reduced by 90%.\n"
 "\t\tCannot surrender, negotiate, or disobey.[[/style]]"
 
-#: src-en/data/blueprints.xml.append:770
+#: src-en/data/blueprints.xml.append:832
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RKS_POLICE_WARRANT\"]/title"
 msgstr "Z. Police Warrant"
 
-#: src-en/data/blueprints.xml.append:771
+#: src-en/data/blueprints.xml.append:833
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RKS_POLICE_WARRANT\"]/desc"
 msgstr ""
 "The Zoltan Police foothold in the RadiKal Sector gave you this authorization to shake down suspicious passerbys for their RK gear. You could also sell it.\n"
 "\t[Provides blue options in some beacons of the RadiKal Sector.]"
 
-#: src-en/data/blueprints.xml.append:788
+#: src-en/data/blueprints.xml.append:850
 msgid "data/blueprints.xml.append$//augBlueprint[@name=\"SHIP_RK\"]/title"
 msgstr "RadiKal Cruiser"
 
-#: src-en/data/blueprints.xml.append:789
+#: src-en/data/blueprints.xml.append:851
 msgid "data/blueprints.xml.append$//augBlueprint[@name=\"SHIP_RK\"]/desc"
 msgstr "YOU SHOULD NEVER SEE THIS"
 
-#: src-en/data/blueprints.xml.append:797
+#: src-en/data/blueprints.xml.append:859
 msgid "data/blueprints.xml.append$//augBlueprint[@name=\"IS_RK_BAM_GEAR\"]/title"
 msgstr "Bam Cruiser and gear"
 
-#: src-en/data/blueprints.xml.append:798
+#: src-en/data/blueprints.xml.append:860
 msgid "data/blueprints.xml.append$//augBlueprint[@name=\"IS_RK_BAM_GEAR\"]/desc"
 msgstr "YOU SHOULD NEVER SEE THIS"
 
-#: src-en/data/blueprints.xml.append:805
+#: src-en/data/blueprints.xml.append:867
 msgid "data/blueprints.xml.append$//augBlueprint[@name=\"IS_RK_PUNK_GEAR\"]/title"
 msgstr "Punk Cruiser and gear"
 
-#: src-en/data/blueprints.xml.append:806
+#: src-en/data/blueprints.xml.append:868
 msgid "data/blueprints.xml.append$//augBlueprint[@name=\"IS_RK_PUNK_GEAR\"]/desc"
 msgstr "YOU SHOULD NEVER SEE THIS"
 
-#: src-en/data/blueprints.xml.append:813
+#: src-en/data/blueprints.xml.append:875
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"IS_RK_SCORCH_GEAR\"]/title"
 msgstr "Scorch Cruiser and gear"
 
-#: src-en/data/blueprints.xml.append:814
+#: src-en/data/blueprints.xml.append:876
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"IS_RK_SCORCH_GEAR\"]/desc"
 msgstr "YOU SHOULD NEVER SEE THIS"
 
-#: src-en/data/blueprints.xml.append:821
+#: src-en/data/blueprints.xml.append:883
 msgid "data/blueprints.xml.append$//augBlueprint[@name=\"IS_RK_BPS_GEAR\"]/title"
 msgstr "BPS Cruiser and gear"
 
-#: src-en/data/blueprints.xml.append:822
+#: src-en/data/blueprints.xml.append:884
 msgid "data/blueprints.xml.append$//augBlueprint[@name=\"IS_RK_BPS_GEAR\"]/desc"
 msgstr "YOU SHOULD NEVER SEE THIS"
 
-#: src-en/data/blueprints.xml.append:909
+#: src-en/data/blueprints.xml.append:971
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"INTERNAL_RK_CALIBRATOR\"]/title"
 msgstr "Calibrator"
 
-#: src-en/data/blueprints.xml.append:910
+#: src-en/data/blueprints.xml.append:972
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"INTERNAL_RK_CALIBRATOR\"]/desc"
 msgstr ""
 "(RK Bam gear) Your weapons have +10% accuracy and 4% increased fire rate. "
 "Can be installed twice."
 
-#: src-en/data/blueprints.xml.append:917
+#: src-en/data/blueprints.xml.append:979
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_RK_CHOKING_IS_FINE\"]/title"
 msgstr "[X] Choking F.I.N.E."
 
-#: src-en/data/blueprints.xml.append:918
+#: src-en/data/blueprints.xml.append:980
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_RK_CHOKING_IS_FINE\"]/desc"
 msgstr ""
@@ -803,12 +915,12 @@ msgstr ""
 "\t[X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu.\n"
 "\tDoes not stack with itself, but stacks with the internal version..."
 
-#: src-en/data/blueprints.xml.append:930
+#: src-en/data/blueprints.xml.append:992
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"INTERNAL_RK_CHOKING_IS_FINE\"]/title"
 msgstr "Choking F.I.N.E."
 
-#: src-en/data/blueprints.xml.append:931
+#: src-en/data/blueprints.xml.append:993
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"INTERNAL_RK_CHOKING_IS_FINE\"]/desc"
 msgstr ""
@@ -817,24 +929,37 @@ msgstr ""
 "\t\tYour crew take 0.75x suffocation damage.\n"
 "\t\tWhile suffocating, they move, sabotage, repair and fight 1.4x better. Does not affect suffocation immune crew."
 
-#: src-en/data/blueprints.xml.append:941
+#: src-en/data/blueprints.xml.append:1004
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"INTERNAL_RK_BEAM_BALANCER\"]/title"
+msgstr "Beam Destabilizer"
+
+#: src-en/data/blueprints.xml.append:1005
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"INTERNAL_RK_BEAM_BALANCER\"]/desc"
+msgstr ""
+"Enemy beam and pinpoint weapons (and artilleries) charge 2.5 seconds slower "
+"for each Shield Piercing they have, and 1.5 second slower for each Hull "
+"Damage they can do (up to +10 seconds)."
+
+#: src-en/data/blueprints.xml.append:1012
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"INTERNAL_DJMOD_DEMICLONER\"]/title"
 msgstr "Demicloners"
 
-#: src-en/data/blueprints.xml.append:942
+#: src-en/data/blueprints.xml.append:1013
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"INTERNAL_DJMOD_DEMICLONER\"]/desc"
 msgstr ""
 "(RK Punk gear) These backpack-clonebay prototypes are infused with dark energies. They try to resurrect your crew if they die (not in events) when you don't have a real Clonebay.\n"
 "\t\tAt best, crew resurrect as their own lesser version (Soldier = default Human, etc.) If no lesser version exists, they become Morphs. When Morphs die, nothing happens."
 
-#: src-en/data/blueprints.xml.append:950
+#: src-en/data/blueprints.xml.append:1021
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_DJMOD_DEMICLONER\"]/title"
 msgstr "[X] Demicloners"
 
-#: src-en/data/blueprints.xml.append:951
+#: src-en/data/blueprints.xml.append:1022
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_DJMOD_DEMICLONER\"]/desc"
 msgstr ""
@@ -844,142 +969,169 @@ msgstr ""
 "\t[X] - As an external system upgrade, this augment will provide its normal effect but take up an augment slot. Can be converted for free to the internal version under the internal upgrade menu.\n"
 "\tDoes not stack with itself, but stacks with the internal version..."
 
-#: src-en/data/blueprints.xml.append:963
+#: src-en/data/blueprints.xml.append:1034
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"INTERNAL_DJMOD_MC_PARALYZER\"]/title"
 msgstr "Mind Cooler"
 
-#: src-en/data/blueprints.xml.append:964
+#: src-en/data/blueprints.xml.append:1035
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"INTERNAL_DJMOD_MC_PARALYZER\"]/desc"
 msgstr ""
 "When under the effects of Mind Control, your crew cannot fight, sabotage, "
 "use abilities, or teleport away. Works on both ships."
 
-#: src-en/data/blueprints.xml.append:972
+#: src-en/data/blueprints.xml.append:1043
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"INTERNAL_RK_EVASION_FROM_FIRE\"]/title"
+msgstr "Beforeburner"
+
+#: src-en/data/blueprints.xml.append:1044
+msgid ""
+"data/blueprints.xml.append$//augBlueprint[@name=\"INTERNAL_RK_EVASION_FROM_FIRE\"]/desc"
+msgstr "While your Engines room is on fire, your ship has +10% evasion."
+
+#: src-en/data/blueprints.xml.append:1051
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"INTERNAL_RK_IN_FIRE_CREWBOOSTS\"]/title"
 msgstr "Hellion Wraps"
 
-#: src-en/data/blueprints.xml.append:973
+#: src-en/data/blueprints.xml.append:1052
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"INTERNAL_RK_IN_FIRE_CREWBOOSTS\"]/desc"
 msgstr ""
 "In fire, your crew have 1.75x movement and sabotage speed, and deal 1.75x "
 "combat and door damage, on both ships."
 
-#: src-en/data/blueprints.xml.append:981
+#: src-en/data/blueprints.xml.append:1060
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"INTERNAL_DJMOD_MC_IMMUNE_FROM_FIRE\"]/title"
 msgstr "Mind Heater"
 
-#: src-en/data/blueprints.xml.append:982
+#: src-en/data/blueprints.xml.append:1061
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"INTERNAL_DJMOD_MC_IMMUNE_FROM_FIRE\"]/desc"
 msgstr ""
 "In fire, your crew are immune to Mind Control and cured from it, stunned 50%"
 " shorter, and reveal adjacent rooms. Works on both ships."
 
-#: src-en/data/blueprints.xml.append:1035
+#: src-en/data/blueprints.xml.append:1114
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"JUDGE_BOON_RK_BAM_CREW\"]/title"
 msgstr "Boon of the RK Bam"
 
-#: src-en/data/blueprints.xml.append:1036
+#: src-en/data/blueprints.xml.append:1115
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"JUDGE_BOON_RK_BAM_CREW\"]/desc"
 msgstr "RadiKals gain 29 more health and 1.1x combat damage."
 
-#: src-en/data/blueprints.xml.append:1042
+#: src-en/data/blueprints.xml.append:1121
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"JUDGE_BOON_RK_PUNK_CREW\"]/title"
 msgstr "Boon of the RK Punk"
 
-#: src-en/data/blueprints.xml.append:1043
+#: src-en/data/blueprints.xml.append:1122
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"JUDGE_BOON_RK_PUNK_CREW\"]/desc"
 msgstr "RadiKals heal and are cloned 40% faster."
 
-#: src-en/data/blueprints.xml.append:1049
+#: src-en/data/blueprints.xml.append:1128
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"JUDGE_BOON_RK_SCORCH_CREW\"]/title"
 msgstr "Boon of the RK Scorch"
 
-#: src-en/data/blueprints.xml.append:1050
+#: src-en/data/blueprints.xml.append:1129
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"JUDGE_BOON_RK_SCORCH_CREW\"]/desc"
 msgstr "In fire, RadiKals gain 1.3x movement speed and combat damage."
 
-#: src-en/data/blueprints.xml.append:1109
+#: src-en/data/blueprints.xml.append:1188
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"JUDGE_BOON_RK_BAM_EQUIPMENT\"]/title"
 msgstr "Blessing of RadiKal Toughness"
 
-#: src-en/data/blueprints.xml.append:1110
+#: src-en/data/blueprints.xml.append:1189
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"JUDGE_BOON_RK_BAM_EQUIPMENT\"]/desc"
 msgstr "+8% chance to resist hull, system and ion damage from enemy weapons."
 
-#: src-en/data/blueprints.xml.append:1117
+#: src-en/data/blueprints.xml.append:1196
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"JUDGE_BOON_RK_PUNK_EQUIPMENT\"]/title"
 msgstr "Blessing of RadiKal Cunning"
 
-#: src-en/data/blueprints.xml.append:1118
+#: src-en/data/blueprints.xml.append:1197
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"JUDGE_BOON_RK_PUNK_EQUIPMENT\"]/desc"
 msgstr "Your systems are repaired at x1.3 speed."
 
-#: src-en/data/blueprints.xml.append:1124
+#: src-en/data/blueprints.xml.append:1203
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"JUDGE_BOON_RK_SCORCH_EQUIPMENT\"]/title"
 msgstr "Blessing of RadiKal Fever"
 
-#: src-en/data/blueprints.xml.append:1125
+#: src-en/data/blueprints.xml.append:1204
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"JUDGE_BOON_RK_SCORCH_EQUIPMENT\"]/desc"
 msgstr "+8% weapon charge speed and evasion."
 
-#: src-en/data/blueprints.xml.append:1131
+#: src-en/data/blueprints.xml.append:1210
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"JUDGE_BOON_RK_BPS_EQUIPMENT\"]/title"
 msgstr "Blessing of RadiKal Projects"
 
-#: src-en/data/blueprints.xml.append:1132
+#: src-en/data/blueprints.xml.append:1211
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"JUDGE_BOON_RK_BPS_EQUIPMENT\"]/desc"
 msgstr ""
 "+4% chance to resist hull, system and ion damage from enemy weapons, your "
 "systems are repaired at 1.15x speed, +4% weapon charge speed and evasion."
 
-#: src-en/data/blueprints.xml.append:1234
+#: src-en/data/blueprints.xml.append:1313
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"DJMOD_BAM_FISSUREBEAM\"]/title"
 msgstr "'Bada' Fissure Beam"
 
-#: src-en/data/blueprints.xml.append:1235
+#: src-en/data/blueprints.xml.append:1314
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"DJMOD_BAM_FISSUREBEAM\"]/short"
 msgstr "'Bada' Beam"
 
-#: src-en/data/blueprints.xml.append:1236
+#: src-en/data/blueprints.xml.append:1315
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"DJMOD_BAM_FISSUREBEAM\"]/desc"
 msgstr ""
 "(RK Bam gear) Can hit 3-5 tiles, hard enough to destroy systems or ships.\n"
 "\t\tFissure Beams deal damage per tile rather than per room."
 
-#: src-en/data/blueprints.xml.append:1291
+#: src-en/data/blueprints.xml.append:1366
+msgid ""
+"data/blueprints.xml.append$//weaponBlueprint[@name=\"DJMOD_BAM_FISSUREBEAM_ELITE\"]/title"
+msgstr "Elite 'Bada' Fissure Beam"
+
+#: src-en/data/blueprints.xml.append:1367
+msgid ""
+"data/blueprints.xml.append$//weaponBlueprint[@name=\"DJMOD_BAM_FISSUREBEAM_ELITE\"]/short"
+msgstr "'Bada' Beam"
+
+#: src-en/data/blueprints.xml.append:1368
+msgid ""
+"data/blueprints.xml.append$//weaponBlueprint[@name=\"DJMOD_BAM_FISSUREBEAM_ELITE\"]/desc"
+msgstr ""
+"(RK Bam gear) Bada Beam with better damage and erosion.\n"
+"\t\tFissure Beams deal damage per tile rather than per room."
+
+#: src-en/data/blueprints.xml.append:1423
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_HEAVY_POPPER_1\"]/title"
 msgstr "Heavy Popper MK I"
 
-#: src-en/data/blueprints.xml.append:1292
+#: src-en/data/blueprints.xml.append:1424
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_HEAVY_POPPER_1\"]/short"
 msgstr "He. Pop. I"
 
-#: src-en/data/blueprints.xml.append:1293
+#: src-en/data/blueprints.xml.append:1425
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_HEAVY_POPPER_1\"]/desc"
 msgstr ""
@@ -987,17 +1139,17 @@ msgstr ""
 "\t\t[style[color:ff3377]]Each of your systems has 5% chance to take 1 system damage each shot![[/style]]\n"
 "\t\tHeavy Poppers are inaccurate and slow but pop 2 shields and can breach extra."
 
-#: src-en/data/blueprints.xml.append:1349
+#: src-en/data/blueprints.xml.append:1481
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_HEAVY_POPPER_2\"]/title"
 msgstr "Heavy Popper MK II"
 
-#: src-en/data/blueprints.xml.append:1350
+#: src-en/data/blueprints.xml.append:1482
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_HEAVY_POPPER_2\"]/short"
 msgstr "He. Pop. II"
 
-#: src-en/data/blueprints.xml.append:1351
+#: src-en/data/blueprints.xml.append:1483
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_HEAVY_POPPER_2\"]/desc"
 msgstr ""
@@ -1005,17 +1157,17 @@ msgstr ""
 "\t\t[style[color:ff3377]]Each of your systems has 4% chance to take 1 system damage each shot![[/style]]\n"
 "\t\tHeavy Poppers are inaccurate and slow but pop 2 shields and can breach extra."
 
-#: src-en/data/blueprints.xml.append:1449
+#: src-en/data/blueprints.xml.append:1581
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_HEAVY_POPPER_3\"]/title"
 msgstr "Heavy Popper MK III"
 
-#: src-en/data/blueprints.xml.append:1450
+#: src-en/data/blueprints.xml.append:1582
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_HEAVY_POPPER_3\"]/short"
 msgstr "He. Pop. III"
 
-#: src-en/data/blueprints.xml.append:1451
+#: src-en/data/blueprints.xml.append:1583
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_HEAVY_POPPER_3\"]/desc"
 msgstr ""
@@ -1023,32 +1175,32 @@ msgstr ""
 "\t\t[style[color:ff3377]]Each of your systems has 3% chance to take 1 system damage each shot![[/style]]\n"
 "\t\tHeavy Poppers are inaccurate and slow but pop 2 shields and can breach extra."
 
-#: src-en/data/blueprints.xml.append:1507
+#: src-en/data/blueprints.xml.append:1639
 msgid "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_UNLOADER\"]/title"
 msgstr "'Unloader' of Missiles"
 
-#: src-en/data/blueprints.xml.append:1508
+#: src-en/data/blueprints.xml.append:1640
 msgid "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_UNLOADER\"]/short"
 msgstr "Unloader"
 
-#: src-en/data/blueprints.xml.append:1509
+#: src-en/data/blueprints.xml.append:1641
 msgid "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_UNLOADER\"]/desc"
 msgstr ""
 "(RK Bam gear) People ask \"Why all these pre-energized Letos in a "
 "supercooling rotary missile loader?\" and the Bam answer \"We got a great "
 "bulk discount.\""
 
-#: src-en/data/blueprints.xml.append:1555
+#: src-en/data/blueprints.xml.append:1687
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_BOMBLAUNCHER_ANTIBIO_REPAIR\"]/title"
 msgstr "Radiation Repair Bomb"
 
-#: src-en/data/blueprints.xml.append:1556
+#: src-en/data/blueprints.xml.append:1688
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_BOMBLAUNCHER_ANTIBIO_REPAIR\"]/short"
 msgstr "Rad Rep."
 
-#: src-en/data/blueprints.xml.append:1558
+#: src-en/data/blueprints.xml.append:1690
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_BOMBLAUNCHER_ANTIBIO_REPAIR\"]/desc"
 msgstr ""
@@ -1056,17 +1208,17 @@ msgstr ""
 "\t\t\n"
 "\t\tCan target your own ship. Conservative weapons use no power on their own but require the system itself to be powered."
 
-#: src-en/data/blueprints.xml.append:1804
+#: src-en/data/blueprints.xml.append:1936
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_KILLALL_BEAM\"]/title"
 msgstr "'Gravespred' Rad-Beam"
 
-#: src-en/data/blueprints.xml.append:1805
+#: src-en/data/blueprints.xml.append:1937
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_KILLALL_BEAM\"]/short"
 msgstr "Gravespred"
 
-#: src-en/data/blueprints.xml.append:1806
+#: src-en/data/blueprints.xml.append:1938
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_KILLALL_BEAM\"]/desc"
 msgstr ""
@@ -1074,17 +1226,17 @@ msgstr ""
 "\t\tPierces 2 shields +1 per chain. (Max 6 pierce. Ignore the tooltip)\n"
 "\t\t[style[color:ff3377]]WARNING: Deals 15 damage to all crew on your ship per chain![[/style]] (Max 60)"
 
-#: src-en/data/blueprints.xml.append:1854
+#: src-en/data/blueprints.xml.append:1986
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_KILLALL_BEAM_ELITE\"]/title"
 msgstr "Elite 'Gravespred' Rad-Beam"
 
-#: src-en/data/blueprints.xml.append:1855
+#: src-en/data/blueprints.xml.append:1987
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_KILLALL_BEAM_ELITE\"]/short"
 msgstr "Gravespr.+"
 
-#: src-en/data/blueprints.xml.append:1856
+#: src-en/data/blueprints.xml.append:1988
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_KILLALL_BEAM_ELITE\"]/desc"
 msgstr ""
@@ -1092,84 +1244,84 @@ msgstr ""
 "\t\tPierces 2 shields +1 per chain. (Max 8 pierce. Ignore the tooltip)\n"
 "\t\t[style[color:ff3377]]WARNING: Deals 15 damage to all crew on your ship per chain![[/style]] (Max 90)"
 
-#: src-en/data/blueprints.xml.append:1901
+#: src-en/data/blueprints.xml.append:2033
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_MISSLAUNCHER_2_BATTERY\"]/title"
 msgstr "'Battery Artemis' Missiles"
 
-#: src-en/data/blueprints.xml.append:1902
+#: src-en/data/blueprints.xml.append:2034
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_MISSLAUNCHER_2_BATTERY\"]/short"
 msgstr "'B. Artemis.'"
 
-#: src-en/data/blueprints.xml.append:1903
+#: src-en/data/blueprints.xml.append:2035
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_MISSLAUNCHER_2_BATTERY\"]/desc"
 msgstr ""
 "(RK Punk gear) The classic Artemis improved to provide power, at the cost of"
 " some performance."
 
-#: src-en/data/blueprints.xml.append:2105
+#: src-en/data/blueprints.xml.append:2237
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_RAIN_OF_ION\"]/title"
 msgstr "Rain of Ions"
 
-#: src-en/data/blueprints.xml.append:2106
+#: src-en/data/blueprints.xml.append:2238
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_RAIN_OF_ION\"]/short"
 msgstr "Rain Ions"
 
-#: src-en/data/blueprints.xml.append:2108
+#: src-en/data/blueprints.xml.append:2240
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_RAIN_OF_ION\"]/desc"
 msgstr ""
 "(RK Punk gear) This heavy duty shotgun fires an accelerated phase ion, a heavy ion, a fire ion, a normal ion, a stun ion, and a radion (from fastest to slowest) all at once. Chains cooldown.\n"
 "\t\tMany weapons worth of blue options!"
 
-#: src-en/data/blueprints.xml.append:2184
+#: src-en/data/blueprints.xml.append:2316
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_RAIN_OF_ION_ELITE\"]/title"
 msgstr "Elite 'Rain of Ions'"
 
-#: src-en/data/blueprints.xml.append:2185
+#: src-en/data/blueprints.xml.append:2317
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_RAIN_OF_ION_ELITE\"]/short"
 msgstr "Rain Ions"
 
-#: src-en/data/blueprints.xml.append:2187
+#: src-en/data/blueprints.xml.append:2319
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_RAIN_OF_ION_ELITE\"]/desc"
 msgstr ""
 "(RK Punk gear) Faster 'Rain of Ions', that can chain cooldown twice as much. A reminder of crazier times.\n"
 "\t\tStill many weapons worth of blue options!"
 
-#: src-en/data/blueprints.xml.append:2253
+#: src-en/data/blueprints.xml.append:2385
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_SHOTPHASER\"]/title"
 msgstr "Shotphaser"
 
-#: src-en/data/blueprints.xml.append:2254
+#: src-en/data/blueprints.xml.append:2386
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_SHOTPHASER\"]/short"
 msgstr "Shotphaser"
 
-#: src-en/data/blueprints.xml.append:2256
+#: src-en/data/blueprints.xml.append:2388
 msgid "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_SHOTPHASER\"]/desc"
 msgstr ""
 "(RK Punk gear) This shotgun fires 3 greatly accelerated phase ions in a radius, with decent chance to stun.\n"
 "\t\tPhasers pierce shields, dealing ion damage for the first layer of shields, as well as additional damage to whatever system hit."
 
-#: src-en/data/blueprints.xml.append:2320
+#: src-en/data/blueprints.xml.append:2452
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_BOMBLAUNCHER_OXYBOTTLE\"]/title"
 msgstr "Oxygen-Bomb"
 
-#: src-en/data/blueprints.xml.append:2321
+#: src-en/data/blueprints.xml.append:2453
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_BOMBLAUNCHER_OXYBOTTLE\"]/short"
 msgstr "O2 B."
 
-#: src-en/data/blueprints.xml.append:2323
+#: src-en/data/blueprints.xml.append:2455
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_BOMBLAUNCHER_OXYBOTTLE\"]/desc"
 msgstr ""
@@ -1179,44 +1331,96 @@ msgstr ""
 "\t\t\n"
 "\t\tCan target your own ship. Conservative weapons use no power on their own but require the system itself to be powered."
 
-#: src-en/data/blueprints.xml.append:2354
+#: src-en/data/blueprints.xml.append:2486
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_BOMBLAUNCHER_OXYBOTTLE\"]/spawnCrew/name"
 msgstr "OXY"
 
-#: src-en/data/blueprints.xml.append:2420
+#: src-en/data/blueprints.xml.append:2555
+msgid "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_FIRE_FLAK\"]/title"
+msgstr "'Emberspray'"
+
+#: src-en/data/blueprints.xml.append:2557
+msgid "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_FIRE_FLAK\"]/short"
+msgstr "Emberspray"
+
+#: src-en/data/blueprints.xml.append:2558
+msgid "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_FIRE_FLAK\"]/desc"
+msgstr ""
+"(RK Scorch gear) In addition to a normal projectile, this Flak charges a "
+"slightly slower 100% fire chance projectile that doesn't pop shields, "
+"dealing 15 crew damage. Can charge up to 4 times."
+
+#: src-en/data/blueprints.xml.append:2658
+msgid ""
+"data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_FIRE_FLAK_EMBERS\"]/title"
+msgstr "Ignited Flak Gun"
+
+#: src-en/data/blueprints.xml.append:2659
+msgid ""
+"data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_FIRE_FLAK_EMBERS\"]/short"
+msgstr "Fire Flak"
+
+#: src-en/data/blueprints.xml.append:2661
+msgid ""
+"data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_FIRE_FLAK_EMBERS\"]/desc"
+msgstr "SHOULD NEVER SEE Fires flaming projectile with 100% fire."
+
+#: src-en/data/blueprints.xml.append:2758
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_OXY_FIREFILL_MISSILES\"]/title"
 msgstr "Chimney"
 
-#: src-en/data/blueprints.xml.append:2421
+#: src-en/data/blueprints.xml.append:2759
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_OXY_FIREFILL_MISSILES\"]/short"
 msgstr "Chimney"
 
-#: src-en/data/blueprints.xml.append:2422
+#: src-en/data/blueprints.xml.append:2760
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_OXY_FIREFILL_MISSILES\"]/desc"
 msgstr ""
 "(RK Scorch gear) Over-filled with fire. Also drops a Bottled Oxygen. [style[color:ff3377]]Each shot ignites your Weapons room![[/style]]\n"
 "\t\tThe Scorch have a saying: \"Problems? Just send them up the Chimney!\""
 
-#: src-en/data/blueprints.xml.append:2455
+#: src-en/data/blueprints.xml.append:2793
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_OXY_FIREFILL_MISSILES\"]/spawnCrew/name"
 msgstr "OXY"
 
-#: src-en/data/blueprints.xml.append:2531
+#: src-en/data/blueprints.xml.append:2867
+msgid ""
+"data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_OXY_FIREFILL_MISSILES_ELITE\"]/title"
+msgstr "Elite Chimney"
+
+#: src-en/data/blueprints.xml.append:2868
+msgid ""
+"data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_OXY_FIREFILL_MISSILES_ELITE\"]/short"
+msgstr "Chimney"
+
+#: src-en/data/blueprints.xml.append:2869
+msgid ""
+"data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_OXY_FIREFILL_MISSILES_ELITE\"]/desc"
+msgstr ""
+"(RK Scorch gear) Chimney with slightly more speed and accuracy. "
+"[style[color:ff3377]]Each shot ignites your Weapons room![[/style]]"
+
+#: src-en/data/blueprints.xml.append:2901
+msgid ""
+"data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_OXY_FIREFILL_MISSILES_ELITE\"]/spawnCrew/name"
+msgstr "OXY"
+
+#: src-en/data/blueprints.xml.append:2933
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_FOCUS_FIRE\"]/title"
 msgstr "Hot Poker"
 
-#: src-en/data/blueprints.xml.append:2532
+#: src-en/data/blueprints.xml.append:2934
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_FOCUS_FIRE\"]/short"
 msgstr "'Hot Poker'"
 
-#: src-en/data/blueprints.xml.append:2533
+#: src-en/data/blueprints.xml.append:2935
 msgid "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_FOCUS_FIRE\"]/desc"
 msgstr ""
 "(RK Scorch gear) Who said pinpoints need precision? Not whoever made this Fireblast Particle Pinpoint.\n"
@@ -1224,68 +1428,68 @@ msgstr ""
 "\t\tOn top of system damage, sets the room fully on fire.\n"
 "\t\t[Fireblast: If the room hit was on fire, adjacent rooms (diagonals included) take: 1 system and 15 crew damage, and a fire. Don't hit your boarders!]"
 
-#: src-en/data/blueprints.xml.append:2627
+#: src-en/data/blueprints.xml.append:3029
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"DJMOD_RAIN_OF_FIRE\"]/title"
 msgstr "Rain of Fire"
 
-#: src-en/data/blueprints.xml.append:2628
+#: src-en/data/blueprints.xml.append:3030
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"DJMOD_RAIN_OF_FIRE\"]/short"
 msgstr "Rain Fire"
 
-#: src-en/data/blueprints.xml.append:2629
+#: src-en/data/blueprints.xml.append:3031
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"DJMOD_RAIN_OF_FIRE\"]/desc"
 msgstr ""
 "(RK Scorch gear) This launcher roasts so well, it can keep airless rooms on fire when fully chained.\n"
 "\t\tNo damage but pierces shields and supershields."
 
-#: src-en/data/blueprints.xml.append:2688
+#: src-en/data/blueprints.xml.append:3090
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"DJMOD_RAIN_OF_FIRE_ENEMYFIX\"]/title"
 msgstr "Rain of fire"
 
-#: src-en/data/blueprints.xml.append:2689
+#: src-en/data/blueprints.xml.append:3091
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"DJMOD_RAIN_OF_FIRE_ENEMYFIX\"]/short"
 msgstr "RainFire"
 
-#: src-en/data/blueprints.xml.append:2690
+#: src-en/data/blueprints.xml.append:3092
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"DJMOD_RAIN_OF_FIRE_ENEMYFIX\"]/desc"
 msgstr ""
 "YOU SHOULD NEVER SEE THIS. Shots limited to 3 and cooldown reduced to avoid "
 "game freeze when: (shots > player ship rooms) due to the way AI targets."
 
-#: src-en/data/blueprints.xml.append:2741
+#: src-en/data/blueprints.xml.append:3143
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_BPS_FOCUS_STATUS\"]/title"
 msgstr "'BPS Letter'"
 
-#: src-en/data/blueprints.xml.append:2742
+#: src-en/data/blueprints.xml.append:3144
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_BPS_FOCUS_STATUS\"]/short"
 msgstr "'BPS Lett.'"
 
-#: src-en/data/blueprints.xml.append:2743
+#: src-en/data/blueprints.xml.append:3145
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_BPS_FOCUS_STATUS\"]/desc"
 msgstr ""
 "(RK BPS gear) A weaker but more annoying Dirk, from a joint RadiKal team: "
 "lights fires, breaches, stuns, and hacks all at once."
 
-#: src-en/data/blueprints.xml.append:2812
+#: src-en/data/blueprints.xml.append:3214
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"DJMOD_LASER_BPS\"]/title"
 msgstr "'BPS Messenger'"
 
-#: src-en/data/blueprints.xml.append:2813
+#: src-en/data/blueprints.xml.append:3215
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"DJMOD_LASER_BPS\"]/short"
 msgstr "'BPS Mess.'"
 
-#: src-en/data/blueprints.xml.append:2814
+#: src-en/data/blueprints.xml.append:3216
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"DJMOD_LASER_BPS\"]/desc"
 msgstr ""
@@ -1293,32 +1497,32 @@ msgstr ""
 " stun by hullbust, the Punk added ion and crew damage, and the Scorch made "
 "it light fires and chain but not breach."
 
-#: src-en/data/blueprints.xml.append:2875
+#: src-en/data/blueprints.xml.append:3277
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"DJMOD_LASER_BPS_ELITE\"]/title"
 msgstr "Elite 'BPS Messenger'"
 
-#: src-en/data/blueprints.xml.append:2876
+#: src-en/data/blueprints.xml.append:3278
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"DJMOD_LASER_BPS_ELITE\"]/short"
 msgstr "'BPS Mess.'+"
 
-#: src-en/data/blueprints.xml.append:2877
+#: src-en/data/blueprints.xml.append:3279
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"DJMOD_LASER_BPS_ELITE\"]/desc"
 msgstr ""
 "(RK BPS gear) Faster, and stunning Messenger. They don't make'em like this "
 "anymore."
 
-#: src-en/data/blueprints.xml.append:2942
+#: src-en/data/blueprints.xml.append:3344
 msgid "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_A_LASER_1\"]/title"
 msgstr "\"Decency\" Anti-RK Laser"
 
-#: src-en/data/blueprints.xml.append:2943
+#: src-en/data/blueprints.xml.append:3345
 msgid "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_A_LASER_1\"]/short"
 msgstr "\"Decency\""
 
-#: src-en/data/blueprints.xml.append:2944
+#: src-en/data/blueprints.xml.append:3346
 msgid "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_A_LASER_1\"]/desc"
 msgstr ""
 "(Anti-RK gear) Chains cooldown a lot but slowly, and deals +1 damage for each RK weapon on the target.\n"
@@ -1326,17 +1530,17 @@ msgstr ""
 "\t\t\n"
 "\t\tConservative weapons use no power on their own but require the system itself to be powered."
 
-#: src-en/data/blueprints.xml.append:3034
+#: src-en/data/blueprints.xml.append:3436
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_A_MISSLAUNCHER\"]/title"
 msgstr "'Measure' Anti-RK Missiles"
 
-#: src-en/data/blueprints.xml.append:3035
+#: src-en/data/blueprints.xml.append:3437
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_A_MISSLAUNCHER\"]/short"
 msgstr "'Measure'"
 
-#: src-en/data/blueprints.xml.append:3036
+#: src-en/data/blueprints.xml.append:3438
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_A_MISSLAUNCHER\"]/desc"
 msgstr ""
@@ -1345,147 +1549,147 @@ msgstr ""
 "\n"
 "\t\tThis specialized Launcher converts useless resources into missiles. However, it can only fire a limited number of times each fight."
 
-#: src-en/data/blueprints.xml.append:3137
+#: src-en/data/blueprints.xml.append:3539
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_ARTILLERY_FLAK_QUICK\"]/title"
 msgstr "Flak Artillery"
 
-#: src-en/data/blueprints.xml.append:3138
+#: src-en/data/blueprints.xml.append:3540
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_ARTILLERY_FLAK_QUICK\"]/short"
 msgstr "Artillery"
 
-#: src-en/data/blueprints.xml.append:3139
+#: src-en/data/blueprints.xml.append:3541
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_ARTILLERY_FLAK_QUICK\"]/desc"
 msgstr ""
 "Artillery: Fires 4 flak projectiles that do 1 damage each, in a radius of 50.\n"
 "\tBase Cooldown: 20"
 
-#: src-en/data/blueprints.xml.append:3185
+#: src-en/data/blueprints.xml.append:3587
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"DJMOD_ARTILLERY_LASER_PARTICLE\"]/title"
 msgstr "Particle Artillery"
 
-#: src-en/data/blueprints.xml.append:3186
+#: src-en/data/blueprints.xml.append:3588
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"DJMOD_ARTILLERY_LASER_PARTICLE\"]/short"
 msgstr "Artillery"
 
-#: src-en/data/blueprints.xml.append:3187
+#: src-en/data/blueprints.xml.append:3589
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"DJMOD_ARTILLERY_LASER_PARTICLE\"]/desc"
 msgstr ""
 "Artillery: Fires 6 particle lasers that do 2 system and 15 crew damage each, pierce 1 shield and never miss.\n"
 "\tBase Cooldown: 25"
 
-#: src-en/data/blueprints.xml.append:3189
+#: src-en/data/blueprints.xml.append:3591
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"DJMOD_ARTILLERY_LASER_PARTICLE\"]/tooltip"
 msgstr ""
 "Artillery: [Cooldown: 25s] Fires 6 particle lasers that do 2 system and 15 "
 "crew damage each, pierce 1 shield and never miss."
 
-#: src-en/data/blueprints.xml.append:3228
+#: src-en/data/blueprints.xml.append:3630
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"DJMOD_ARTILLERY_MISSILE_FIRE\"]/title"
 msgstr "Fire Missile Artillery"
 
-#: src-en/data/blueprints.xml.append:3229
+#: src-en/data/blueprints.xml.append:3631
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"DJMOD_ARTILLERY_MISSILE_FIRE\"]/short"
 msgstr "Artillery"
 
-#: src-en/data/blueprints.xml.append:3230
+#: src-en/data/blueprints.xml.append:3632
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"DJMOD_ARTILLERY_MISSILE_FIRE\"]/desc"
 msgstr ""
 "Artillery: Fires 3 missiles that do 1 hull damage each, always start a fire and never miss.\n"
 "\tBase Cooldown: 28"
 
-#: src-en/data/blueprints.xml.append:3232
+#: src-en/data/blueprints.xml.append:3634
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"DJMOD_ARTILLERY_MISSILE_FIRE\"]/tooltip"
 msgstr ""
 "Artillery: [Cooldown: 28s] Fires 3 missiles that do 1 hull damage each, "
 "always start a fire and never miss."
 
-#: src-en/data/blueprints.xml.append:3315
+#: src-en/data/blueprints.xml.append:3717
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_DRONE_SHOTPHASER\"]/title"
 msgstr "Shotphaser"
 
-#: src-en/data/blueprints.xml.append:3441
+#: src-en/data/blueprints.xml.append:3843
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_DRONE_BOMBLAUNCHER_OXYBOTTLE\"]/title"
 msgstr "Oxygen-Bomb"
 
-#: src-en/data/blueprints.xml.append:3456
+#: src-en/data/blueprints.xml.append:3858
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_DRONE_BOMBLAUNCHER_OXYBOTTLE\"]/spawnCrew/name"
 msgstr "OXY"
 
-#: src-en/data/blueprints.xml.append:3526
+#: src-en/data/blueprints.xml.append:3928
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_WEAPONLIKE_SURGEBOMB\"]/title"
 msgstr "BOMBSURGE"
 
-#: src-en/data/blueprints.xml.append:3527
+#: src-en/data/blueprints.xml.append:3929
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_WEAPONLIKE_SURGEBOMB\"]/short"
 msgstr "BOMBSURGE"
 
-#: src-en/data/blueprints.xml.append:3528
+#: src-en/data/blueprints.xml.append:3930
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_WEAPONLIKE_SURGEBOMB\"]/desc"
 msgstr ""
 "SHOULD NEVER SEE. For surge-powered crew ability. Based on ANCIENT_BOMB."
 
-#: src-en/data/blueprints.xml.append:3574
+#: src-en/data/blueprints.xml.append:3976
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_DJMOD_RAMMER\"]/class"
 msgstr "RadiKal Bam Cruiser"
 
-#: src-en/data/blueprints.xml.append:3575
+#: src-en/data/blueprints.xml.append:3977
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_DJMOD_RAMMER\"]/name"
 msgstr "Rammer"
 
-#: src-en/data/blueprints.xml.append:3576
+#: src-en/data/blueprints.xml.append:3978
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_DJMOD_RAMMER\"]/desc"
 msgstr ""
 "The flagship of the RadiKal Bam has limited space for weapons, but is equipped to safely* smash into enemy ships, then eat them!\r\n"
 "\t*(Citation needed)"
 
-#: src-en/data/blueprints.xml.append:3653
+#: src-en/data/blueprints.xml.append:4055
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_DJMOD_RAMMER_2\"]/class"
 msgstr "RadiKal Bam Cruiser"
 
-#: src-en/data/blueprints.xml.append:3654
+#: src-en/data/blueprints.xml.append:4056
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_DJMOD_RAMMER_2\"]/name"
 msgstr "RAMBADAM"
 
-#: src-en/data/blueprints.xml.append:3655
+#: src-en/data/blueprints.xml.append:4057
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_DJMOD_RAMMER_2\"]/desc"
 msgstr ""
 "This RadiKal Bam flagship sacrifices various defenses for quick, blind, "
 "hardly sustainable destruction. Max weapons power: 10."
 
-#: src-en/data/blueprints.xml.append:3734
+#: src-en/data/blueprints.xml.append:4139
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_DJMOD_PUNKER\"]/class"
 msgstr "RadiKal Punk Cruiser"
 
-#: src-en/data/blueprints.xml.append:3735
+#: src-en/data/blueprints.xml.append:4140
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_DJMOD_PUNKER\"]/name"
 msgstr "Punker"
 
-#: src-en/data/blueprints.xml.append:3736
+#: src-en/data/blueprints.xml.append:4141
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_DJMOD_PUNKER\"]/desc"
 msgstr ""
@@ -1493,17 +1697,17 @@ msgstr ""
 " Use its enlarged reactor with cheaper upgrades for hacking and particle "
 "artillery, before internal difficulties get you scrapped."
 
-#: src-en/data/blueprints.xml.append:3810
+#: src-en/data/blueprints.xml.append:4215
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_DJMOD_PUNKER_2\"]/class"
 msgstr "RadiKal Punk Cruiser"
 
-#: src-en/data/blueprints.xml.append:3811
+#: src-en/data/blueprints.xml.append:4216
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_DJMOD_PUNKER_2\"]/name"
 msgstr "NuH4RM0NY"
 
-#: src-en/data/blueprints.xml.append:3812
+#: src-en/data/blueprints.xml.append:4217
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_DJMOD_PUNKER_2\"]/desc"
 msgstr ""
@@ -1511,34 +1715,53 @@ msgstr ""
 "\"Peak design that it's sad you bio-stains can't appreciate!!\". Keep away "
 "from the actual Engi Harmony. Delete after victory."
 
-#: src-en/data/blueprints.xml.append:3886
+#: src-en/data/blueprints.xml.append:4292
+msgid ""
+"data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_DJMOD_PUNKER_3\"]/class"
+msgstr "RadiKal Punk Cruiser"
+
+#: src-en/data/blueprints.xml.append:4293
+msgid ""
+"data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_DJMOD_PUNKER_3\"]/name"
+msgstr "Techno Bulwark"
+
+#: src-en/data/blueprints.xml.append:4294
+msgid ""
+"data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_DJMOD_PUNKER_3\"]/desc"
+msgstr ""
+"Max drones power: 10. This ship's previous captains were all killed or "
+"locked up for armed robbery, burglary, grand theft ship, kidnapping and "
+"ransom, illegal manufacturing, or unauthorized gambling. All for drone "
+"parts. Be better."
+
+#: src-en/data/blueprints.xml.append:4378
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_RK_SCORCHER\"]/class"
 msgstr "RadiKal Scorch Cruiser"
 
-#: src-en/data/blueprints.xml.append:3887
+#: src-en/data/blueprints.xml.append:4379
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_RK_SCORCHER\"]/name"
 msgstr "Scorcher"
 
-#: src-en/data/blueprints.xml.append:3889
+#: src-en/data/blueprints.xml.append:4381
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_RK_SCORCHER\"]/desc"
 msgstr ""
 "The flagship of the RadiKal Scorch has clear structural vulnerablities, but "
 "makes up for that through deadly use of their tech if you commit to it."
 
-#: src-en/data/blueprints.xml.append:3961
+#: src-en/data/blueprints.xml.append:4453
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_RK_SCORCHER_2\"]/class"
 msgstr "RadiKal Scorch Cruiser"
 
-#: src-en/data/blueprints.xml.append:3962
+#: src-en/data/blueprints.xml.append:4454
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_RK_SCORCHER_2\"]/name"
 msgstr "Chokanburn"
 
-#: src-en/data/blueprints.xml.append:3964
+#: src-en/data/blueprints.xml.append:4456
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_RK_SCORCHER_2\"]/desc"
 msgstr ""
@@ -1546,17 +1769,17 @@ msgstr ""
 "others for their great invasion. Hopefully enemy boarders die before "
 "breaking anything."
 
-#: src-en/data/blueprints.xml.append:4037
+#: src-en/data/blueprints.xml.append:4531
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_RK_SCORCHER_3\"]/class"
 msgstr "RadiKal Scorch Cruiser"
 
-#: src-en/data/blueprints.xml.append:4038
+#: src-en/data/blueprints.xml.append:4532
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_RK_SCORCHER_3\"]/name"
 msgstr "Air Phoenix"
 
-#: src-en/data/blueprints.xml.append:4040
+#: src-en/data/blueprints.xml.append:4534
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_RK_SCORCHER_3\"]/desc"
 msgstr ""
@@ -1564,63 +1787,88 @@ msgstr ""
 " needs to jump or fall apart real quick. And don't you think that bird is a "
 "bit MFK-like?\" Their body was never found. Max Weapons power: 10."
 
-#: src-en/data/blueprints.xml.append:4111
+#: src-en/data/blueprints.xml.append:4607
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_DJMOD_SCORCH\"]/class"
 msgstr "RadiKal Scorch Cruiser"
 
-#: src-en/data/blueprints.xml.append:4112
+#: src-en/data/blueprints.xml.append:4608
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_DJMOD_SCORCH\"]/name"
 msgstr "Scorcher Prototype"
 
-#: src-en/data/blueprints.xml.append:4114
+#: src-en/data/blueprints.xml.append:4610
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_DJMOD_SCORCH\"]/desc"
 msgstr ""
 "This prototype RadiKal Scorch flagship was made obsolete by a newer version."
 
-#: src-en/data/blueprints.xml.append:4187
+#: src-en/data/blueprints.xml.append:4685
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_RK_LEAD_TITANS_USER\"]/class"
 msgstr "RK Bam Titan Dropship"
 
-#: src-en/data/blueprints.xml.append:4188
+#: src-en/data/blueprints.xml.append:4686
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_RK_LEAD_TITANS_USER\"]/name"
 msgstr "Nebula Jumpscare"
 
-#: src-en/data/blueprints.xml.append:4189
+#: src-en/data/blueprints.xml.append:4687
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_RK_LEAD_TITANS_USER\"]/desc"
 msgstr ""
 "When RadiKals find competitor or police fortifications, Titans come down to "
 "strong-arm the opposition. Make it work for a good cause for once."
 
-#: src-en/data/blueprints.xml.append:4190
+#: src-en/data/blueprints.xml.append:4688
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_RK_LEAD_TITANS_USER\"]/unlock"
 msgstr "Crewkill a dangerous enemy in the RadiKal Sector."
 
-#: src-en/data/blueprints.xml.append:4264
+#: src-en/data/blueprints.xml.append:4762
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_RK_GRAVESPRED_USER\"]/class"
 msgstr "RK Punk Depopulator"
 
-#: src-en/data/blueprints.xml.append:4265
+#: src-en/data/blueprints.xml.append:4763
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_RK_GRAVESPRED_USER\"]/name"
 msgstr "Tabula Rasa"
 
-#: src-en/data/blueprints.xml.append:4266
+#: src-en/data/blueprints.xml.append:4764
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_RK_GRAVESPRED_USER\"]/desc"
 msgstr ""
 "Small. Kills people. Does not feel. Sent when RadiKals need to sever ties "
 "with former allies. Unfortunately, it cannot accomodate the usual systems."
 
-#: src-en/data/blueprints.xml.append:4267
+#: src-en/data/blueprints.xml.append:4765
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_RK_GRAVESPRED_USER\"]/unlock"
 msgstr ""
 "Destroy a dangerous enemy in the RadiKal Sector, then choose correctly."
+
+#: src-en/data/blueprints.xml.append:4831
+msgid ""
+"data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_RK_CREWSER_DEFROMORIUS\"]/class"
+msgstr "Defromorius' Crewser"
+
+#: src-en/data/blueprints.xml.append:4832
+msgid ""
+"data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_RK_CREWSER_DEFROMORIUS\"]/name"
+msgstr "Multideth"
+
+#: src-en/data/blueprints.xml.append:4833
+msgid ""
+"data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_RK_CREWSER_DEFROMORIUS\"]/desc"
+msgstr ""
+"To destroy the Harmony, Defromorius commissioned this alternate RK Punk "
+"flagship for its reactor and artillery support. Has far too many ways to "
+"kill and deal damage for its own good, but \"--Pain: builds character--\"."
+
+#: src-en/data/blueprints.xml.append:4834
+msgid ""
+"data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_RK_CREWSER_DEFROMORIUS\"]/unlock"
+msgstr ""
+"Consult the advice of a certain tormented amalgam about a certain artifact "
+"to unlock this ship."

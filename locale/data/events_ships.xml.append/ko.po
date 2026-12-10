@@ -1,16 +1,9 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-10 18:00+0000\n"
-"Last-Translator: TrpleA <wndhkswnqls2@naver.com>\n"
-"Language-Team: Korean <https://weblate.hyperq.be/projects/radikal-sector/"
-"dataevents_shipsxmlappend/ko/>\n"
-"Language: ko\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.12.1\n"
 
 #: src-en/data/events_ships.xml.append:28
 msgid ""
@@ -26,156 +19,316 @@ msgstr "계속..."
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS\"]/destroyed/text"
 msgstr ""
-"함선이 파괴되었습니다. 다른 수문장들이 엄숙하게 고개를 끄덕입니다. "
-"\"당신에게 우리 좌표를 전해준 자가 탁월한 선택을 했고, 이곳에 온 당신 역시 "
-"탁월한 선택을 했소. 이제 떠나도 좋소! 무상 수리 서비스도 받으시오.\""
+"함선이 파괴되었습니다. 다른 수문장들이 엄숙하게 고개를 끄덕입니다. \"당신에게 우리 좌표를 전해준 자가 탁월한 선택을 했고, 이곳에 온"
+" 당신 역시 탁월한 선택을 했소. 이제 떠나도 좋소! 무상 수리 서비스도 받으시오.\""
 
 #: src-en/data/events_ships.xml.append:43
 msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS\"]/destroyed/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/text"
+msgstr ""
+
+#: src-en/data/events_ships.xml.append:45
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS\"]/destroyed/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/event/text"
+msgstr ""
+"업그레이드 키트를 추출하여 회수합니다.\n"
+"\t\t\t\t\t회수한 키트를 즉시 장비에 적용합니다..."
+
+#: src-en/data/events_ships.xml.append:51
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS\"]/destroyed/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/event/choice/text"
+msgstr "계속..."
+
+#: src-en/data/events_ships.xml.append:53
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS\"]/destroyed/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/event/choice/event/text"
+msgstr "장비가 엘리트 등급으로 업그레이드되었습니다!"
+
+#: src-en/data/events_ships.xml.append:57
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS\"]/destroyed/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/event/choice/event/choice/text"
+msgstr "계속..."
+
+#: src-en/data/events_ships.xml.append:66
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS\"]/destroyed/choice[2]/text"
+msgstr "계속..."
+
+#: src-en/data/events_ships.xml.append:68
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS\"]/destroyed/choice[2]/event/text"
+msgstr "폭발하지 않고 남아있는 무기도 있습니다!"
+
+#: src-en/data/events_ships.xml.append:72
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS\"]/destroyed/choice[2]/event/choice/text"
+msgstr "계속..."
+
+#: src-en/data/events_ships.xml.append:79
+msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS\"]/deadCrew/text"
 msgstr ""
-"시험을 통과했으므로 다른 수문장들이 구역 밖으로 나가는 것을 허용하며, 함선을 "
-"온전하게 보존해낸 보상으로 무작위 선원 한 명을 무상으로 고용할 수 있다고 "
-"귀띔 해줍니다!"
+"시험을 통과했으므로 다른 수문장들이 구역 밖으로 나가는 것을 허용하며, 함선을 온전하게 보존해낸 보상으로 무작위 선원 한 명을 무상으로 "
+"고용할 수 있다고 귀띔 해줍니다!"
 
-#: src-en/data/events_ships.xml.append:63
+#: src-en/data/events_ships.xml.append:86
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS\"]/deadCrew/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/text"
+msgstr ""
+
+#: src-en/data/events_ships.xml.append:88
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS\"]/deadCrew/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/event/text"
+msgstr ""
+"업그레이드 키트를 추출하여 회수합니다.\n"
+"\t\t\t\t\t회수한 키트를 즉시 장비에 적용합니다..."
+
+#: src-en/data/events_ships.xml.append:94
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS\"]/deadCrew/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/event/choice/text"
+msgstr "계속..."
+
+#: src-en/data/events_ships.xml.append:96
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS\"]/deadCrew/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/event/choice/event/text"
+msgstr "장비가 엘리트 등급으로 업그레이드되었습니다!"
+
+#: src-en/data/events_ships.xml.append:100
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS\"]/deadCrew/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/event/choice/event/choice/text"
+msgstr "계속..."
+
+#: src-en/data/events_ships.xml.append:109
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS\"]/deadCrew/choice[2]/text"
+msgstr "계속..."
+
+#: src-en/data/events_ships.xml.append:111
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS\"]/deadCrew/choice[2]/event/text"
+msgstr "폭발하지 않고 남아있는 무기도 있습니다!"
+
+#: src-en/data/events_ships.xml.append:115
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS\"]/deadCrew/choice[2]/event/choice/text"
+msgstr "계속..."
+
+#: src-en/data/events_ships.xml.append:135
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/surrender/text"
 msgstr "갑자기 적이 에너지 방어막을 완전히 회복합니다! 아마 일회성 현상일 것입니다."
 
-#: src-en/data/events_ships.xml.append:67
+#: src-en/data/events_ships.xml.append:139
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/surrender/choice/text"
 msgstr "계속..."
 
-#: src-en/data/events_ships.xml.append:72
+#: src-en/data/events_ships.xml.append:144
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/destroyed/text"
 msgstr ""
-"함선이 파괴되었습니다. 다른 수문장들이 엄숙하게 고개를 끄덕입니다. "
-"\"당신에게 우리 좌표를 전해준 자가 탁월한 선택을 했고, 이곳에 온 당신 역시 "
-"탁월한 선택을 했소. 이제 떠나도 좋소! 무상 수리 서비스도 받으시오.\""
+"함선이 파괴되었습니다. 다른 수문장들이 엄숙하게 고개를 끄덕입니다. \"당신에게 우리 좌표를 전해준 자가 탁월한 선택을 했고, 이곳에 온"
+" 당신 역시 탁월한 선택을 했소. 이제 떠나도 좋소! 무상 수리 서비스도 받으시오.\""
 
-#: src-en/data/events_ships.xml.append:78
+#: src-en/data/events_ships.xml.append:150
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/destroyed/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/text"
+msgstr ""
+
+#: src-en/data/events_ships.xml.append:152
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/destroyed/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/event/text"
+msgstr ""
+"업그레이드 키트를 추출하여 회수합니다.\n"
+"\t\t\t\t\t회수한 키트를 즉시 장비에 적용합니다..."
+
+#: src-en/data/events_ships.xml.append:158
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/destroyed/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/event/choice/text"
+msgstr "계속..."
+
+#: src-en/data/events_ships.xml.append:160
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/destroyed/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/event/choice/event/text"
+msgstr "장비가 엘리트 등급으로 업그레이드되었습니다!"
+
+#: src-en/data/events_ships.xml.append:164
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/destroyed/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/event/choice/event/choice/text"
+msgstr "계속..."
+
+#: src-en/data/events_ships.xml.append:173
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/destroyed/choice[2]/text"
+msgstr "계속..."
+
+#: src-en/data/events_ships.xml.append:175
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/destroyed/choice[2]/event/text"
+msgstr "폭발하지 않고 남아있는 무기도 있습니다!"
+
+#: src-en/data/events_ships.xml.append:179
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/destroyed/choice[2]/event/choice/text"
+msgstr "계속..."
+
+#: src-en/data/events_ships.xml.append:186
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/deadCrew/text"
 msgstr ""
-"시험을 통과했으므로 다른 수문장들이 구역 밖으로 나가는 것을 허용하며, 함선을 "
-"온전하게 보존해낸 보상으로 무작위 선원 한 명을 무상으로 고용할 수 있다고 "
-"귀띔 해줍니다!"
+"시험을 통과했으므로 다른 수문장들이 구역 밖으로 나가는 것을 허용하며, 함선을 온전하게 보존해낸 보상으로 무작위 선원 한 명을 무상으로 "
+"고용할 수 있다고 귀띔 해줍니다!"
 
-#: src-en/data/events_ships.xml.append:99
+#: src-en/data/events_ships.xml.append:193
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/deadCrew/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/text"
+msgstr ""
+
+#: src-en/data/events_ships.xml.append:195
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/deadCrew/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/event/text"
+msgstr ""
+"업그레이드 키트를 추출하여 회수합니다.\n"
+"\t\t\t\t\t회수한 키트를 즉시 장비에 적용합니다..."
+
+#: src-en/data/events_ships.xml.append:201
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/deadCrew/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/event/choice/text"
+msgstr "계속..."
+
+#: src-en/data/events_ships.xml.append:203
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/deadCrew/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/event/choice/event/text"
+msgstr "장비가 엘리트 등급으로 업그레이드되었습니다!"
+
+#: src-en/data/events_ships.xml.append:207
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/deadCrew/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/event/choice/event/choice/text"
+msgstr "계속..."
+
+#: src-en/data/events_ships.xml.append:216
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/deadCrew/choice[2]/text"
+msgstr "계속..."
+
+#: src-en/data/events_ships.xml.append:218
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/deadCrew/choice[2]/event/text"
+msgstr "폭발하지 않고 남아있는 무기도 있습니다!"
+
+#: src-en/data/events_ships.xml.append:222
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/deadCrew/choice[2]/event/choice/text"
+msgstr "계속..."
+
+#: src-en/data/events_ships.xml.append:243
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_PUNK_EXIT_BOSS\"]/destroyed/text"
 msgstr ""
-"함선이 파괴되었습니다. 다른 수문장들이 엄숙하게 고개를 끄덕입니다. "
-"\"당신에게 우리 좌표를 전해준 자가 탁월한 선택을 했고, 이곳에 온 당신 역시 "
-"탁월한 선택을 했소. 이제 떠나도 좋소! 무상 수리 서비스도 받으시오.\""
+"함선이 파괴되었습니다. 다른 수문장들이 엄숙하게 고개를 끄덕입니다. \"당신에게 우리 좌표를 전해준 자가 탁월한 선택을 했고, 이곳에 온"
+" 당신 역시 탁월한 선택을 했소. 이제 떠나도 좋소! 무상 수리 서비스도 받으시오.\""
 
-#: src-en/data/events_ships.xml.append:105
+#: src-en/data/events_ships.xml.append:249
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_PUNK_EXIT_BOSS\"]/destroyed/choice[@req=\"RK_RAIN_OF_ION\"]/text"
 msgstr "(이온의 비) 장비가 자체 업그레이드 키트를 감지합니다."
 
-#: src-en/data/events_ships.xml.append:107
+#: src-en/data/events_ships.xml.append:251
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_PUNK_EXIT_BOSS\"]/destroyed/choice[@req=\"RK_RAIN_OF_ION\"]/event/text"
 msgstr ""
 "업그레이드 키트를 추출하여 회수합니다.\n"
 "\t\t\t\t\t회수한 키트를 즉시 장비에 적용합니다..."
 
-#: src-en/data/events_ships.xml.append:113
+#: src-en/data/events_ships.xml.append:257
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_PUNK_EXIT_BOSS\"]/destroyed/choice[@req=\"RK_RAIN_OF_ION\"]/event/choice/text"
 msgstr "계속..."
 
-#: src-en/data/events_ships.xml.append:115
+#: src-en/data/events_ships.xml.append:259
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_PUNK_EXIT_BOSS\"]/destroyed/choice[@req=\"RK_RAIN_OF_ION\"]/event/choice/event/text"
 msgstr "장비가 엘리트 등급으로 업그레이드되었습니다!"
 
-#: src-en/data/events_ships.xml.append:119
+#: src-en/data/events_ships.xml.append:263
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_PUNK_EXIT_BOSS\"]/destroyed/choice[@req=\"RK_RAIN_OF_ION\"]/event/choice/event/choice/text"
 msgstr "계속..."
 
-#: src-en/data/events_ships.xml.append:128
+#: src-en/data/events_ships.xml.append:272
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_PUNK_EXIT_BOSS\"]/destroyed/choice[2]/text"
 msgstr "계속..."
 
-#: src-en/data/events_ships.xml.append:130
+#: src-en/data/events_ships.xml.append:274
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_PUNK_EXIT_BOSS\"]/destroyed/choice[2]/event/text"
 msgstr "폭발하지 않고 남아있는 무기도 있습니다!"
 
-#: src-en/data/events_ships.xml.append:134
+#: src-en/data/events_ships.xml.append:278
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_PUNK_EXIT_BOSS\"]/destroyed/choice[2]/event/choice/text"
 msgstr "계속..."
 
-#: src-en/data/events_ships.xml.append:142
+#: src-en/data/events_ships.xml.append:286
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_PUNK_EXIT_BOSS\"]/deadCrew/text"
 msgstr ""
-"시험을 통과했으므로 다른 수문장들이 구역 밖으로 나가는 것을 허용하며, 함선을 "
-"온전하게 보존해낸 보상으로 무작위 선원 한 명을 무상으로 고용할 수 있다고 "
-"귀띔 해줍니다!"
+"시험을 통과했으므로 다른 수문장들이 구역 밖으로 나가는 것을 허용하며, 함선을 온전하게 보존해낸 보상으로 무작위 선원 한 명을 무상으로 "
+"고용할 수 있다고 귀띔 해줍니다!"
 
-#: src-en/data/events_ships.xml.append:149
+#: src-en/data/events_ships.xml.append:293
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_PUNK_EXIT_BOSS\"]/deadCrew/choice[@req=\"RK_RAIN_OF_ION\"]/text"
 msgstr "(이온의 비) 장비가 자체 업그레이드 키트를 감지합니다."
 
-#: src-en/data/events_ships.xml.append:151
+#: src-en/data/events_ships.xml.append:295
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_PUNK_EXIT_BOSS\"]/deadCrew/choice[@req=\"RK_RAIN_OF_ION\"]/event/text"
 msgstr ""
 "업그레이드 키트를 추출하여 회수합니다.\n"
 "\t\t\t\t\t회수한 키트를 즉시 장비에 적용합니다..."
 
-#: src-en/data/events_ships.xml.append:157
+#: src-en/data/events_ships.xml.append:301
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_PUNK_EXIT_BOSS\"]/deadCrew/choice[@req=\"RK_RAIN_OF_ION\"]/event/choice/text"
 msgstr "계속..."
 
-#: src-en/data/events_ships.xml.append:159
+#: src-en/data/events_ships.xml.append:303
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_PUNK_EXIT_BOSS\"]/deadCrew/choice[@req=\"RK_RAIN_OF_ION\"]/event/choice/event/text"
 msgstr "장비가 엘리트 등급으로 업그레이드되었습니다!"
 
-#: src-en/data/events_ships.xml.append:163
+#: src-en/data/events_ships.xml.append:307
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_PUNK_EXIT_BOSS\"]/deadCrew/choice[@req=\"RK_RAIN_OF_ION\"]/event/choice/event/choice/text"
 msgstr "계속..."
 
-#: src-en/data/events_ships.xml.append:172
+#: src-en/data/events_ships.xml.append:316
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_PUNK_EXIT_BOSS\"]/deadCrew/choice[2]/text"
 msgstr "계속..."
 
-#: src-en/data/events_ships.xml.append:174
+#: src-en/data/events_ships.xml.append:318
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_PUNK_EXIT_BOSS\"]/deadCrew/choice[2]/event/text"
 msgstr "폭발하지 않고 남아있는 무기도 있습니다!"
 
-#: src-en/data/events_ships.xml.append:178
+#: src-en/data/events_ships.xml.append:322
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_PUNK_EXIT_BOSS\"]/deadCrew/choice[2]/event/choice/text"
 msgstr "계속..."
 
-#: src-en/data/events_ships.xml.append:195
+#: src-en/data/events_ships.xml.append:340
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_SCORCH_EXIT_BOSS\"]/destroyed/text"
 msgstr ""
-"함선이 파괴되었습니다. 다른 수문장들이 엄숙하게 고개를 끄덕입니다. "
-"\"당신에게 우리 좌표를 전해준 자가 탁월한 선택을 했고, 이곳에 온 당신 역시 "
-"탁월한 선택을 했소. 이제 떠나도 좋소! 무상 수리 서비스도 받으시오.\""
+"함선이 파괴되었습니다. 다른 수문장들이 엄숙하게 고개를 끄덕입니다. \"당신에게 우리 좌표를 전해준 자가 탁월한 선택을 했고, 이곳에 온"
+" 당신 역시 탁월한 선택을 했소. 이제 떠나도 좋소! 무상 수리 서비스도 받으시오.\""
 
-#: src-en/data/events_ships.xml.append:201
+#: src-en/data/events_ships.xml.append:346
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_SCORCH_EXIT_BOSS\"]/deadCrew/text"
 msgstr ""
-"시험을 통과했으므로 다른 수문장들이 섹터 밖으로 나가는 것을 허용하며, 함선을 "
-"온전하게 보존해낸 보상으로 잔해에서 특별한 순양함 청사진을 회수할 수 있다고 "
-"귀띔 해줍니다!"
+"시험을 통과했으므로 다른 수문장들이 섹터 밖으로 나가는 것을 허용하며, 함선을 온전하게 보존해낸 보상으로 잔해에서 특별한 순양함 청사진을"
+" 회수할 수 있다고 귀띔 해줍니다!"

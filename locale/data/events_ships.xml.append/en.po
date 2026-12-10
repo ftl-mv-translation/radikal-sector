@@ -27,25 +27,109 @@ msgstr ""
 
 #: src-en/data/events_ships.xml.append:43
 msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS\"]/destroyed/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/text"
+msgstr "(Bada beam) Your RK gear is detecting its own upgrade kit."
+
+#: src-en/data/events_ships.xml.append:45
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS\"]/destroyed/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/event/text"
+msgstr ""
+"You extract the upgrade kit and get away.\n"
+"\t\t\t\t\tYou immediately apply it to your gear..."
+
+#: src-en/data/events_ships.xml.append:51
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS\"]/destroyed/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/event/choice/text"
+msgstr "Continue..."
+
+#: src-en/data/events_ships.xml.append:53
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS\"]/destroyed/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/event/choice/event/text"
+msgstr "Your gear is now elite!"
+
+#: src-en/data/events_ships.xml.append:57
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS\"]/destroyed/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/event/choice/event/choice/text"
+msgstr "Continue..."
+
+#: src-en/data/events_ships.xml.append:66
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS\"]/destroyed/choice[2]/text"
+msgstr "Continue..."
+
+#: src-en/data/events_ships.xml.append:68
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS\"]/destroyed/choice[2]/event/text"
+msgstr "There's also a weapon that didn't blow up!"
+
+#: src-en/data/events_ships.xml.append:72
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS\"]/destroyed/choice[2]/event/choice/text"
+msgstr "Continue..."
+
+#: src-en/data/events_ships.xml.append:79
+msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS\"]/deadCrew/text"
 msgstr ""
 "Now that you've passed the test, the other gatekeepers allow you out of the "
 "sector, and hint that since you even managed to leave the ship in one piece,"
 " you get a free random deckhand!"
 
-#: src-en/data/events_ships.xml.append:63
+#: src-en/data/events_ships.xml.append:86
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS\"]/deadCrew/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/text"
+msgstr "(Bada beam) Your RK gear is detecting its own upgrade kit."
+
+#: src-en/data/events_ships.xml.append:88
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS\"]/deadCrew/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/event/text"
+msgstr ""
+"You extract the upgrade kit and get away.\n"
+"\t\t\t\t\tYou immediately apply it to your gear..."
+
+#: src-en/data/events_ships.xml.append:94
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS\"]/deadCrew/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/event/choice/text"
+msgstr "Continue..."
+
+#: src-en/data/events_ships.xml.append:96
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS\"]/deadCrew/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/event/choice/event/text"
+msgstr "Your gear is now elite!"
+
+#: src-en/data/events_ships.xml.append:100
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS\"]/deadCrew/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/event/choice/event/choice/text"
+msgstr "Continue..."
+
+#: src-en/data/events_ships.xml.append:109
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS\"]/deadCrew/choice[2]/text"
+msgstr "Continue..."
+
+#: src-en/data/events_ships.xml.append:111
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS\"]/deadCrew/choice[2]/event/text"
+msgstr "There's also a weapon that didn't blow up!"
+
+#: src-en/data/events_ships.xml.append:115
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS\"]/deadCrew/choice[2]/event/choice/text"
+msgstr "Continue..."
+
+#: src-en/data/events_ships.xml.append:135
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/surrender/text"
 msgstr ""
 "All of a sudden, the enemy fully restores their Supershields! This is "
 "probably a one-off."
 
-#: src-en/data/events_ships.xml.append:67
+#: src-en/data/events_ships.xml.append:139
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/surrender/choice/text"
 msgstr "Continue..."
 
-#: src-en/data/events_ships.xml.append:72
+#: src-en/data/events_ships.xml.append:144
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/destroyed/text"
 msgstr ""
@@ -53,7 +137,49 @@ msgstr ""
 "passed our coordinates along to you made a good choice, and so did you "
 "coming here. You are free to go! Have some free repairs too.\""
 
-#: src-en/data/events_ships.xml.append:78
+#: src-en/data/events_ships.xml.append:150
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/destroyed/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/text"
+msgstr "(Bada beam) Your RK gear is detecting its own upgrade kit."
+
+#: src-en/data/events_ships.xml.append:152
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/destroyed/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/event/text"
+msgstr ""
+"You extract the upgrade kit and get away.\n"
+"\t\t\t\t\tYou immediately apply it to your gear..."
+
+#: src-en/data/events_ships.xml.append:158
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/destroyed/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/event/choice/text"
+msgstr "Continue..."
+
+#: src-en/data/events_ships.xml.append:160
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/destroyed/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/event/choice/event/text"
+msgstr "Your gear is now elite!"
+
+#: src-en/data/events_ships.xml.append:164
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/destroyed/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/event/choice/event/choice/text"
+msgstr "Continue..."
+
+#: src-en/data/events_ships.xml.append:173
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/destroyed/choice[2]/text"
+msgstr "Continue..."
+
+#: src-en/data/events_ships.xml.append:175
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/destroyed/choice[2]/event/text"
+msgstr "There's also a weapon that didn't blow up!"
+
+#: src-en/data/events_ships.xml.append:179
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/destroyed/choice[2]/event/choice/text"
+msgstr "Continue..."
+
+#: src-en/data/events_ships.xml.append:186
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/deadCrew/text"
 msgstr ""
@@ -61,7 +187,49 @@ msgstr ""
 "sector, and hint that since you even managed to leave the ship in one piece,"
 " you get a free random deckhand!"
 
-#: src-en/data/events_ships.xml.append:99
+#: src-en/data/events_ships.xml.append:193
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/deadCrew/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/text"
+msgstr "(Bada beam) Your RK gear is detecting its own upgrade kit."
+
+#: src-en/data/events_ships.xml.append:195
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/deadCrew/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/event/text"
+msgstr ""
+"You extract the upgrade kit and get away.\n"
+"\t\t\t\t\tYou immediately apply it to your gear..."
+
+#: src-en/data/events_ships.xml.append:201
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/deadCrew/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/event/choice/text"
+msgstr "Continue..."
+
+#: src-en/data/events_ships.xml.append:203
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/deadCrew/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/event/choice/event/text"
+msgstr "Your gear is now elite!"
+
+#: src-en/data/events_ships.xml.append:207
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/deadCrew/choice[@req=\"DJMOD_BAM_FISSUREBEAM\"]/event/choice/event/choice/text"
+msgstr "Continue..."
+
+#: src-en/data/events_ships.xml.append:216
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/deadCrew/choice[2]/text"
+msgstr "Continue..."
+
+#: src-en/data/events_ships.xml.append:218
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/deadCrew/choice[2]/event/text"
+msgstr "There's also a weapon that didn't blow up!"
+
+#: src-en/data/events_ships.xml.append:222
+msgid ""
+"data/events_ships.xml.append$//ship[@name=\"SHIP_RK_BAM_EXIT_BOSS_CHALLENGE\"]/deadCrew/choice[2]/event/choice/text"
+msgstr "Continue..."
+
+#: src-en/data/events_ships.xml.append:243
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_PUNK_EXIT_BOSS\"]/destroyed/text"
 msgstr ""
@@ -69,49 +237,49 @@ msgstr ""
 "passed our coordinates along to you made a good choice, and so did you "
 "coming here. You are free to go! Have some free repairs too.\""
 
-#: src-en/data/events_ships.xml.append:105
+#: src-en/data/events_ships.xml.append:249
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_PUNK_EXIT_BOSS\"]/destroyed/choice[@req=\"RK_RAIN_OF_ION\"]/text"
 msgstr "(Rain of Ions) Your RK gear is detecting its own upgrade kit."
 
-#: src-en/data/events_ships.xml.append:107
+#: src-en/data/events_ships.xml.append:251
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_PUNK_EXIT_BOSS\"]/destroyed/choice[@req=\"RK_RAIN_OF_ION\"]/event/text"
 msgstr ""
 "You extract the upgrade kit and get away.\n"
 "\t\t\t\t\tYou immediately apply it to your gear..."
 
-#: src-en/data/events_ships.xml.append:113
+#: src-en/data/events_ships.xml.append:257
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_PUNK_EXIT_BOSS\"]/destroyed/choice[@req=\"RK_RAIN_OF_ION\"]/event/choice/text"
 msgstr "Continue..."
 
-#: src-en/data/events_ships.xml.append:115
+#: src-en/data/events_ships.xml.append:259
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_PUNK_EXIT_BOSS\"]/destroyed/choice[@req=\"RK_RAIN_OF_ION\"]/event/choice/event/text"
 msgstr "Your gear is now elite!"
 
-#: src-en/data/events_ships.xml.append:119
+#: src-en/data/events_ships.xml.append:263
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_PUNK_EXIT_BOSS\"]/destroyed/choice[@req=\"RK_RAIN_OF_ION\"]/event/choice/event/choice/text"
 msgstr "Continue..."
 
-#: src-en/data/events_ships.xml.append:128
+#: src-en/data/events_ships.xml.append:272
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_PUNK_EXIT_BOSS\"]/destroyed/choice[2]/text"
 msgstr "Continue..."
 
-#: src-en/data/events_ships.xml.append:130
+#: src-en/data/events_ships.xml.append:274
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_PUNK_EXIT_BOSS\"]/destroyed/choice[2]/event/text"
 msgstr "There's also a weapon that didn't blow up!"
 
-#: src-en/data/events_ships.xml.append:134
+#: src-en/data/events_ships.xml.append:278
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_PUNK_EXIT_BOSS\"]/destroyed/choice[2]/event/choice/text"
 msgstr "Continue..."
 
-#: src-en/data/events_ships.xml.append:142
+#: src-en/data/events_ships.xml.append:286
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_PUNK_EXIT_BOSS\"]/deadCrew/text"
 msgstr ""
@@ -119,49 +287,49 @@ msgstr ""
 "sector, and hint that since you even managed to leave the ship in one piece,"
 " you get a free random deckhand!"
 
-#: src-en/data/events_ships.xml.append:149
+#: src-en/data/events_ships.xml.append:293
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_PUNK_EXIT_BOSS\"]/deadCrew/choice[@req=\"RK_RAIN_OF_ION\"]/text"
 msgstr "(Rain of Ions) Your RK gear is detecting its own upgrade kit."
 
-#: src-en/data/events_ships.xml.append:151
+#: src-en/data/events_ships.xml.append:295
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_PUNK_EXIT_BOSS\"]/deadCrew/choice[@req=\"RK_RAIN_OF_ION\"]/event/text"
 msgstr ""
 "You extract the upgrade kit and get away.\n"
 "\t\t\t\t\tYou immediately apply it to your gear..."
 
-#: src-en/data/events_ships.xml.append:157
+#: src-en/data/events_ships.xml.append:301
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_PUNK_EXIT_BOSS\"]/deadCrew/choice[@req=\"RK_RAIN_OF_ION\"]/event/choice/text"
 msgstr "Continue..."
 
-#: src-en/data/events_ships.xml.append:159
+#: src-en/data/events_ships.xml.append:303
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_PUNK_EXIT_BOSS\"]/deadCrew/choice[@req=\"RK_RAIN_OF_ION\"]/event/choice/event/text"
 msgstr "Your gear is now elite!"
 
-#: src-en/data/events_ships.xml.append:163
+#: src-en/data/events_ships.xml.append:307
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_PUNK_EXIT_BOSS\"]/deadCrew/choice[@req=\"RK_RAIN_OF_ION\"]/event/choice/event/choice/text"
 msgstr "Continue..."
 
-#: src-en/data/events_ships.xml.append:172
+#: src-en/data/events_ships.xml.append:316
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_PUNK_EXIT_BOSS\"]/deadCrew/choice[2]/text"
 msgstr "Continue..."
 
-#: src-en/data/events_ships.xml.append:174
+#: src-en/data/events_ships.xml.append:318
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_PUNK_EXIT_BOSS\"]/deadCrew/choice[2]/event/text"
 msgstr "There's also a weapon that didn't blow up!"
 
-#: src-en/data/events_ships.xml.append:178
+#: src-en/data/events_ships.xml.append:322
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_PUNK_EXIT_BOSS\"]/deadCrew/choice[2]/event/choice/text"
 msgstr "Continue..."
 
-#: src-en/data/events_ships.xml.append:195
+#: src-en/data/events_ships.xml.append:340
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_SCORCH_EXIT_BOSS\"]/destroyed/text"
 msgstr ""
@@ -169,7 +337,7 @@ msgstr ""
 "passed our coordinates along to you made a good choice, and so did you "
 "coming here. You are free to go! Have some free repairs too.\""
 
-#: src-en/data/events_ships.xml.append:201
+#: src-en/data/events_ships.xml.append:346
 msgid ""
 "data/events_ships.xml.append$//ship[@name=\"SHIP_RK_SCORCH_EXIT_BOSS\"]/deadCrew/text"
 msgstr ""
