@@ -4,6 +4,13 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-12-10 18:41+0000\n"
+"Last-Translator: 土豆老年人 <2685455659@qq.com>\n"
+"Language-Team: Chinese (Simplified Han script) <https://weblate.hyperq.be/"
+"projects/radikal-sector/dataevents_special_storagexmlappend/zh_Hans/>\n"
+"Language: zh_Hans\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: src-en/data/events_special_storage.xml.append:396
 msgid ""
@@ -93,7 +100,9 @@ msgstr "（易燃器）设置增强部件的状态。[当前模式：伤害]"
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/mod:findName[13]/mod-"
 "append:choice/text"
-msgstr "（A.E.R.A. 重整旗鼓）消耗 1{ 立即进行修复。[style[color:ff3377]][摧毁该增强部件！][[/style]]"
+msgstr ""
+"（A.E.R.A. 重整旗鼓）消耗 1{ 立即进行修复。[style[color:ff3377]][摧毁该增强部"
+"件！][[/style]]"
 
 #: src-en/data/events_special_storage.xml.append:535
 msgid ""
@@ -893,7 +902,7 @@ msgstr "好险！也许我们还能再来一次？"
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_CREW\"]/choice[@req=\"DJMOD_ANY_RESCUE_ARM\""
 " and @lvl=\"0\"]/text"
-msgstr "你的飞船没有合适的机械臂。"
+msgstr "你的飞船没有机械臂。"
 
 #: src-en/data/events_special_storage.xml.append:1665
 msgid ""
@@ -1121,7 +1130,9 @@ msgstr "不太妙。"
 #: src-en/data/events_special_storage.xml.append:2029
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_BAD_CRITICAL\"]/text"
-msgstr "这种情况发生的几率极低，但我们以满功率时角度不佳地撞上了他们，导致我们的飞船多处受损！"
+msgstr ""
+"这种情况发生的几率极低，但我们以满功率时角度不佳地撞上了他们，导致我们的飞船"
+"多处受损！"
 
 #: src-en/data/events_special_storage.xml.append:2037
 msgid ""
@@ -1814,7 +1825,8 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_RK_COMBAT_SCORCH_ENEMY\"]/text"
 msgstr ""
 "你确定要这么做吗？（需要一个火源）\n"
-"[如果你有生命维持（氧气）舱，则在其内部引发火灾，并在敌舰上引发更多随机火灾（主要是系统舱室）。消耗 {]"
+"[如果你有生命维持（氧气）舱，则在其内部引发火灾，并在敌舰上引发更多随机火灾（"
+"主要是系统舱室）。消耗 {]"
 
 #: src-en/data/events_special_storage.xml.append:4105
 msgid ""
@@ -2483,7 +2495,9 @@ msgstr "是。"
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_OXYGENIZER_ACTIVATE\"]/choice[@req=\"loc_environment_atmosphere\""
 " and @lvl=\"0\"]/event/text"
-msgstr "你发射了闪释超压缩氧气炸弹，将整个区域笼罩在刚好足以呼吸……或维持火焰的大气中！"
+msgstr ""
+"你发射了闪释超压缩氧气炸弹，将整个区域笼罩在刚好足以呼吸……或维持火焰的大气中"
+"！"
 
 #: src-en/data/events_special_storage.xml.append:4887
 msgid ""
@@ -2548,7 +2562,8 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_CHECK_AUTO_SYS_REPAIR\"]/text"
 msgstr ""
 "你确定要这么做吗？\n"
-"[如果船体值降至 9 点或以下，获得完全的系统修复、15 点船体修复，并失去该增强部件。消耗 1 电力。]"
+"[如果船体值降至 9 点或以下，获得完全的系统修复、15 点船体修复，并失去该增强部"
+"件。消耗 1 电力。]"
 
 #: src-en/data/events_special_storage.xml.append:4983
 msgid ""
@@ -2598,7 +2613,9 @@ msgstr "你决定什么都不做，准备战斗。"
 #: src-en/data/events_special_storage.xml.append:5046
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"RK_COMBAT_AUTO_SYS_REPAIR_TRIGGERED_SUCCESS\"]/text"
-msgstr "在你的飞船各处，你突然听到了“A.E.R.A. 重整旗鼓”纳米机器脉冲发出的令人安心的声音，瞬间修复着你的系统！"
+msgstr ""
+"在你的飞船各处，你突然听到了“A.E.R.A. 重整旗鼓”纳米机器脉冲发出的令人安心的声"
+"音，瞬间修复着你的系统！"
 
 #: src-en/data/events_special_storage.xml.append:5052
 msgid ""
@@ -2717,12 +2734,16 @@ msgstr "你决定什么都不做，准备战斗。"
 #: src-en/data/events_special_storage.xml.append:5179
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_HACK_FLEET_TIMER_START\"]/text"
-msgstr "你开始入侵敌人的通讯系统。现在，努力活下去，同时不要对敌人的船体造成太大伤害……"
+msgstr ""
+"你开始入侵敌人的通讯系统。现在，努力活下去，同时不要对敌人的船体造成太大伤害…"
+"…"
 
 #: src-en/data/events_special_storage.xml.append:5185
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_HACK_FLEET_TIMER_START\"]/triggeredEvent/triggeredEventBox/tooltip"
-msgstr "拖延叛军舰队的黑客攻击会在这一时长内成功或失败。若你造成 3 点船体伤害，则此过程取消。"
+msgstr ""
+"拖延叛军舰队的黑客攻击会在这一时长内成功或失败。若你造成 3 点船体伤害，则此过"
+"程取消。"
 
 #: src-en/data/events_special_storage.xml.append:5195
 msgid ""
@@ -2742,12 +2763,16 @@ msgstr "让我们看看它是否奏效了……"
 #: src-en/data/events_special_storage.xml.append:5244
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_HACK_FLEET_TIMER_START_BONUS1\"]/text"
-msgstr "你开始入侵敌人的通讯系统。现在，努力活下去，同时不要对敌人的船体造成太大伤害……"
+msgstr ""
+"你开始入侵敌人的通讯系统。现在，努力活下去，同时不要对敌人的船体造成太大伤害…"
+"…"
 
 #: src-en/data/events_special_storage.xml.append:5250
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_HACK_FLEET_TIMER_START_BONUS1\"]/triggeredEvent/triggeredEventBox/tooltip"
-msgstr "拖延叛军舰队的黑客攻击会在这一时长内成功或失败。若你造成 3 点船体伤害，则此过程取消。"
+msgstr ""
+"拖延叛军舰队的黑客攻击会在这一时长内成功或失败。若你造成 3 点船体伤害，则此过"
+"程取消。"
 
 #: src-en/data/events_special_storage.xml.append:5260
 msgid ""
@@ -2767,12 +2792,16 @@ msgstr "让我们看看它是否奏效了……"
 #: src-en/data/events_special_storage.xml.append:5310
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_HACK_FLEET_TIMER_START_BONUS2\"]/text"
-msgstr "你开始入侵敌人的通讯系统。现在，努力活下去，同时不要对敌人的船体造成太大伤害……"
+msgstr ""
+"你开始入侵敌人的通讯系统。现在，努力活下去，同时不要对敌人的船体造成太大伤害…"
+"…"
 
 #: src-en/data/events_special_storage.xml.append:5316
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_HACK_FLEET_TIMER_START_BONUS2\"]/triggeredEvent/triggeredEventBox/tooltip"
-msgstr "拖延叛军舰队的黑客攻击会在这一时长内成功或失败。若你造成 3 点船体伤害，则此过程取消。"
+msgstr ""
+"拖延叛军舰队的黑客攻击会在这一时长内成功或失败。若你造成 3 点船体伤害，则此过"
+"程取消。"
 
 #: src-en/data/events_special_storage.xml.append:5326
 msgid ""
@@ -2835,7 +2864,8 @@ msgid ""
 msgstr ""
 "这次入侵本该延缓舰队，但却没有……\n"
 "\t\t\n"
-"\t\t有人干扰了这次行动，并给我们发送了奇怪的坐标，附带着一条信息：“菜鸟！！1！”。"
+"\t\t有人干扰了这次行动，并给我们发送了奇怪的坐标，附带着一条信息：“菜鸟！！1"
+"！”。"
 
 #: src-en/data/events_special_storage.xml.append:5446
 msgid ""
@@ -2851,13 +2881,17 @@ msgstr "某个强大到足以阻止强力 RK 谜团机黑客的人，正挑衅�
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_HACK_FLEET_BOSS\"]/text"
 msgstr ""
-"这里有一艘外观非常凶恶的精英叛军舰船。它的船长正盯着你，眼中闪烁着一丝火花。\n"
+"这里有一艘外观非常凶恶的精英叛军舰船。它的船长正盯着你，眼中闪烁着一丝火花"
+"。\n"
 "\n"
-"\t\t“当我听说有人胆敢在舰队的通讯上耍花招时，我就知道我得会会这些蠢货！你们果然在这儿，菜鸟们！\n"
-"\t\t我希望你们不介意我这么叫你们，菜鸟们。告诉你们也无妨，我们都挺佩服这种胆量的，敢惹怒宇宙这边最庞大的军队，那个用舰队阴影覆盖整个星区的军队。\n"
+"\t\t“当我听说有人胆敢在舰队的通讯上耍花招时，我就知道我得会会这些蠢货！你们果"
+"然在这儿，菜鸟们！\n"
+"\t\t我希望你们不介意我这么叫你们，菜鸟们。告诉你们也无妨，我们都挺佩服这种胆"
+"量的，敢惹怒宇宙这边最庞大的军队，那个用舰队阴影覆盖整个星区的军队。\n"
 "\t\t但我和我这儿的朋友们可没因此而心慈手软变成 MFK，想必你也猜得到。\n"
 "\n"
-"\t\t所以，作为友好较量的表示，让我来给你们示范一下该怎么做！就在我们宰了你们之前。”"
+"\t\t所以，作为友好较量的表示，让我来给你们示范一下该怎么做！就在我们宰了你们"
+"之前。”"
 
 #: src-en/data/events_special_storage.xml.append:5490
 msgid ""
@@ -2870,7 +2904,9 @@ msgid ""
 msgstr ""
 "敌方船长脸上恶毒的笑容更深了。“哈哈哈，尝尝这个！”\n"
 "\n"
-"\t\t\t\t你立刻注意到舰船的许多系统出现了故障！他们一定在使用某种战斗增强部件！你可能早就料到一艘黑客舰船不会公平作战，但如果你没料到，现在正是时候考虑在[style[color:ff3377]]更糟[[/style]]的事情发生之前快速逃离。"
+"\t\t\t\t你立刻注意到舰船的许多系统出现了故障！他们一定在使用某种战斗增强部件"
+"！你可能早就料到一艘黑客舰船不会公平作战，但如果你没料到，现在正是时候考虑"
+"在[style[color:ff3377]]更糟[[/style]]的事情发生之前快速逃离。"
 
 #: src-en/data/events_special_storage.xml.append:5507
 msgid ""
@@ -2941,7 +2977,8 @@ msgid ""
 msgstr ""
 "当你完成搜索时，你发现了一套非常奇特的装备！\n"
 "\t\t\t\t\t\n"
-"\t\t\t\t\t分析残骸后，你了解到一个内部装置可以让你从飞船上提取出某样东西，但随后一切都会爆炸。\n"
+"\t\t\t\t\t分析残骸后，你了解到一个内部装置可以让你从飞船上提取出某样东西，但"
+"随后一切都会爆炸。\n"
 "\t\t\t\t\t你选择什么？"
 
 #: src-en/data/events_special_storage.xml.append:5679
@@ -3128,7 +3165,8 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_CHECK_DEFENSE_REMOVER\"]/text"
 msgstr ""
 "你确定要这样做吗？\n"
-"\t[每 3 到 7 秒（随机）削弱敌方引擎、护盾及烧蚀装甲（来自革新系统）。消耗 3 点反应堆能量]"
+"\t[每 3 到 7 秒（随机）削弱敌方引擎、护盾及烧蚀装甲（来自革新系统）。消耗 3 "
+"点反应堆能量]"
 
 #: src-en/data/events_special_storage.xml.append:6142
 msgid ""
@@ -3454,7 +3492,8 @@ msgstr "算了，做点别的。"
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLE_CREW_ARE_BOMBS_OFF\"]/text"
 msgstr ""
-"你确定要开启此增强部件吗？警告：无法关闭，但可在空信标处拆解自身，或正常出售。\n"
+"你确定要开启此增强部件吗？警告：无法关闭，但可在空信标处拆解自身，或正常出售"
+"。\n"
 "当前模式：已禁用（关）"
 
 #: src-en/data/events_special_storage.xml.append:6641
@@ -3531,7 +3570,8 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_BPS_SURVEYOR_ACTIVATE\"]/text"
 msgstr ""
 "你确定要这么做吗？\n"
-"[消耗资源，派出深度侦察掠夺无人机。它们会找到一件随机武器和一个随机增强部件。\n"
+"[消耗资源，派出深度侦察掠夺无人机。它们会找到一件随机武器和一个随机增强部件"
+"。\n"
 "你可以选择取回其中一件，代价是舰队加速 1 次，或者放弃并拿回少量退款。]"
 
 #: src-en/data/events_special_storage.xml.append:6740
@@ -3658,25 +3698,25 @@ msgstr "伪克隆[未安装]"
 msgid ""
 "data/events_special_storage.xml.append$//mod:findName[@name=\"STORAGE_CHECK_INVENTORY_UPGRADES\"]/mod-"
 "append:choice[8]/text"
-msgstr "伪克隆[已安装]"
+msgstr "冷静头脑[已安装]"
 
 #: src-en/data/events_special_storage.xml.append:7036
 msgid ""
 "data/events_special_storage.xml.append$//mod:findName[@name=\"STORAGE_CHECK_INVENTORY_UPGRADES\"]/mod-"
 "append:choice[9]/text"
-msgstr "伪克隆[未安装]"
+msgstr "冷静头脑[未安装]"
 
 #: src-en/data/events_special_storage.xml.append:7041
 msgid ""
 "data/events_special_storage.xml.append$//mod:findName[@name=\"STORAGE_CHECK_INVENTORY_UPGRADES\"]/mod-"
 "append:choice[10]/text"
-msgstr "冷静头脑[已安装]"
+msgstr "浴火裹布[已安装]"
 
 #: src-en/data/events_special_storage.xml.append:7045
 msgid ""
 "data/events_special_storage.xml.append$//mod:findName[@name=\"STORAGE_CHECK_INVENTORY_UPGRADES\"]/mod-"
 "append:choice[11]/text"
-msgstr "冷静头脑[未安装]"
+msgstr "浴火裹布[未安装]"
 
 #: src-en/data/events_special_storage.xml.append:7051
 msgid ""
@@ -3745,7 +3785,8 @@ msgid ""
 " and @lvl=\"1\"]/text"
 msgstr ""
 "RK 巴姆 ‘憋气冠军’：你的船员受到的窒息伤害降低 0.75 倍。\n"
-"窒息时，他们的移动、破坏、维修和战斗能力提升 1.4 倍。不影响免疫窒息的船员。[已安装]"
+"窒息时，他们的移动、破坏、维修和战斗能力提升 1.4 倍。不影响免疫窒息的船员"
+"。[已安装]"
 
 #: src-en/data/events_special_storage.xml.append:7119
 msgid ""
@@ -3770,8 +3811,10 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL\"]/choice[@req=\"INTERNAL_DJMOD_DEMICLONER\""
 " and @lvl=\"1\"]/text"
 msgstr ""
-"RK 朋克 ‘伪克隆’：在没有克隆舱时，你垂死的船员会复活为较弱的版本（士兵 = 默认人类等）。\n"
-"如果没有较弱的版本存在，他们会变成模物族。当模物族死亡时，则无事发生。不适用于事件死亡。[已安装]"
+"RK 朋克 ‘伪克隆’：在没有克隆舱时，你垂死的船员会复活为较弱的版本（士兵 = 默认"
+"人类等）。\n"
+"如果没有较弱的版本存在，他们会变成模物族。当模物族死亡时，则无事发生。不适用"
+"于事件死亡。[已安装]"
 
 #: src-en/data/events_special_storage.xml.append:7139
 msgid ""
@@ -3783,7 +3826,9 @@ msgstr "[RK 朋克]双重克隆器。[花费：35~，2|]"
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL\"]/choice[@req=\"INTERNAL_DJMOD_MC_PARALYZER\""
 " and @lvl=\"1\"]/text"
-msgstr "RK 朋克 “冷静头脑”：当受到心灵控制效果影响时，你的船员无法战斗、破坏、使用技能或传送离开。对双方舰船均有效。[已安装]"
+msgstr ""
+"RK 朋克 “冷静头脑”：当受到心灵控制效果影响时，你的船员无法战斗、破坏、使用技"
+"能或传送离开。对双方舰船均有效。[已安装]"
 
 #: src-en/data/events_special_storage.xml.append:7148
 msgid ""
@@ -3807,7 +3852,9 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL\"]/choice[@req=\"INTERNAL_RK_IN_FIRE_CREWBOOSTS\""
 " and @lvl=\"1\"]/text"
-msgstr "RK 灼烧 “浴火裹布”：在火焰中，你的船员移动和破坏速度为 1.75 倍，战斗和门伤害为 1.75 倍。对双方飞船都有效。[已安装]"
+msgstr ""
+"RK 灼烧 “浴火裹布”：在火焰中，你的船员移动和破坏速度为 1.75 倍，战斗和门伤害"
+"为 1.75 倍。对双方飞船都有效。[已安装]"
 
 #: src-en/data/events_special_storage.xml.append:7167
 msgid ""
@@ -3819,7 +3866,9 @@ msgstr "[RK 灼烧]浴火裹布。[花费：55 ~，1{，1}]"
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL\"]/choice[@req=\"INTERNAL_DJMOD_MC_IMMUNE_FROM_FIRE\""
 " and @lvl=\"1\"]/text"
-msgstr "RK 灼烧 “心灵加热器”：在火焰中，你的船员免疫心灵控制并会被治愈，眩晕时间缩短 50%，并揭示相邻舱室。对双方飞船都有效。[已安装]"
+msgstr ""
+"RK 灼烧 “心灵加热器”：在火焰中，你的船员免疫心灵控制并会被治愈，眩晕时间缩短 "
+"50%，并揭示相邻舱室。对双方飞船都有效。[已安装]"
 
 #: src-en/data/events_special_storage.xml.append:7176
 msgid ""
@@ -3960,8 +4009,10 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL_INTERNAL_DJMOD_DEMICLONER\"]/text"
 msgstr ""
 "你即将安装伪克隆升级。\n"
-"[效果：拉迪卡尔·朋克将这些背包式克隆舱原型注入了黑暗能量。当你在没有真正的克隆舱时，如果船员死亡（非事件死亡），这些装置会尝试复活他们。\n"
-"最好的情况是，船员复活为自己较弱的版本（士兵 = 默认人类等）。如果没有较弱的版本存在，他们会变成模物族。当模物族死亡时，则无事发生。]"
+"[效果：拉迪卡尔·朋克将这些背包式克隆舱原型注入了黑暗能量。当你在没有真正的克"
+"隆舱时，如果船员死亡（非事件死亡），这些装置会尝试复活他们。\n"
+"最好的情况是，船员复活为自己较弱的版本（士兵 = 默认人类等）。如果没有较弱的版"
+"本存在，他们会变成模物族。当模物族死亡时，则无事发生。]"
 
 #: src-en/data/events_special_storage.xml.append:7361
 msgid ""
@@ -3988,7 +4039,7 @@ msgstr "此升级不可用。你需要任何拉迪卡尔·朋克（或 BPS）武
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL_INTERNAL_DJMOD_DEMICLONER\"]/choice[@req=\"DJMOD_HAS_RADIKAL_PUNK_GEAR\""
 " and @lvl=\"1\"]/text"
-msgstr "执行升级。[消耗：30~，1{]"
+msgstr "执行升级。[消耗：35~，2{]"
 
 #: src-en/data/events_special_storage.xml.append:7380
 msgid ""
@@ -4012,7 +4063,8 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL_INTERNAL_DJMOD_MC_PARALYZER\"]/text"
 msgstr ""
 "你即将安装冷静头脑升级。\n"
-"\t[效果：当受到精神控制效果影响时，你的船员无法战斗、破坏、使用技能或传送离开。对双方舰船均有效。]"
+"\t[效果：当受到精神控制效果影响时，你的船员无法战斗、破坏、使用技能或传送离开"
+"。对双方舰船均有效。]"
 
 #: src-en/data/events_special_storage.xml.append:7408
 msgid ""
@@ -4024,7 +4076,7 @@ msgstr "此升级不可用。你需要任何拉迪卡尔·朋克（或 BPS）武
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL_INTERNAL_DJMOD_MC_PARALYZER\"]/choice[@req=\"DJMOD_HAS_RADIKAL_PUNK_GEAR\""
 " and @lvl=\"1\"]/text"
-msgstr "执行升级。[消耗：45~，2{]"
+msgstr "执行升级。[消耗：30~，1{]"
 
 #: src-en/data/events_special_storage.xml.append:7414
 msgid ""
@@ -4082,7 +4134,8 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL_INTERNAL_RK_IN_FIRE_CREWBOOSTS\"]/text"
 msgstr ""
 "你即将安装浴火裹布升级。\n"
-"[效果：在火焰中，你的船员移动和破坏速度为 1.75 倍，战斗和门伤害为 1.75 倍。对双方飞船都有效。]"
+"[效果：在火焰中，你的船员移动和破坏速度为 1.75 倍，战斗和门伤害为 1.75 倍。对"
+"双方飞船都有效。]"
 
 #: src-en/data/events_special_storage.xml.append:7478
 msgid ""
@@ -4118,7 +4171,8 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL_INTERNAL_DJMOD_MC_IMMUNE_FROM_FIRE\"]/text"
 msgstr ""
 "你即将安装心灵加热器升级。\n"
-"[效果：在火焰中，你的船员免疫心灵控制并会被治愈，眩晕时间缩短 50%，并揭示相邻舱室。对双方飞船都有效。]"
+"[效果：在火焰中，你的船员免疫心灵控制并会被治愈，眩晕时间缩短 50%，并揭示相邻"
+"舱室。对双方飞船都有效。]"
 
 #: src-en/data/events_special_storage.xml.append:7513
 msgid ""
