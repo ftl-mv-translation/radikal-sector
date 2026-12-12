@@ -9,7 +9,7 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/mod:findName[1]/mod-"
 "append:choice/text"
-msgstr "(Bélier Vorace) Éperonner l'ennemi pour des réparations !"
+msgstr "(Shipvore Ram) Éperonner l'ennemi pour réparations !"
 
 #: src-en/data/events_special_storage.xml.append:404
 msgid ""
@@ -53,7 +53,7 @@ msgstr "(Vulnérabilisateur) Commencer à supprimer la défense ennemie !"
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/mod:findName[6]/mod-"
 "append:choice/text"
-msgstr "(Téléporteur Plasmatique) Mettre le vaisseau ennemi en feu !"
+msgstr "(Téléporteur Plasmatique) Mettre le feu au vaisseau ennemi !"
 
 #: src-en/data/events_special_storage.xml.append:454
 msgid ""
@@ -66,8 +66,8 @@ msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/mod:findName[8]/mod-"
 "append:choice/text"
 msgstr ""
-"(Ceintures Chargées) L'allumer. [style[color:ff3377]][Ne peut pas être "
-"éteint !][[/style]] [Mode actuel : Éteint]"
+"(Ceintures Chargées) L'allumer. [style[color:ff3377]][Impossible de "
+"l'éteindre !][[/style]] [Mode actuel : Éteint]"
 
 #: src-en/data/events_special_storage.xml.append:500
 msgid ""
@@ -81,7 +81,7 @@ msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/mod:findName[10]/mod-"
 "append:choice/text"
 msgstr ""
-"(Punk Harmonie) Définir l'état de l'augmentation. [Mode actuel : Éteint]"
+"(Punk Harmonie) Définissez l'état de l'augmentation. [Mode actuel : Allumé]"
 
 #: src-en/data/events_special_storage.xml.append:513
 msgid ""
@@ -122,28 +122,28 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/mod:findName[14]/mod-"
 "append:choice/text"
-msgstr "(Bouclier de Persistance) Régénérer vos Super Boucliers !"
+msgstr "(Bouclier Persistant) Régénérer vos Super Boucliers !"
 
 #: src-en/data/events_special_storage.xml.append:557
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/mod:findName[15]/mod-"
 "append:choice/text"
 msgstr ""
-"(Série Terre Calcinée) Sélectionnez quelle partie de votre vaisseau mettre "
-"en feu !"
+"(Série Terre Calcinée) Sélectionner quelle partie de votre vaisseau mettre à"
+" feu !"
 
 #: src-en/data/events_special_storage.xml.append:571
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/mod:findName[16]/mod-"
 "append:choice/text"
-msgstr "(Bélier Vorace) Voir les bonus et Combos actuels"
+msgstr "(Shipvore Ram) Voir les bonus et Combos actuels"
 
 #: src-en/data/events_special_storage.xml.append:577
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"TOGGLEMENU_RK_SHIPVORE_RAM\"]/text"
 msgstr ""
-"Bonus et Combos du Bélier Vorace actuellement actifs ci-dessous. (FP = "
-"Pleine Puissance)"
+"Bonus et Combos de Shipvore Ram actuellement actifs ci-dessous. (FP = Pleine"
+" Puissance)"
 
 #: src-en/data/events_special_storage.xml.append:580
 msgid ""
@@ -155,25 +155,25 @@ msgstr "(Camouflage 2) Plus de chances d'infliger des dégâts élevés."
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"TOGGLEMENU_RK_SHIPVORE_RAM\"]/choice[@req=\"cloaking\""
 " and @lvl=\"3\"]/text"
-msgstr "(Camouflage 3) Plus de chances d'infliger des dégâts élevés."
+msgstr "(Camouflage 2) Plus de chances d'infliger des dégâts élevés."
 
 #: src-en/data/events_special_storage.xml.append:589
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"TOGGLEMENU_RK_SHIPVORE_RAM\"]/choice[@req=\"engines\""
 " and @lvl=\"2\"]/text"
-msgstr "(Moteurs 2) Dégâts max +1. Dégâts max FP +1."
+msgstr "(Moteurs 2) Dégâts max +1. FP dégâts max +1."
 
 #: src-en/data/events_special_storage.xml.append:593
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"TOGGLEMENU_RK_SHIPVORE_RAM\"]/choice[@req=\"engines\""
 " and @lvl=\"4\"]/text"
-msgstr "(Moteurs 4) Dégâts min +1. Dégâts min FP +1."
+msgstr "(Moteurs 4) Dégâts min +1. FP dégâts min +1."
 
 #: src-en/data/events_special_storage.xml.append:597
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"TOGGLEMENU_RK_SHIPVORE_RAM\"]/choice[@req=\"engines\""
 " and @lvl=\"6\"]/text"
-msgstr "(Moteurs 6) Dégâts max +1. Dégâts max FP +1."
+msgstr "(Moteurs 6) Dégâts max +1. FP dégâts max +1."
 
 #: src-en/data/events_special_storage.xml.append:601
 msgid ""
@@ -186,21 +186,21 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"TOGGLEMENU_RK_SHIPVORE_RAM\"]/choice[@req=\"mind\"]/text"
 msgstr ""
 "(Contrôle mental) L'équipage ne peut pas refuser d'éperonner à nouveau (ou "
-"vous trahir) quand il a peur."
+"vous trahir) quand il est effrayé."
 
 #: src-en/data/events_special_storage.xml.append:611
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"TOGGLEMENU_RK_SHIPVORE_RAM\"]/choice[@req=\"pilot\""
 " and @lvl=\"2\"]/text"
-msgstr "(Pilotage 2) Mauvais résultats plus rares."
+msgstr "(Pilotage 2) Résultats négatifs plus rares."
 
 #: src-en/data/events_special_storage.xml.append:615
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"TOGGLEMENU_RK_SHIPVORE_RAM\"]/choice[@req=\"pilot\""
 " and @lvl=\"3\"]/text"
 msgstr ""
-"(Pilotage 3) Pas de mauvais résultats avec perte de ressources. Mauvais "
-"résultats FP plus rares."
+"(Pilotage 3) Pas de perte de ressources lors des résultats négatifs. "
+"Résultats FP négatifs plus rares."
 
 #: src-en/data/events_special_storage.xml.append:620
 msgid ""
@@ -212,7 +212,7 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"TOGGLEMENU_RK_SHIPVORE_RAM\"]/choice[@req=\"FUEL_CONSERVER\"]/text"
 msgstr ""
-"(Conserve-carburant) L'éperonnage normal est gratuit (frappes initiales et "
+"(Conserve-carburant) L'éperonnage normal est gratuit (frappes initiale et "
 "répétées)."
 
 #: src-en/data/events_special_storage.xml.append:629
@@ -232,31 +232,31 @@ msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/mod:findName[17]/mod-"
 "append:choice/text"
 msgstr ""
-"(Bélier Vorace) Renforcer pour résister à l'utilisation en Pleine Puissance."
+"(Shipvore Ram) Renforcer pour résister à l'utilisation en Pleine Puissance."
 
 #: src-en/data/events_special_storage.xml.append:685
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/mod:findName[18]/mod-"
 "append:choice/text"
-msgstr "(Ceintures Chargées) Le démanteler."
+msgstr "(Ceintures Chargées) Démonter."
 
 #: src-en/data/events_special_storage.xml.append:692
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/mod:findName[19]/mod-"
 "append:choice/text"
-msgstr "(Titans de Plomb) Le démanteler."
+msgstr "(Titans de Plomb) Démonter."
 
 #: src-en/data/events_special_storage.xml.append:699
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/mod:findName[20]/mod-"
 "append:choice/text"
-msgstr "(Bouclier de Persistance) Reconstruire le condensateur."
+msgstr "(Bouclier Persistant) Reconstruire le condensateur."
 
 #: src-en/data/events_special_storage.xml.append:705
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/mod:findName[21]/mod-"
 "append:choice/text"
-msgstr "(Bouclier de Persistance) Reconstruire le condensateur."
+msgstr "(Bouclier Persistant) Reconstruire le condensateur."
 
 #: src-en/data/events_special_storage.xml.append:713
 msgid ""
@@ -280,13 +280,13 @@ msgstr "(Terre Calcinée) Améliorer en Terre du brasier (Niveau 2)."
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/mod:findName[25]/mod-"
 "append:choice/text"
-msgstr "(Terre du brasier) Améliorer en Terre Éruptive (Niveau Max)."
+msgstr "(Terre du brasier) Améliorer en Terre en éruption (Niveau max)."
 
 #: src-en/data/events_special_storage.xml.append:742
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/mod:findName[26]/mod-"
 "append:choice/text"
-msgstr "(Arpenteur) Effectuer une recherche approfondie de la balise."
+msgstr "(Arpenteur) Rechercher en profondeur la balise."
 
 #: src-en/data/events_special_storage.xml.append:788
 msgid ""
@@ -294,7 +294,7 @@ msgid ""
 msgstr ""
 "Êtes-vous sûr de vouloir faire cela ?\n"
 "\t[Éperonner le vaisseau ennemi, grande chance de réparer votre vaisseau.\n"
-"\tATTENTION : peut mal tourner !]"
+"\tATTENTION : cela peut mal tourner !]"
 
 #: src-en/data/events_special_storage.xml.append:797
 msgid ""
@@ -325,8 +325,8 @@ msgstr "(Conserve-carburant) Oui, sans utiliser de carburant."
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_CHECK_SHIPVORE_RAM\"]/choice[@req=\"DJMOD_COMBAT_SHIPVORE_RAM_REINFORCED\"]/text"
 msgstr ""
-"(Bélier Vorace renforcé) Oui, à pleine puissance !\n"
-"\t\t[Vous [style[color:ff3377]]perdrez le renforcement[[/style]]. [style[color:ff3377]]Ne peut plus éperonner[[/style]] avant le prochain saut. Nécessite 7 secondes.]"
+"(Shipvore Ram Renforcé) Oui, à pleine puissance !\n"
+"\t\t[Vous [style[color:ff3377]]perdrez le renforcement[[/style]]. [style[color:ff3377]]Impossible d'éperonner à nouveau[[/style]] jusqu'au prochain saut. Nécessite 7 secondes.]"
 
 #: src-en/data/events_special_storage.xml.append:825
 msgid ""
@@ -360,7 +360,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_CHECK_SHIPVORE_RAM\"]/choice[@req=\"LOCKED_DJMOD_COMBAT_SHIPVORE_RAM\"]/text"
 msgstr ""
 "Oui, à pleine puissance !\n"
-"\t\t[Ne peut plus éperonner avant le prochain saut. Nécessite 7 secondes.]"
+"\t\t[Impossible d'éperonner à nouveau jusqu'au prochain saut. Nécessite 7 secondes.]"
 
 #: src-en/data/events_special_storage.xml.append:861
 msgid ""
@@ -396,35 +396,35 @@ msgstr "Vous serez prêt à éperonner le vaisseau ennemi dans ce laps de temps.
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_SHIPVORE_RAM_TIMER_START_FULL_POWER\"]/triggeredEvent/triggeredEventBox/tooltip"
 msgstr ""
-"Vous serez pleinement opérationnel pour éperonner le vaisseau ennemi dans ce"
-" laps de temps."
+"Vous serez à pleine puissance pour éperonner le vaisseau ennemi dans ce laps"
+" de temps."
 
 #: src-en/data/events_special_storage.xml.append:925
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_SHIPVORE_RAM_TIMER_END\"]/text"
-msgstr "Prêt à éperonner ! Procéder ?"
+msgstr "Prêt à éperonner ! Continuer ?"
 
 #: src-en/data/events_special_storage.xml.append:928
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_SHIPVORE_RAM_TIMER_END\"]/choice[1]/text"
-msgstr "Allons-y !"
+msgstr "On y va !"
 
 #: src-en/data/events_special_storage.xml.append:933
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_SHIPVORE_RAM_TIMER_END\"]/choice[@req=\"shipvore_ram_used_fuel\""
 " and @lvl=\"0\"]/text"
-msgstr "Annuler. (Aucun { n'a été utilisé)"
+msgstr "Abandonner. (Aucun { n'a été utilisé)"
 
 #: src-en/data/events_special_storage.xml.append:940
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_SHIPVORE_RAM_TIMER_END\"]/choice[@req=\"shipvore_ram_used_fuel\""
 " and @lvl=\"1\"]/text"
-msgstr "Annuler, et récupérer tout { non consommé."
+msgstr "Abandonner et récupérer tout { non consommé."
 
 #: src-en/data/events_special_storage.xml.append:953
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_SHIPVORE_RAM_TIMER_END_FULL_POWER\"]/text"
-msgstr "Prêt pour la pleine puissance ! Procéder ?"
+msgstr "Prêt à pleine puissance pour éperonner ! Continuer ?"
 
 #: src-en/data/events_special_storage.xml.append:956
 msgid ""
@@ -448,8 +448,8 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_SHIPVORE_RAM_TIMER_END_FULL_POWER\"]/choice[@req=\"DJMOD_COMBAT_SHIPVORE_RAM_NOT_REINFORCED_AT_FULL_POWER\"]/text"
 msgstr ""
 "(Pleine puissance) Donnez tout ce que vous avez ! [Renforcez l'augmentation "
-"aux balises vides d'abord, ou utilisez-la maintenant mais elle va "
-"[style[color:ff3377]]se désintégrer[[/style]].]"
+"aux balises vides d'abord, ou utilisez-la maintenant mais elle "
+"[style[color:ff3377]]se désintégrera[[/style]].]"
 
 #: src-en/data/events_special_storage.xml.append:975
 msgid ""
@@ -465,8 +465,8 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_SHIPVORE_RAM_TIMER_END_FULL_POWER\"]/choice[@req=\"locked_shipvore_ram_full_power\"]/text"
 msgstr ""
-"(Pleine puissance) C'est nous ou eux ! [[style[color:ff3377]]Ne peut plus "
-"éperonner[[/style]] avant le prochain saut.]"
+"(Pleine puissance) C'est nous ou eux ! [[style[color:ff3377]]Impossible "
+"d'éperonner à nouveau[[/style]] jusqu'au saut.]"
 
 #: src-en/data/events_special_storage.xml.append:992
 msgid ""
@@ -481,36 +481,36 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:1005
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_SHIPVORE_RAM_TIMER_END_FULL_POWER\"]/choice[4]/text"
-msgstr "Annuler, et récupérer tout { non consommé."
+msgstr "Abandonner et récupérer tout { non consommé."
 
 #: src-en/data/events_special_storage.xml.append:1106
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_ATTACK_2DMG_NOTHING\"]/text"
 msgstr ""
 "Vous réussissez à peine à toucher la coque ennemie (et "
-"[style[color:ff3377]]avez raté tous les systèmes[[/style]]), infligeant 2 "
+"[style[color:ff3377]]manquez tous les systèmes[[/style]]), infligeant 2 "
 "dégâts..."
 
 #: src-en/data/events_special_storage.xml.append:1110
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_ATTACK_2DMG_NOTHING\"]/choice/text"
 msgstr ""
-"...avec ce résultat sur votre propre vaisseau (75 % de chance que ce soit "
+"...avec ce résultat sur votre propre vaisseau (75% de chances que ce soit "
 "bon)."
 
 #: src-en/data/events_special_storage.xml.append:1115
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_ATTACK_3DMG_NOTHING\"]/text"
 msgstr ""
-"Vous accrochez une petite partie du vaisseau ennemi (mais "
-"[style[color:ff3377]]avez raté tous les systèmes[[/style]]), infligeant 3 "
+"Vous touchez une petite partie du vaisseau ennemi (mais "
+"[style[color:ff3377]]manquez tous les systèmes[[/style]]), infligeant 3 "
 "dégâts..."
 
 #: src-en/data/events_special_storage.xml.append:1119
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_ATTACK_3DMG_NOTHING\"]/choice/text"
 msgstr ""
-"...avec ce résultat sur votre propre vaisseau (75 % de chance que ce soit "
+"...avec ce résultat sur votre propre vaisseau (75% de chances que ce soit "
 "bon)."
 
 #: src-en/data/events_special_storage.xml.append:1125
@@ -523,152 +523,154 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_ATTACK_3DMG_BREACH\"]/choice/text"
 msgstr ""
-"...avec ce résultat sur votre propre vaisseau (75 % de chance que ce soit "
+"...avec ce résultat sur votre propre vaisseau (75% de chances que ce soit "
 "bon)..."
 
 #: src-en/data/events_special_storage.xml.append:1136
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_ATTACK_4DMG_BREACH\"]/text"
-msgstr "Vous déchirez la coque du vaisseau ennemi pour un solide 4 dégâts..."
+msgstr "Vous déchirez la coque du vaisseau ennemi pour 4 dégâts solides..."
 
 #: src-en/data/events_special_storage.xml.append:1140
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_ATTACK_4DMG_BREACH\"]/choice/text"
 msgstr ""
-"...avec ce résultat sur votre propre vaisseau (75 % de chance que ce soit "
+"...avec ce résultat sur votre propre vaisseau (75% de chances que ce soit "
 "bon)."
 
 #: src-en/data/events_special_storage.xml.append:1145
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_ATTACK_5DMG_BREACH\"]/text"
-msgstr "Vous percutez la coque du vaisseau ennemi pour un sérieux 5 dégâts..."
+msgstr "Vous percutez la coque du vaisseau ennemi pour 5 dégâts sérieux..."
 
 #: src-en/data/events_special_storage.xml.append:1149
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_ATTACK_5DMG_BREACH\"]/choice/text"
 msgstr ""
-"...avec ce résultat sur votre propre vaisseau (75 % de chance que ce soit "
+"...avec ce résultat sur votre propre vaisseau (75% de chances que ce soit "
 "bon)."
 
 #: src-en/data/events_special_storage.xml.append:1156
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_ATTACK_5DMG_BREACH_1DMG_BREACH\"]/text"
-msgstr "Vous percutez le vaisseau ennemi à pleine puissance pour 6 dégâts..."
+msgstr ""
+"Vous vous fracassez dans le vaisseau ennemi à pleine puissance pour 6 "
+"dégâts..."
 
 #: src-en/data/events_special_storage.xml.append:1161
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_ATTACK_5DMG_BREACH_1DMG_BREACH\"]/choice/text"
 msgstr ""
-"...avec ce résultat sur votre propre vaisseau (80 % de chance que ce soit "
+"...avec ce résultat sur votre propre vaisseau (80% de chances que ce soit "
 "bon)."
 
 #: src-en/data/events_special_storage.xml.append:1167
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_ATTACK_6DMG_BREACH_1DMG_BREACH\"]/text"
 msgstr ""
-"Vous percutez le vaisseau ennemi à pleine puissance pour un massif 7 "
-"dégâts..."
+"Vous vous fracassez dans le vaisseau ennemi à pleine puissance pour 7 dégâts"
+" massifs..."
 
 #: src-en/data/events_special_storage.xml.append:1172
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_ATTACK_6DMG_BREACH_1DMG_BREACH\"]/choice/text"
 msgstr ""
-"...avec ce résultat sur votre propre vaisseau (80 % de chance que ce soit "
+"...avec ce résultat sur votre propre vaisseau (80% de chances que ce soit "
 "bon)."
 
 #: src-en/data/events_special_storage.xml.append:1177
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_ATTACK_5DMG_BREACH_2DMG_BREACH\"]/text"
 msgstr ""
-"Vous percutez le vaisseau ennemi à pleine puissance pour un massif 7 "
-"dégâts..."
+"Vous vous fracassez dans le vaisseau ennemi à pleine puissance pour 7 dégâts"
+" massifs..."
 
 #: src-en/data/events_special_storage.xml.append:1182
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_ATTACK_5DMG_BREACH_2DMG_BREACH\"]/choice/text"
 msgstr ""
-"...avec ce résultat sur votre propre vaisseau (80 % de chance que ce soit "
+"...avec ce résultat sur votre propre vaisseau (80% de chances que ce soit "
 "bon)."
 
 #: src-en/data/events_special_storage.xml.append:1188
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_ATTACK_6DMG_ALL_2DMG_BREACH\"]/text"
 msgstr ""
-"Vous pulvérisez la coque ennemie à pleine puissance pour un dévastateur 8 "
-"dégâts..."
+"Vous pulvérisez la coque ennemie à pleine puissance pour 8 dégâts "
+"dévastateurs..."
 
 #: src-en/data/events_special_storage.xml.append:1193
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_ATTACK_6DMG_ALL_2DMG_BREACH\"]/choice/text"
 msgstr ""
-"...avec ce résultat sur votre propre vaisseau (80 % de chance que ce soit "
+"...avec ce résultat sur votre propre vaisseau (80% de chances que ce soit "
 "bon)."
 
 #: src-en/data/events_special_storage.xml.append:1198
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_ATTACK_5DMG_ALL_3DMG_BREACH\"]/text"
 msgstr ""
-"Vous pulvérisez la coque ennemie à pleine puissance pour un dévastateur 8 "
-"dégâts..."
+"Vous pulvérisez la coque ennemie à pleine puissance pour 8 dégâts "
+"dévastateurs..."
 
 #: src-en/data/events_special_storage.xml.append:1203
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_ATTACK_5DMG_ALL_3DMG_BREACH\"]/choice/text"
 msgstr ""
-"...avec ce résultat sur votre propre vaisseau (80 % de chance que ce soit "
+"...avec ce résultat sur votre propre vaisseau (80% de chances que ce soit "
 "bon)."
 
 #: src-en/data/events_special_storage.xml.append:1209
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_ATTACK_6DMG_ALL_3DMG_BREACH\"]/text"
 msgstr ""
-"Vous labourez le vaisseau ennemi à pleine puissance comme un missile pour un"
-" critique 9 dégâts..."
+"Vous labourez le vaisseau ennemi à pleine puissance comme un missile pour 9 "
+"dégâts critiques..."
 
 #: src-en/data/events_special_storage.xml.append:1214
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_ATTACK_6DMG_ALL_3DMG_BREACH\"]/choice/text"
 msgstr ""
-"...avec ce résultat sur votre propre vaisseau (80 % de chance que ce soit "
+"...avec ce résultat sur votre propre vaisseau (80% de chances que ce soit "
 "bon)."
 
 #: src-en/data/events_special_storage.xml.append:1219
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_ATTACK_5DMG_ALL_4DMG_BREACH\"]/text"
 msgstr ""
-"Vous labourez le vaisseau ennemi à pleine puissance comme un missile pour un"
-" critique 9 dégâts..."
+"Vous labourez le vaisseau ennemi à pleine puissance comme un missile pour 9 "
+"dégâts critiques..."
 
 #: src-en/data/events_special_storage.xml.append:1224
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_ATTACK_5DMG_ALL_4DMG_BREACH\"]/choice/text"
 msgstr ""
-"...avec ce résultat sur votre propre vaisseau (80 % de chance que ce soit "
+"...avec ce résultat sur votre propre vaisseau (80% de chances que ce soit "
 "bon)."
 
 #: src-en/data/events_special_storage.xml.append:1229
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_ATTACK_3DMG_ALL_3DMG_BREACH_3DMG_BREACH\"]/text"
 msgstr ""
-"Vous labourez le vaisseau ennemi à pleine puissance comme un missile pour un"
-" critique 9 dégâts..."
+"Vous labourez le vaisseau ennemi à pleine puissance comme un missile pour 9 "
+"dégâts critiques..."
 
 #: src-en/data/events_special_storage.xml.append:1235
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_ATTACK_3DMG_ALL_3DMG_BREACH_3DMG_BREACH\"]/choice/text"
 msgstr ""
-"...avec ce résultat sur votre propre vaisseau (80 % de chance que ce soit "
+"...avec ce résultat sur votre propre vaisseau (80% de chances que ce soit "
 "bon)."
 
 #: src-en/data/events_special_storage.xml.append:1360
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_GOOD_1\"]/text"
-msgstr "On n'a presque pas eu de réparations avec ça."
+msgstr "Nous n'avons presque pas obtenu de réparations avec ça."
 
 #: src-en/data/events_special_storage.xml.append:1364
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_GOOD_1\"]/choice[@req=\"DJMOD_COMBAT_SHIPVORE_RAM_ANY\"]/text"
-msgstr "(Bélier Vorace) Peut-être qu'on peut recommencer."
+msgstr "(Shipvore Ram) Peut-être pouvons-nous recommencer."
 
 #: src-en/data/events_special_storage.xml.append:1369
 msgid ""
@@ -678,12 +680,12 @@ msgstr "Ça suffit."
 #: src-en/data/events_special_storage.xml.append:1374
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_GOOD_2\"]/text"
-msgstr "Cette frappe nous a apporté des réparations correctes."
+msgstr "Cette frappe nous a apporté des réparations décentes."
 
 #: src-en/data/events_special_storage.xml.append:1378
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_GOOD_2\"]/choice[@req=\"DJMOD_COMBAT_SHIPVORE_RAM_ANY\"]/text"
-msgstr "(Bélier Vorace) Peut-être qu'on peut recommencer."
+msgstr "(Shipvore Ram) Peut-être pouvons-nous recommencer."
 
 #: src-en/data/events_special_storage.xml.append:1382
 msgid ""
@@ -693,12 +695,12 @@ msgstr "Ça suffit."
 #: src-en/data/events_special_storage.xml.append:1388
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_GOOD_3_SCRAP\"]/text"
-msgstr "On a réussi à obtenir de bonnes réparations avec ces débris."
+msgstr "Nous avons réussi à obtenir de bonnes réparations avec ces débris."
 
 #: src-en/data/events_special_storage.xml.append:1395
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_GOOD_3_SCRAP\"]/choice[@req=\"DJMOD_COMBAT_SHIPVORE_RAM_ANY\"]/text"
-msgstr "(Bélier Vorace) Peut-être qu'on peut recommencer."
+msgstr "(Shipvore Ram) Peut-être pouvons-nous recommencer."
 
 #: src-en/data/events_special_storage.xml.append:1399
 msgid ""
@@ -709,12 +711,13 @@ msgstr "Ça suffit."
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_GOOD_4_SCRAP\"]/text"
 msgstr ""
-"On a obtenu d'excellentes réparations grâce aux débris de ce vaisseau !"
+"Nous avons obtenu d'excellentes réparations à partir des débris de ce "
+"vaisseau !"
 
 #: src-en/data/events_special_storage.xml.append:1411
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_GOOD_4_SCRAP\"]/choice[@req=\"DJMOD_COMBAT_SHIPVORE_RAM_ANY\"]/text"
-msgstr "(Bélier Vorace) Peut-être qu'on peut recommencer."
+msgstr "(Shipvore Ram) Peut-être pouvons-nous recommencer."
 
 #: src-en/data/events_special_storage.xml.append:1415
 msgid ""
@@ -729,7 +732,7 @@ msgstr "Notre vaisseau se régale de coque !!"
 #: src-en/data/events_special_storage.xml.append:1427
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_GOOD_5_SCRAP\"]/choice[@req=\"DJMOD_COMBAT_SHIPVORE_RAM_ANY\"]/text"
-msgstr "(Bélier Vorace) Peut-être qu'on peut recommencer."
+msgstr "(Shipvore Ram) Peut-être pouvons-nous recommencer."
 
 #: src-en/data/events_special_storage.xml.append:1431
 msgid ""
@@ -740,12 +743,12 @@ msgstr "Ça suffit."
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_GOOD_GETMISSILES\"]/text"
 msgstr ""
-"On a volé quelques missiles de leur cargaison en plus des réparations !"
+"Nous avons volé des missiles dans leur cargaison en plus des réparations !"
 
 #: src-en/data/events_special_storage.xml.append:1443
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_GOOD_GETMISSILES\"]/choice[@req=\"DJMOD_COMBAT_SHIPVORE_RAM_ANY\"]/text"
-msgstr "(Bélier Vorace) Peut-être qu'on peut recommencer."
+msgstr "(Shipvore Ram) Peut-être pouvons-nous recommencer."
 
 #: src-en/data/events_special_storage.xml.append:1447
 msgid ""
@@ -756,13 +759,13 @@ msgstr "Ça suffit."
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_GOOD_GETDRONEPARTS\"]/text"
 msgstr ""
-"On a volé quelques pièces de drone de leur cargaison en plus des réparations"
-" !"
+"Nous avons volé des pièces de drones dans leur cargaison en plus des "
+"réparations !"
 
 #: src-en/data/events_special_storage.xml.append:1459
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_GOOD_GETDRONEPARTS\"]/choice[@req=\"DJMOD_COMBAT_SHIPVORE_RAM_ANY\"]/text"
-msgstr "(Bélier Vorace) Peut-être qu'on peut recommencer."
+msgstr "(Shipvore Ram) Peut-être pouvons-nous recommencer."
 
 #: src-en/data/events_special_storage.xml.append:1463
 msgid ""
@@ -773,13 +776,13 @@ msgstr "Ça suffit."
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_ENGINES_OVERHEAT\"]/text"
 msgstr ""
-"Ces débris sont trop mauvais pour les réparations, et nos moteurs ont "
+"Ces débris sont trop mauvais pour des réparations, et nos moteurs ont "
 "surchauffé."
 
 #: src-en/data/events_special_storage.xml.append:1477
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_ENGINES_OVERHEAT\"]/choice[@req=\"DJMOD_COMBAT_SHIPVORE_RAM_ANY\"]/text"
-msgstr "(Bélier Vorace) Peut-être qu'on peut recommencer."
+msgstr "(Shipvore Ram) Peut-être pouvons-nous recommencer."
 
 #: src-en/data/events_special_storage.xml.append:1481
 msgid ""
@@ -796,7 +799,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:1490
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_HULL_ENGINE\"]/choice[@req=\"DJMOD_COMBAT_SHIPVORE_RAM_ANY\"]/text"
-msgstr "(Bélier Vorace) Peut-être qu'on peut recommencer."
+msgstr "(Shipvore Ram) Peut-être pouvons-nous recommencer."
 
 #: src-en/data/events_special_storage.xml.append:1494
 msgid ""
@@ -807,13 +810,13 @@ msgstr "Ça suffit."
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_ENGINES\"]/text"
 msgstr ""
-"Une tentative d'esquive de dernière seconde a rendu cela très éprouvant pour"
-" nos moteurs, mais nous avons évité les dommages à la coque."
+"Une tentative d'esquive à la dernière seconde a rendu cela très éprouvant "
+"pour nos moteurs, mais nous avons évité les dégâts à la coque."
 
 #: src-en/data/events_special_storage.xml.append:1504
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_ENGINES\"]/choice[@req=\"DJMOD_COMBAT_SHIPVORE_RAM_ANY\"]/text"
-msgstr "(Bélier Vorace) Peut-être qu'on peut recommencer."
+msgstr "(Shipvore Ram) Peut-être pouvons-nous recommencer."
 
 #: src-en/data/events_special_storage.xml.append:1508
 msgid ""
@@ -824,13 +827,13 @@ msgstr "Ça suffit."
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_HULL_2\"]/text"
 msgstr ""
-"Cette frappe était si mauvaise que nous pourrions avoir endommagé notre "
-"vaisseau autant que le leur."
+"Cette frappe était si mauvaise que nous avons peut-être endommagé notre "
+"vaisseau autant que celui de l'ennemi."
 
 #: src-en/data/events_special_storage.xml.append:1520
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_HULL_2\"]/choice[@req=\"DJMOD_COMBAT_SHIPVORE_RAM_ANY\"]/text"
-msgstr "(Bélier Vorace) Peut-être qu'on peut recommencer."
+msgstr "(Shipvore Ram) Peut-être pouvons-nous recommencer."
 
 #: src-en/data/events_special_storage.xml.append:1524
 msgid ""
@@ -841,12 +844,12 @@ msgstr "Ça suffit."
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_MISSILES\"]/text"
 msgstr ""
-"Une partie des munitions de notre soute a été éjectée par une brèche..."
+"Certaines munitions dans notre cargaison ont été éjectées par une brèche..."
 
 #: src-en/data/events_special_storage.xml.append:1538
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_MISSILES\"]/choice[@req=\"DJMOD_COMBAT_SHIPVORE_RAM_ANY\"]/text"
-msgstr "(Bélier Vorace) Peut-être qu'on peut recommencer."
+msgstr "(Shipvore Ram) Peut-être pouvons-nous recommencer."
 
 #: src-en/data/events_special_storage.xml.append:1542
 msgid ""
@@ -856,12 +859,13 @@ msgstr "Ça suffit."
 #: src-en/data/events_special_storage.xml.append:1548
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_DRONEPARTS\"]/text"
-msgstr "Une pièce de drone de notre soute a été éjectée par une brèche..."
+msgstr ""
+"Une pièce de drone dans notre cargaison a été éjectée par une brèche..."
 
 #: src-en/data/events_special_storage.xml.append:1556
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_DRONEPARTS\"]/choice[@req=\"DJMOD_COMBAT_SHIPVORE_RAM_ANY\"]/text"
-msgstr "(Bélier Vorace) Peut-être qu'on peut recommencer."
+msgstr "(Shipvore Ram) Peut-être pouvons-nous recommencer."
 
 #: src-en/data/events_special_storage.xml.append:1560
 msgid ""
@@ -893,7 +897,7 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_CREW\"]/choice[@req=\"DJMOD_CAN_TELEPORT_EJECTED_CREW\""
 " and @lvl=\"1\"]/event/choice[@req=\"DJMOD_COMBAT_SHIPVORE_RAM_ANY\"]/text"
-msgstr "Facile ! Peut-être qu'on peut recommencer ?"
+msgstr "Facile ! Peut-être pouvons-nous recommencer ?"
 
 #: src-en/data/events_special_storage.xml.append:1584
 msgid ""
@@ -919,54 +923,56 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_CREW\"]/choice[@req=\"DJMOD_SUFFICIENT_PILOTING_AND_SENSORS\""
 " and not(@lvl)]/event/choice[@req=\"DJMOD_COMBAT_SHIPVORE_RAM_ANY\"]/text"
-msgstr "C'était moins une ! Peut-être qu'on peut recommencer ?"
+msgstr "C'était moins une ! Peut-être qu'on peut réessayer ?"
 
 #: src-en/data/events_special_storage.xml.append:1603
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_CREW\"]/choice[@req=\"DJMOD_SUFFICIENT_PILOTING_AND_SENSORS\""
 " and @lvl=\"0\"]/text"
-msgstr "Votre système de Pilotage ou de Capteurs est trop faible."
+msgstr "Votre système de pilotage ou vos capteurs sont trop faibles."
 
 #: src-en/data/events_special_storage.xml.append:1608
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_CREW\"]/choice[@req=\"engines\""
 " and @lvl=\"5\"]/text"
-msgstr "(Moteurs 5) Vite, faites un écart !"
+msgstr "(Moteurs 5) Vite, esquivez !"
 
 #: src-en/data/events_special_storage.xml.append:1610
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_CREW\"]/choice[@req=\"engines\""
 " and @lvl=\"5\"]/event/text"
-msgstr "Avec une grande vitesse, vous rattrapez votre équipage en plein vol !"
+msgstr ""
+"Avec une grande rapidité, vous rattrapez votre membre d'équipage en plein "
+"vol !"
 
 #: src-en/data/events_special_storage.xml.append:1616
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_CREW\"]/choice[@req=\"engines\""
 " and @lvl=\"5\"]/event/choice[@req=\"DJMOD_COMBAT_SHIPVORE_RAM_ANY\"]/text"
-msgstr "C'était moins une ! Peut-être qu'on peut recommencer ?"
+msgstr "C'était moins une ! Peut-être qu'on peut réessayer ?"
 
 #: src-en/data/events_special_storage.xml.append:1622
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_CREW\"]/choice[@req=\"engines\""
 " and not(@lvl)]/text"
-msgstr "Votre système de Moteurs est trop faible."
+msgstr "Votre système de moteurs est trop faible."
 
 #: src-en/data/events_special_storage.xml.append:1627
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_CREW\"]/choice[7]/text"
-msgstr "(Drone médical) Vite, drone de secours !"
+msgstr "(Drone médical) Vite, sauvetage par drone !"
 
 #: src-en/data/events_special_storage.xml.append:1629
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_CREW\"]/choice[7]/event/text"
 msgstr ""
-"Votre drone médical ramène rapidement l'équipage tout en protégeant leurs "
-"organes vitaux !"
+"Votre drone médical ramène rapidement le membre d'équipage tout en "
+"protégeant ses organes vitaux !"
 
 #: src-en/data/events_special_storage.xml.append:1635
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_CREW\"]/choice[7]/event/choice[@req=\"DJMOD_COMBAT_SHIPVORE_RAM_ANY\"]/text"
-msgstr "C'était moins une ! Peut-être qu'on peut recommencer ?"
+msgstr "C'était moins une ! Peut-être qu'on peut réessayer ?"
 
 #: src-en/data/events_special_storage.xml.append:1641
 msgid ""
@@ -977,71 +983,71 @@ msgstr "Vous n'avez pas le drone d'équipage approprié."
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_CREW\"]/choice[@req=\"DJMOD_ANY_RESCUE_ARM\""
 " and not(@lvl)]/text"
-msgstr "(Bras de vaisseau) Attrapez-les avec un lasso de fortune !"
+msgstr "(Bras articulé) Attrapez-les avec un lasso de fortune !"
 
 #: src-en/data/events_special_storage.xml.append:1648
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_CREW\"]/choice[@req=\"DJMOD_ANY_RESCUE_ARM\""
 " and not(@lvl)]/event/text"
 msgstr ""
-"Avec une logique douteuse, vous récupérez votre équipage par la même brèche "
-"!"
+"Avec une logique douteuse, vous faites rentrer votre membre d'équipage par "
+"la même brèche !"
 
 #: src-en/data/events_special_storage.xml.append:1654
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_CREW\"]/choice[@req=\"DJMOD_ANY_RESCUE_ARM\""
 " and not(@lvl)]/event/choice[@req=\"DJMOD_COMBAT_SHIPVORE_RAM_ANY\"]/text"
-msgstr "C'était moins une ! Peut-être qu'on peut recommencer ?"
+msgstr "C'était moins une ! Peut-être qu'on peut réessayer ?"
 
 #: src-en/data/events_special_storage.xml.append:1660
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_CREW\"]/choice[@req=\"DJMOD_ANY_RESCUE_ARM\""
 " and @lvl=\"0\"]/text"
-msgstr "Votre vaisseau n'a pas de Bras."
+msgstr "Votre vaisseau n'est pas équipé d'un bras articulé."
 
 #: src-en/data/events_special_storage.xml.append:1665
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_CREW\"]/choice[@req=\"DJMOD_SUM_ENGINEERS\""
 " and @lvl=\"2\"]/text"
-msgstr "(Au moins 2 ingénieurs) Vite, bricolez-leur un transport spatial !"
+msgstr ""
+"(Au moins 2 ingénieurs) Vite, bricolez-leur un moyen de transport spatial !"
 
 #: src-en/data/events_special_storage.xml.append:1667
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_CREW\"]/choice[@req=\"DJMOD_SUM_ENGINEERS\""
 " and @lvl=\"2\"]/event/text"
 msgstr ""
-"Avec une logique douteuse, vous récupérez votre équipage par la même brèche "
-"! Mais vous subissez aussi des dommages à la coque."
+"Avec une logique douteuse, vous faites rentrer votre membre d'équipage par "
+"la même brèche ! Mais vous subissez également quelques dégâts à la coque."
 
 #: src-en/data/events_special_storage.xml.append:1675
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_CREW\"]/choice[@req=\"DJMOD_SUM_ENGINEERS\""
 " and @lvl=\"2\"]/event/choice[@req=\"DJMOD_COMBAT_SHIPVORE_RAM_ANY\"]/text"
-msgstr "C'était moins une ! Peut-être qu'on peut recommencer ?"
+msgstr "C'était moins une ! Peut-être qu'on peut réessayer ?"
 
 #: src-en/data/events_special_storage.xml.append:1681
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_CREW\"]/choice[@req=\"DJMOD_SUM_ENGINEERS\""
 " and not(@lvl)]/text"
-msgstr "Vous n'avez pas assez d'équipage de classe ingénieur."
+msgstr "Vous n'avez pas assez de membres d'équipage de classe ingénieur."
 
 #: src-en/data/events_special_storage.xml.append:1686
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_CREW\"]/choice[13]/text"
-msgstr ""
-"...Il n'y a rien que nous puissions faire, concentrez-vous sur le combat !"
+msgstr "...Nous ne pouvons rien y faire, concentrez-vous sur le combat !"
 
 #: src-en/data/events_special_storage.xml.append:1688
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_CREW\"]/choice[13]/event/text"
 msgstr ""
-"Alors que votre équipage est perdu seul dans le vide, les autres refusent "
-"d'éperonner ce vaisseau à nouveau !"
+"Alors que votre membre d'équipage est perdu seul dans le vide, les autres "
+"refusent de percuter ce vaisseau à nouveau !"
 
 #: src-en/data/events_special_storage.xml.append:1693
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_CREW\"]/choice[13]/event/removeCrew/text"
-msgstr "Votre salle des clones a réussi à ranimer votre équipage."
+msgstr "Votre salle des clones a réanimé votre membre d'équipage avec succès."
 
 #: src-en/data/events_special_storage.xml.append:1697
 msgid ""
@@ -1054,20 +1060,20 @@ msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_CREW\"]/choice[13]/event/choice[@req=\"mind\""
 " and @lvl=\"1\"]/event/text"
 msgstr ""
-"L'impulsion mentale pré-programmée est libérée et l'équipage arrête de se "
-"plaindre. Vos méthodes sont contraires à l'éthique mais efficaces."
+"L'impulsion mentale préprogrammée est libérée et l'équipage cesse de se "
+"plaindre. Vos méthodes sont contraires à l'éthique, mais efficaces."
 
 #: src-en/data/events_special_storage.xml.append:1701
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_CREW\"]/choice[13]/event/choice[@req=\"mind\""
 " and @lvl=\"1\"]/event/choice[@req=\"DJMOD_COMBAT_SHIPVORE_RAM_ANY\"]/text"
-msgstr "C'est déjà mieux comme ça."
+msgstr "C'est déjà mieux."
 
 #: src-en/data/events_special_storage.xml.append:1706
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_CREW\"]/choice[13]/event/choice[@req=\"mind\""
 " and @lvl=\"1\"]/event/choice[2]/text"
-msgstr "En fait, je me sens mal à ce sujet maintenant, oubliez."
+msgstr "En fait, je me sens mal à ce sujet maintenant, oubliez ça."
 
 #: src-en/data/events_special_storage.xml.append:1712
 msgid ""
@@ -1082,12 +1088,12 @@ msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_BREACHES\"]/text"
 msgstr ""
 "Nous avons déchiré notre coque sur un morceau de débris tranchant !\n"
-"\tLes dommages sont superficiels mais l'équipage a maintenant très peur d'être éjecté dans l'espace par une brèche..."
+"\tLes dégâts sont superficiels, mais l'équipage a maintenant très peur d'être éjecté dans l'espace à travers une brèche..."
 
 #: src-en/data/events_special_storage.xml.append:1728
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_OWN_OUTCOME_BAD_BREACHES\"]/choice/text"
-msgstr "(Bélier Vorace) Peut-être qu'on peut recommencer."
+msgstr "(Shipvore Ram) Peut-être pouvons-nous recommencer."
 
 #: src-en/data/events_special_storage.xml.append:1855
 msgid ""
@@ -1103,7 +1109,7 @@ msgstr "Bien !"
 #: src-en/data/events_special_storage.xml.append:1864
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_GETSCRAP\"]/text"
-msgstr "On dirait qu'on a cassé une Caisse de Ferraille !"
+msgstr "On dirait que nous avons ouvert une caisse de ferraille !"
 
 #: src-en/data/events_special_storage.xml.append:1867
 msgid ""
@@ -1114,8 +1120,8 @@ msgstr "Bien !"
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_GETSCRAP_2\"]/text"
 msgstr ""
-"Mauvaise nouvelle, nous n'avons pas obtenu de réparations.\n"
-"\tBonne nouvelle, nous avons cassé une Énorme Caisse de Ferraille !! Un résultat fantastique, même si une partie de la ferraille a été perdue dans l'espace."
+"Mauvaise nouvelle, nous n'avons obtenu aucune réparation.\n"
+"\tBonne nouvelle, nous avons ouvert une énorme caisse de ferraille !! Un résultat fantastique, même si une partie de la ferraille a été perdue dans l'espace."
 
 #: src-en/data/events_special_storage.xml.append:1880
 msgid ""
@@ -1125,7 +1131,7 @@ msgstr "Bien !"
 #: src-en/data/events_special_storage.xml.append:1891
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_GETSCRAP_SCALING\"]/text"
-msgstr "Une grande partie des débris est de la bonne ferraille !"
+msgstr "Une grande partie des débris constitue de la bonne ferraille !"
 
 #: src-en/data/events_special_storage.xml.append:1894
 msgid ""
@@ -1135,7 +1141,7 @@ msgstr "Bien !"
 #: src-en/data/events_special_storage.xml.append:1902
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_GETFUEL\"]/text"
-msgstr "On dirait qu'on a cassé une Caisse de Carburant !"
+msgstr "On dirait que nous avons ouvert une caisse de carburant !"
 
 #: src-en/data/events_special_storage.xml.append:1905
 msgid ""
@@ -1155,7 +1161,7 @@ msgstr "Bien !"
 #: src-en/data/events_special_storage.xml.append:1926
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_GETMISSILES\"]/text"
-msgstr "On dirait qu'on a cassé une Caisse de Munitions !"
+msgstr "On dirait que nous avons ouvert une caisse de munitions !"
 
 #: src-en/data/events_special_storage.xml.append:1929
 msgid ""
@@ -1165,7 +1171,7 @@ msgstr "Bien !"
 #: src-en/data/events_special_storage.xml.append:1939
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_GETMISSILES_SCALING\"]/text"
-msgstr "Une partie des débris sont des munitions intactes !"
+msgstr "Une partie des débris est constituée de munitions intactes !"
 
 #: src-en/data/events_special_storage.xml.append:1942
 msgid ""
@@ -1175,7 +1181,7 @@ msgstr "Bien !"
 #: src-en/data/events_special_storage.xml.append:1950
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_GETDRONEPARTS\"]/text"
-msgstr "On dirait qu'on a cassé une Caisse de Pièces de Drones !"
+msgstr "On dirait que nous avons ouvert une caisse de pièces de drones !"
 
 #: src-en/data/events_special_storage.xml.append:1953
 msgid ""
@@ -1185,7 +1191,7 @@ msgstr "Bien !"
 #: src-en/data/events_special_storage.xml.append:1963
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_GETDRONEPARTS_SCALING\"]/text"
-msgstr "Une partie des débris sont des pièces de drones fonctionnelles !"
+msgstr "Une partie des débris contient des pièces de drones fonctionnelles !"
 
 #: src-en/data/events_special_storage.xml.append:1966
 msgid ""
@@ -1206,7 +1212,7 @@ msgstr "Bien !"
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_GETWEAPON_2\"]/text"
 msgstr ""
-"Nous avons trouvé une arme par hasard dans une caisse parmi les débris !"
+"Nous avons trouvé une arme au hasard dans une caisse parmi les débris !"
 
 #: src-en/data/events_special_storage.xml.append:1992
 msgid ""
@@ -1217,7 +1223,7 @@ msgstr "Bien !"
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_BAD_NOTHING\"]/text"
 msgstr ""
-"Éperonner à pleine puissance a malheureusement dispersé les débris très "
+"Percuter à pleine puissance a malheureusement dispersé les débris très "
 "loin... nous n'avons rien récupéré."
 
 #: src-en/data/events_special_storage.xml.append:2007
@@ -1229,33 +1235,34 @@ msgstr "Plus de chance la prochaine fois."
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_BAD_FUEL_DAMAGE\"]/text"
 msgstr ""
-"Au final, nous avons trouvé un peu de carburant mais avons perdu plus de "
+"Au final, nous avons trouvé un peu de carburant, mais avons perdu plus de "
 "coque que nous n'en avons réparé."
 
 #: src-en/data/events_special_storage.xml.append:2019
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_BAD_FUEL_DAMAGE\"]/choice/text"
-msgstr "Pas bon."
+msgstr "Pas terrible."
 
 #: src-en/data/events_special_storage.xml.append:2029
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_BAD_CRITICAL\"]/text"
 msgstr ""
-"Il y avait très peu de chances que cela arrive mais nous les avons frappés "
-"sous un mauvais angle à pleine puissance, endommageant notre vaisseau à "
-"plusieurs endroits !"
+"Les chances que cela arrive étaient très faibles, mais nous les avons "
+"percutés sous un mauvais angle à pleine puissance, endommageant notre "
+"vaisseau à de nombreux endroits !"
 
 #: src-en/data/events_special_storage.xml.append:2037
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_BAD_CRITICAL\"]/choice/text"
-msgstr "Réparations ! Vite !"
+msgstr "Des réparations ! Vite !"
 
 #: src-en/data/events_special_storage.xml.append:2043
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_BAD_TRAITOR\"]/text"
 msgstr ""
-"Capitaine... par très malchance, notre vaisseau a pris un choc terrible et "
-"notre équipage a été absolument éjecté dans l'espace !"
+"Capitaine... par un terrible manque de chance, notre vaisseau a subi un choc"
+" effroyable et notre équipage a été purement et simplement éjecté dans "
+"l'espace !"
 
 #: src-en/data/events_special_storage.xml.append:2049
 msgid ""
@@ -1307,19 +1314,21 @@ msgstr "Crise évitée !"
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_BAD_TRAITOR\"]/choice[@req=\"DJMOD_SUFFICIENT_PILOTING_AND_SENSORS\""
 " and @lvl=\"0\"]/text"
-msgstr "Votre système de Pilotage ou de Capteurs est trop faible."
+msgstr "Votre système de pilotage ou vos capteurs sont trop faibles."
 
 #: src-en/data/events_special_storage.xml.append:2084
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_BAD_TRAITOR\"]/choice[@req=\"engines\""
 " and @lvl=\"6\"]/text"
-msgstr "(Moteurs 6) Vite, faites un écart !"
+msgstr "(Moteurs 6) Vite, esquivez !"
 
 #: src-en/data/events_special_storage.xml.append:2086
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_BAD_TRAITOR\"]/choice[@req=\"engines\""
 " and @lvl=\"6\"]/event/text"
-msgstr "Avec une grande vitesse, vous rattrapez votre équipage en plein vol !"
+msgstr ""
+"Avec une grande rapidité, vous rattrapez votre membre d'équipage en plein "
+"vol !"
 
 #: src-en/data/events_special_storage.xml.append:2092
 msgid ""
@@ -1331,19 +1340,19 @@ msgstr "Crise évitée !"
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_BAD_TRAITOR\"]/choice[@req=\"engines\""
 " and not(@lvl)]/text"
-msgstr "Votre système de Moteurs est trop faible."
+msgstr "Votre système de moteurs est trop faible."
 
 #: src-en/data/events_special_storage.xml.append:2103
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_BAD_TRAITOR\"]/choice[7]/text"
-msgstr "(Drone médical) Vite, drone de secours !"
+msgstr "(Drone médical) Vite, sauvetage par drone !"
 
 #: src-en/data/events_special_storage.xml.append:2105
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_BAD_TRAITOR\"]/choice[7]/event/text"
 msgstr ""
-"Votre drone médical ramène rapidement l'équipage tout en protégeant leurs "
-"organes vitaux !"
+"Votre drone médical ramène rapidement le membre d'équipage tout en "
+"protégeant ses organes vitaux !"
 
 #: src-en/data/events_special_storage.xml.append:2111
 msgid ""
@@ -1366,8 +1375,8 @@ msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_BAD_TRAITOR\"]/choice[@req=\"DJMOD_ANY_RESCUE_ARM\""
 " and not(@lvl)]/event/text"
 msgstr ""
-"Avec une logique douteuse, vous récupérez votre équipage par la même brèche "
-"!"
+"Avec une logique douteuse, vous faites rentrer votre membre d'équipage par "
+"la même brèche !"
 
 #: src-en/data/events_special_storage.xml.append:2130
 msgid ""
@@ -1379,21 +1388,22 @@ msgstr "Crise évitée !"
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_BAD_TRAITOR\"]/choice[@req=\"DJMOD_ANY_RESCUE_ARM\""
 " and @lvl=\"0\"]/text"
-msgstr "Votre vaisseau n'a pas de Bras approprié."
+msgstr "Votre vaisseau ne possède pas de bras approprié."
 
 #: src-en/data/events_special_storage.xml.append:2141
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_BAD_TRAITOR\"]/choice[@req=\"DJMOD_SUM_ENGINEERS\""
 " and @lvl=\"2\"]/text"
-msgstr "(Au moins 2 ingénieurs) Vite, bricolez-leur un transport spatial !"
+msgstr ""
+"(Au moins 2 ingénieurs) Vite, bricolez-leur un moyen de transport spatial !"
 
 #: src-en/data/events_special_storage.xml.append:2143
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_BAD_TRAITOR\"]/choice[@req=\"DJMOD_SUM_ENGINEERS\""
 " and @lvl=\"2\"]/event/text"
 msgstr ""
-"Avec une logique douteuse, vous récupérez votre équipage par la même brèche "
-"! Mais vous subissez aussi des dommages à la coque."
+"Avec une logique douteuse, vous faites rentrer votre membre d'équipage par "
+"la même brèche ! Mais vous subissez également quelques dégâts à la coque."
 
 #: src-en/data/events_special_storage.xml.append:2151
 msgid ""
@@ -1405,19 +1415,18 @@ msgstr "Crise évitée !"
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_BAD_TRAITOR\"]/choice[@req=\"DJMOD_SUM_ENGINEERS\""
 " and not(@lvl)]/text"
-msgstr "Vous n'avez pas assez d'équipage de classe ingénieur."
+msgstr "Vous n'avez pas assez de membres d'équipage de classe ingénieur."
 
 #: src-en/data/events_special_storage.xml.append:2162
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_BAD_TRAITOR\"]/choice[13]/text"
-msgstr ""
-"...Il n'y a rien que nous puissions faire, concentrez-vous sur le combat !"
+msgstr "...Nous ne pouvons rien y faire, concentrez-vous sur le combat !"
 
 #: src-en/data/events_special_storage.xml.append:2164
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_BAD_TRAITOR\"]/choice[13]/event/text"
 msgstr ""
-"Alors que votre équipage est perdu seul dans le vide, les autres ont l'air "
+"Alors que votre équipage est perdu seul dans le vide, les autres semblent "
 "terrifiés !"
 
 #: src-en/data/events_special_storage.xml.append:2167
@@ -1432,13 +1441,13 @@ msgid ""
 " and @lvl=\"1\"]/event/text"
 msgstr ""
 "De plus, un ami de la victime a perdu toute confiance en vous !\n"
-"\t\t\t\t\tCela aurait pu être pire, mais votre système de Contrôle Mental a empêché la trahison."
+"\t\t\t\t\tCela aurait pu être pire, mais votre système de contrôle mental a empêché une trahison."
 
 #: src-en/data/events_special_storage.xml.append:2172
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_BAD_TRAITOR\"]/choice[13]/event/choice[@req=\"mind\""
 " and @lvl=\"1\"]/event/choice/text"
-msgstr "Pas bon, mais pas terrible non plus."
+msgstr "Pas terrible, mais pas catastrophique non plus."
 
 #: src-en/data/events_special_storage.xml.append:2180
 msgid ""
@@ -1451,22 +1460,22 @@ msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_BAD_TRAITOR\"]/choice[13]/event/choice[@req=\"mind\""
 " and @lvl=\"0\"]/event/text"
 msgstr ""
-"De plus, un ami de la victime, rouge de rage et d'adrénaline, se tourne vers la violence !\n"
-"Cela aurait probablement pu être évité avec le système de contrôle approprié..."
+"De plus, un ami de la victime, rouge de rage et d'adrénaline, sombre dans la violence !\n"
+"\t\t\t\t\tCela aurait probablement pu être évité avec le système de contrôle approprié..."
 
 #: src-en/data/events_special_storage.xml.append:2187
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"SHIPVORE_RAM_FP_OWN_OUTCOME_BAD_TRAITOR\"]/choice[13]/event/choice[@req=\"mind\""
 " and @lvl=\"0\"]/event/choice/text"
-msgstr "C'est forcément le pire qui puisse arriver !"
+msgstr "C'est sans doute le pire qui puisse arriver !"
 
 #: src-en/data/events_special_storage.xml.append:2232
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_SHIPVORE_RAM_REPEAT\"]/text"
 msgstr ""
 "Se préparer à éperonner à nouveau ?\n"
-"[Éperonner le vaisseau ennemi, forte chance de réparer votre vaisseau.\n"
-"Attention : peut mal tourner !]"
+"\t[Éperonner le vaisseau ennemi, forte probabilité de réparer votre vaisseau.\n"
+"\tAttention : cela peut mal tourner !]"
 
 #: src-en/data/events_special_storage.xml.append:2244
 msgid ""
@@ -1492,8 +1501,8 @@ msgstr "(Conserve-carburant) Oui, sans utiliser de carburant."
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_SHIPVORE_RAM_REPEAT\"]/choice[@req=\"DJMOD_COMBAT_SHIPVORE_RAM_REINFORCED\"]/text"
 msgstr ""
-"(Bélier Vorace renforcé) Oui, à pleine puissance !\n"
-"[Perdez le renfort. Impossible d'éperonner à nouveau avant le prochain saut. Nécessite 7 secondes.]"
+"(Bélier vorace renforcé) Oui, à pleine puissance !\n"
+"\t\t[Perdre le renforcement. Impossible d'éperonner à nouveau avant le prochain saut. Nécessite 7 secondes.]"
 
 #: src-en/data/events_special_storage.xml.append:2271
 msgid ""
@@ -1527,7 +1536,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_SHIPVORE_RAM_REPEAT\"]/choice[@req=\"LOCKED_DJMOD_COMBAT_SHIPVORE_RAM\"]/text"
 msgstr ""
 "Oui, à pleine puissance !\n"
-"[[style[color:ff3377]]Impossible d'éperonner à nouveau[[/style]] avant de sauter. Nécessite 7 secondes.]"
+"\t\t[[style[color:ff3377]]Impossible d'éperonner à nouveau[[/style]] avant le prochain saut. Nécessite 7 secondes.]"
 
 #: src-en/data/events_special_storage.xml.append:2309
 msgid ""
@@ -1559,9 +1568,9 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_SHIPVORE_RAM_REINFORCE\"]/text"
 msgstr ""
 "Êtes-vous sûr de vouloir renforcer cette augmentation ?\n"
-"[Lors du choix de la frappe \"Pleine Puissance\", le renfort sera perdu à la place de l'augmentation.\n"
-"\n"
-"Vous pouvez toujours faire quelque chose à la balise vide après cela.]"
+"\t[Lors du choix de la frappe \"Pleine puissance\", le renforcement sera perdu à la place de l'augmentation. \n"
+"\t\n"
+"\tVous pourrez toujours faire quelque chose à la balise vide après cela.]"
 
 #: src-en/data/events_special_storage.xml.append:2356
 msgid ""
@@ -1585,7 +1594,7 @@ msgstr "Cela nous donnera un avantage !"
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_SHIPVORE_RAM_REINFORCE\"]/choice[@req=\"shipvore_ram_reinforcement\""
 " and @lvl=\"1\"]/text"
-msgstr "Votre Bélier Vorace a un renfort."
+msgstr "Votre Bélier vorace est renforcé."
 
 #: src-en/data/events_special_storage.xml.append:2376
 msgid ""
@@ -1597,15 +1606,15 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_PERSISTENCE_SHIELD_REBUILD_CAPACITOR\"]/text"
 msgstr ""
 "Êtes-vous sûr de vouloir reconstruire le condensateur du Bouclier de Persistance ?\n"
-"[Permet d'utiliser à nouveau sa capacité active depuis le menu Bascule.\n"
-"\n"
-"Vous pouvez toujours faire quelque chose à la balise vide après cela.]"
+"\t[Vous permet d'utiliser à nouveau sa capacité active depuis le menu de basculement. \n"
+"\t\n"
+"\tVous pourrez toujours faire quelque chose à la balise vide après cela.]"
 
 #: src-en/data/events_special_storage.xml.append:2389
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_PERSISTENCE_SHIELD_REBUILD_CAPACITOR\"]/choice[@req=\"rk_persistence_shield_capacitorneed\""
 " and @lvl=\"0\"]/text"
-msgstr "Le condensateur va bien."
+msgstr "Le condensateur est en bon état."
 
 #: src-en/data/events_special_storage.xml.append:2393
 msgid ""
@@ -1637,7 +1646,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"TOGGLEMENU_RK_PERSISTENCE_SHIELD\"]/text"
 msgstr ""
 "Êtes-vous sûr de vouloir faire cela ?\n"
-"[Régénérer tous vos Super Boucliers. Impossible de le refaire avant d'avoir reconstruit le condensateur à une balise vide.]"
+"\t[Régénérez tous vos Super-boucliers. Impossible de le refaire avant d'avoir reconstruit le condensateur à une balise vide.]"
 
 #: src-en/data/events_special_storage.xml.append:2419
 msgid ""
@@ -1654,30 +1663,30 @@ msgstr "Oui, ça en vaut la peine !"
 #: src-en/data/events_special_storage.xml.append:2439
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"TOGGLEMENU_RK_PERSISTENCE_SHIELD\"]/choice[3]/text"
-msgstr "Pas besoin. Retournez au menu Bascule."
+msgstr "Pas besoin. Retour au menu de basculement."
 
 #: src-en/data/events_special_storage.xml.append:2466
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/text"
 msgstr ""
 "Êtes-vous sûr de vouloir faire cela ?\n"
-"[Mettre le feu à votre propre vaisseau ! Habituellement pour repousser les abordeurs.]\n"
-"Les brûler hors de..."
+"\t\t[Mettez le feu à votre propre vaisseau ! Généralement pour repousser les intrus.]\n"
+"\t\tBrûlez-les hors de..."
 
 #: src-en/data/events_special_storage.xml.append:2471
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"artillery\"]/text"
-msgstr "La salle de l'Artillerie !"
+msgstr "La salle de l'artillerie !"
 
 #: src-en/data/events_special_storage.xml.append:2475
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"battery\"]/text"
-msgstr "La salle de la Batterie !"
+msgstr "La salle de la batterie !"
 
 #: src-en/data/events_special_storage.xml.append:2479
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"cloaking\"]/text"
-msgstr "La salle du Camouflage !"
+msgstr "La salle de camouflage !"
 
 #: src-en/data/events_special_storage.xml.append:2483
 msgid ""
@@ -1687,187 +1696,187 @@ msgstr "La salle des clones !"
 #: src-en/data/events_special_storage.xml.append:2487
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"doors\"]/text"
-msgstr "La salle du Contrôle des portes !"
+msgstr "La salle de contrôle des portes !"
 
 #: src-en/data/events_special_storage.xml.append:2491
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"drones\"]/text"
-msgstr "La salle du Contrôle des drones !"
+msgstr "La salle de contrôle des drones !"
 
 #: src-en/data/events_special_storage.xml.append:2495
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"engines\"]/text"
-msgstr "La salle des Moteurs !"
+msgstr "La salle des moteurs !"
 
 #: src-en/data/events_special_storage.xml.append:2499
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"hacking\"]/text"
-msgstr "La salle de Piratage !"
+msgstr "La salle de piratage !"
 
 #: src-en/data/events_special_storage.xml.append:2503
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"medbay\"]/text"
-msgstr "L'Infirmerie !"
+msgstr "L'infirmerie !"
 
 #: src-en/data/events_special_storage.xml.append:2507
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"mind\"]/text"
-msgstr "La salle du Contrôle mental !"
+msgstr "La salle de contrôle mental !"
 
 #: src-en/data/events_special_storage.xml.append:2511
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"oxygen\"]/text"
-msgstr "La salle du Système de survie (O2) !"
+msgstr "La salle de survie (O2) !"
 
 #: src-en/data/events_special_storage.xml.append:2515
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"pilot\"]/text"
-msgstr "La salle de Pilotage !"
+msgstr "La salle de pilotage !"
 
 #: src-en/data/events_special_storage.xml.append:2519
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"sensors\"]/text"
-msgstr "La salle des Capteurs !"
+msgstr "La salle des capteurs !"
 
 #: src-en/data/events_special_storage.xml.append:2523
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"shields\"]/text"
-msgstr "La salle des Boucliers !"
+msgstr "La salle des boucliers !"
 
 #: src-en/data/events_special_storage.xml.append:2527
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"teleporter\"]/text"
-msgstr "La salle du Téléporteur !"
+msgstr "La salle de téléportation !"
 
 #: src-en/data/events_special_storage.xml.append:2531
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"temporal\"]/text"
-msgstr "La salle Temporelle !"
+msgstr "La salle temporelle !"
 
 #: src-en/data/events_special_storage.xml.append:2535
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"weapons\"]/text"
-msgstr "La salle des Armes !"
+msgstr "La salle des armes !"
 
 #: src-en/data/events_special_storage.xml.append:2544
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"aea_super_shields\"]/text"
-msgstr "(OE) La salle des Boucliers auxiliaires !"
+msgstr "(OE) La salle des boucliers auxiliaires !"
 
 #: src-en/data/events_special_storage.xml.append:2549
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"oe_aux_shields\"]/text"
-msgstr "(OE R.) La salle des Boucliers auxiliaires !"
+msgstr "(OE R.) La salle des boucliers auxiliaires !"
 
 #: src-en/data/events_special_storage.xml.append:2553
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"oe_growth\"]/text"
-msgstr "(OE R.) La salle du Bloom Vital !"
+msgstr "(OE R.) La salle de floraison vitale !"
 
 #: src-en/data/events_special_storage.xml.append:2557
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"oe_grease\"]/text"
-msgstr "(OE R.) La salle de l'Amplificateur d'armes !"
+msgstr "(OE R.) La salle de l'amplificateur d'armes !"
 
 #: src-en/data/events_special_storage.xml.append:2562
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"dd_corruptor\"]/text"
-msgstr "(DD) La salle du Corrupteur !"
+msgstr "(DD) La salle du corrupteur !"
 
 #: src-en/data/events_special_storage.xml.append:2567
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"lily_ablative_armor\"]/text"
-msgstr "(LI) La salle de l'Armure ablative !"
+msgstr "(LI) La salle du blindage ablatif !"
 
 #: src-en/data/events_special_storage.xml.append:2571
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"lily_aux_reactor\"]/text"
-msgstr "(LI) La salle du Réacteur auxiliaire !"
+msgstr "(LI) La salle du réacteur auxiliaire !"
 
 #: src-en/data/events_special_storage.xml.append:2575
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"lily_ecm_suite\"]/text"
-msgstr "(LI) La salle de la Suite ECM !"
+msgstr "(LI) La salle de la suite ECM !"
 
 #: src-en/data/events_special_storage.xml.append:2579
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"lily_fiber_liner\"]/text"
-msgstr "(LI) La salle du Revêtement en fibre !"
+msgstr "(LI) La salle du revêtement en fibre !"
 
 #: src-en/data/events_special_storage.xml.append:2583
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"lily_infusion_bay\"]/text"
-msgstr "(LI) La baie de perfusion !"
+msgstr "(LI) La baie d'infusion !"
 
 #: src-en/data/events_special_storage.xml.append:2587
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"lily_shock_neutralizer\"]/text"
-msgstr "(LI) La salle du Neutralisateur de choc !"
+msgstr "(LI) La salle du neutralisateur de choc !"
 
 #: src-en/data/events_special_storage.xml.append:2591
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"lily_system_bracers\"]/text"
-msgstr "(LI) La salle des Braceurs de système !"
+msgstr "(LI) La salle des renforts système !"
 
 #: src-en/data/events_special_storage.xml.append:2595
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"lily_targeting_core\"]/text"
-msgstr "(LI) La salle du Noyau de ciblage !"
+msgstr "(LI) La salle du noyau de ciblage !"
 
 #: src-en/data/events_special_storage.xml.append:2600
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"og_turret_adaptive\"]/text"
-msgstr "(OG) La salle de Contrôle de tourelle adaptative #1 !"
+msgstr "(OG) La salle de contrôle de tourelle adaptative n°1 !"
 
 #: src-en/data/events_special_storage.xml.append:2604
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"og_turret_adaptive_2\"]/text"
-msgstr "(OG) La salle de Contrôle de tourelle adaptative #2 !"
+msgstr "(OG) La salle de contrôle de tourelle adaptative n°2 !"
 
 #: src-en/data/events_special_storage.xml.append:2609
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"og_turret_mini\"]/text"
-msgstr "(OG) La salle de Contrôle de micro-Tourelle n°3 !"
+msgstr "(OG) La salle de contrôle de micro-tourelle n°1 !"
 
 #: src-en/data/events_special_storage.xml.append:2613
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"og_turret_mini_2\"]/text"
-msgstr "(OG) La salle de Contrôle de micro-Tourelle n°4 !"
+msgstr "(OG) La salle de contrôle de micro-tourelle n°2 !"
 
 #: src-en/data/events_special_storage.xml.append:2617
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"og_turret_mini_3\"]/text"
-msgstr "(OG) La salle de Contrôle de micro-tourelle #3 !"
+msgstr "(OG) La salle de contrôle de micro-tourelle n°3 !"
 
 #: src-en/data/events_special_storage.xml.append:2621
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"og_turret_mini_4\"]/text"
-msgstr "(OG) La salle de Contrôle de micro-tourelle #4 !"
+msgstr "(OG) La salle de contrôle de micro-tourelle n°4 !"
 
 #: src-en/data/events_special_storage.xml.append:2626
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"og_turret\"]/text"
-msgstr "(OG) La salle de Contrôle de Tourelle n°3 !"
+msgstr "(OG) La salle de contrôle de tourelle n°1 !"
 
 #: src-en/data/events_special_storage.xml.append:2630
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"og_turret_2\"]/text"
-msgstr "(OG) La salle de Contrôle de Tourelle n°4 !"
+msgstr "(OG) La salle de contrôle de tourelle n°2 !"
 
 #: src-en/data/events_special_storage.xml.append:2634
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"og_turret_3\"]/text"
-msgstr "(OG) La salle de Contrôle de tourelle #3 !"
+msgstr "(OG) La salle de contrôle de tourelle n°3 !"
 
 #: src-en/data/events_special_storage.xml.append:2638
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[@req=\"og_turret_4\"]/text"
-msgstr "(OG) La salle de Contrôle de tourelle #4 !"
+msgstr "(OG) La salle de contrôle de tourelle n°4 !"
 
 #: src-en/data/events_special_storage.xml.append:2644
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLEMENU_SCORCH_SELF\"]/choice[41]/text"
-msgstr "Trop d'ennemis. Allumez TOUT le vaisseau !!"
+msgstr "Trop d'ennemis. Mettez le feu au vaisseau ENTIER !!"
 
 #: src-en/data/events_special_storage.xml.append:2696
 msgid ""
@@ -1879,7 +1888,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_SCORCH_SELF_UPGRADE\"]/text"
 msgstr ""
 "Êtes-vous sûr de vouloir améliorer cette augmentation ?\n"
-"[Plus de résistance au feu. Dans le feu, votre équipage produit de l'O2 comme 1 Orchidée.]"
+"\t[Plus de résistance au feu. Dans le feu, votre équipage produit de l'O2 comme 1 Orchidée.]"
 
 #: src-en/data/events_special_storage.xml.append:4023
 msgid ""
@@ -1889,7 +1898,7 @@ msgstr "Oui [-16~, -1{, -1}]"
 #: src-en/data/events_special_storage.xml.append:4025
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_SCORCH_SELF_UPGRADE\"]/choice[@req=\"RK_SCORCH_SELF\"]/event/text"
-msgstr "Vous commencez à améliorer l'augmentation..."
+msgstr "Vous commencez l'amélioration de l'augmentation..."
 
 #: src-en/data/events_special_storage.xml.append:4034
 msgid ""
@@ -1899,7 +1908,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4036
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_SCORCH_SELF_UPGRADE\"]/choice[@req=\"RK_SCORCH_SELF\"]/event/choice/event/text"
-msgstr "Vous finissez d'améliorer l'augmentation avec succès."
+msgstr "Vous terminez l'amélioration de l'augmentation avec succès."
 
 #: src-en/data/events_special_storage.xml.append:4039
 msgid ""
@@ -1916,7 +1925,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_SCORCH_SELF_UPGRADE_2\"]/text"
 msgstr ""
 "Êtes-vous sûr de vouloir améliorer cette augmentation ?\n"
-"[Plus de résistance au feu pour votre équipage. Dans le feu, votre équipage produit de l'O2 comme 3 Orchidées.]"
+"\t[Plus de résistance au feu pour votre équipage. Dans le feu, votre équipage produit de l'O2 comme 3 Orchidées.]"
 
 #: src-en/data/events_special_storage.xml.append:4057
 msgid ""
@@ -1926,7 +1935,7 @@ msgstr "Oui [-11~, -1{, -1}, la flotte avance d'un tour]"
 #: src-en/data/events_special_storage.xml.append:4059
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_SCORCH_SELF_UPGRADE_2\"]/choice[@req=\"RK_SCORCH_SELF_2\"]/event/text"
-msgstr "Vous commencez à améliorer l'augmentation..."
+msgstr "Vous commencez l'amélioration de l'augmentation..."
 
 #: src-en/data/events_special_storage.xml.append:4069
 msgid ""
@@ -1936,7 +1945,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4071
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_SCORCH_SELF_UPGRADE_2\"]/choice[@req=\"RK_SCORCH_SELF_2\"]/event/choice/event/text"
-msgstr "Vous finissez d'améliorer l'augmentation avec succès."
+msgstr "Vous terminez l'amélioration de l'augmentation avec succès."
 
 #: src-en/data/events_special_storage.xml.append:4074
 msgid ""
@@ -1953,13 +1962,13 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_RK_COMBAT_SCORCH_ENEMY\"]/text"
 msgstr ""
 "Êtes-vous sûr de vouloir faire cela ? (Nécessite une source de feu)\n"
-"[Déclenche un incendie dans votre salle de Système de survie (O2) si vous en avez une, et plus d'incendies aléatoires dans le vaisseau ennemi (principalement les systèmes). Utilise {]"
+"\t[Déclenche un incendie dans votre salle de survie (O2) si vous en avez une, et plus d'incendies aléatoires dans le vaisseau ennemi (principalement les systèmes). Utilise {]"
 
 #: src-en/data/events_special_storage.xml.append:4105
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_RK_COMBAT_SCORCH_ENEMY\"]/choice[@req=\"DJMOD_COMBAT_SELF_FIRE_ANY\"]/text"
 msgstr ""
-"Vous n'avez aucun niveau de l'augmentation Terre Calcinée pour une "
+"Vous ne possédez aucun niveau de l'augmentation Terre Calcinée pour une "
 "activation gratuite."
 
 #: src-en/data/events_special_storage.xml.append:4110
@@ -2003,13 +2012,12 @@ msgstr "Quelle source de feu devons-nous utiliser ?"
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY\"]/choice[1]/text"
 msgstr ""
-"Équipage déclencheur de feu pour une activation forte ! [Mourra, peut être "
-"cloné]"
+"Équipage pyrogène pour une activation forte ! [Mourra, peut être cloné]"
 
 #: src-en/data/events_special_storage.xml.append:4149
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY\"]/choice[2]/text"
-msgstr "1{ + 1}. Activation faible, mais ça fera l'affaire."
+msgstr "1{ + 1}. Activation faible, mais cela fera l'affaire."
 
 #: src-en/data/events_special_storage.xml.append:4151
 msgid ""
@@ -2050,13 +2058,13 @@ msgstr "(Ceintures Chargées) N'importe qui ! Tirez à la courte paille."
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW\"]/choice[@req=\"DJMOD_HAS_CREW_ARE_BOMBS_AND_CREW\"]/event/text"
 msgstr ""
-"L'équipage le moins chanceux est consommé pour le bien commun, activant "
-"fortement l'augmentation !"
+"Le membre d'équipage le moins chanceux est consommé pour le bien commun, "
+"activant fortement l'augmentation !"
 
 #: src-en/data/events_special_storage.xml.append:4216
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW\"]/choice[@req=\"DJMOD_HAS_CREW_ARE_BOMBS_AND_CREW\"]/event/removeCrew/text"
-msgstr "Votre salle des clones a réussi à ranimer votre équipage."
+msgstr "Votre salle des clones a réanimé votre membre d'équipage avec succès."
 
 #: src-en/data/events_special_storage.xml.append:4220
 msgid ""
@@ -2072,13 +2080,13 @@ msgstr "(Gilets de Martyre) N'importe qui ! Tirez à la courte paille."
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW\"]/choice[@req=\"DJMOD_HAS_DEATH_VESTS_AND_CREW\"]/event/text"
 msgstr ""
-"L'équipage le moins chanceux est consommé pour le bien commun, activant "
-"fortement l'augmentation !"
+"Le membre d'équipage le moins chanceux est consommé pour le bien commun, "
+"activant fortement l'augmentation !"
 
 #: src-en/data/events_special_storage.xml.append:4235
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW\"]/choice[@req=\"DJMOD_HAS_DEATH_VESTS_AND_CREW\"]/event/removeCrew/text"
-msgstr "Votre salle des clones a réussi à ranimer votre équipage."
+msgstr "Votre salle des clones a réanimé votre membre d'équipage avec succès."
 
 #: src-en/data/events_special_storage.xml.append:4239
 msgid ""
@@ -2098,12 +2106,12 @@ msgstr "Un Zoltan (choisir un type)"
 #: src-en/data/events_special_storage.xml.append:4258
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW\"]/choice[@req=\"LIST_CREW_SOLAR\"]/text"
-msgstr "Un Lanius Enkindled (choisir un type)"
+msgstr "Un Lanius Enflammé (choisir un type)"
 
 #: src-en/data/events_special_storage.xml.append:4263
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW\"]/choice[@req=\"rock_commando\"]/text"
-msgstr "Un commando des Lost Suns aléatoire"
+msgstr "Un commando Lost Sun aléatoire"
 
 #: src-en/data/events_special_storage.xml.append:4265
 msgid ""
@@ -2115,7 +2123,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4272
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW\"]/choice[@req=\"rock_commando\"]/event/removeCrew/text"
-msgstr "Votre salle des clones a réussi à ranimer votre équipage."
+msgstr "Votre salle des clones a réanimé votre membre d'équipage avec succès."
 
 #: src-en/data/events_special_storage.xml.append:4276
 msgid ""
@@ -2125,7 +2133,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4283
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW\"]/choice[@req=\"phantom_goul\"]/text"
-msgstr "Une Goule aléatoire"
+msgstr "Une Ghoule aléatoire"
 
 #: src-en/data/events_special_storage.xml.append:4285
 msgid ""
@@ -2137,7 +2145,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4292
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW\"]/choice[@req=\"phantom_goul\"]/event/removeCrew/text"
-msgstr "Votre salle des clones a réussi à ranimer votre équipage."
+msgstr "Votre salle des clones a réanimé votre membre d'équipage avec succès."
 
 #: src-en/data/events_special_storage.xml.append:4296
 msgid ""
@@ -2147,19 +2155,19 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4303
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW\"]/choice[@req=\"phantom_goul_alpha\"]/text"
-msgstr "Une Alpha Goule aléatoire"
+msgstr "Une Alpha Ghoule aléatoire"
 
 #: src-en/data/events_special_storage.xml.append:4305
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW\"]/choice[@req=\"phantom_goul_alpha\"]/event/text"
 msgstr ""
-"L'Alpha Goule est consommée pour le bien commun, activant fortement "
+"L'Alpha Ghoule est consommée pour le bien commun, activant fortement "
 "l'augmentation !"
 
 #: src-en/data/events_special_storage.xml.append:4312
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW\"]/choice[@req=\"phantom_goul_alpha\"]/event/removeCrew/text"
-msgstr "Votre salle des clones a réussi à ranimer votre équipage."
+msgstr "Votre salle des clones a réanimé votre membre d'équipage avec succès."
 
 #: src-en/data/events_special_storage.xml.append:4316
 msgid ""
@@ -2169,7 +2177,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4318
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW\"]/choice[@req=\"phantom_goul_alpha\"]/event/choice/event/text"
-msgstr "Une Goule normale est également produite !"
+msgstr "Une Ghoule normale est également produite !"
 
 #: src-en/data/events_special_storage.xml.append:4322
 msgid ""
@@ -2191,7 +2199,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4340
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW\"]/choice[@req=\"rk_fireghost\"]/event/removeCrew/text"
-msgstr "Votre salle des clones a réussi à ranimer votre équipage."
+msgstr "Votre salle des clones a réanimé votre membre d'équipage avec succès."
 
 #: src-en/data/events_special_storage.xml.append:4344
 msgid ""
@@ -2201,7 +2209,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4346
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW\"]/choice[@req=\"rk_fireghost\"]/event/choice/event/text"
-msgstr "Une Alpha Goule est également produite !"
+msgstr "Une Alpha Ghoule est également produite !"
 
 #: src-en/data/events_special_storage.xml.append:4350
 msgid ""
@@ -2216,7 +2224,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4366
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_SHELLS\"]/text"
-msgstr "Quel type de Coquille ? [Sera consommée, peut être clonée]"
+msgstr "Quel type de Coquille ? [Sera consommé, peut être cloné]"
 
 #: src-en/data/events_special_storage.xml.append:4369
 msgid ""
@@ -2233,7 +2241,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4378
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_SHELLS\"]/choice[@req=\"shell\"]/event/removeCrew/text"
-msgstr "Votre salle des clones a réussi à ranimer votre équipage."
+msgstr "Votre salle des clones a réanimé votre membre d'équipage avec succès."
 
 #: src-en/data/events_special_storage.xml.append:4382
 msgid ""
@@ -2243,7 +2251,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4388
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_SHELLS\"]/choice[@req=\"shell_mechanic\"]/text"
-msgstr "Une Coquille Mécanicien aléatoire"
+msgstr "Un Coquille mécanicien aléatoire"
 
 #: src-en/data/events_special_storage.xml.append:4390
 msgid ""
@@ -2255,7 +2263,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4397
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_SHELLS\"]/choice[@req=\"shell_mechanic\"]/event/removeCrew/text"
-msgstr "Votre salle des clones a réussi à ranimer votre équipage."
+msgstr "Votre salle des clones a réanimé votre membre d'équipage avec succès."
 
 #: src-en/data/events_special_storage.xml.append:4401
 msgid ""
@@ -2265,7 +2273,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4407
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_SHELLS\"]/choice[@req=\"shell_scientist\"]/text"
-msgstr "Une Coquille Scientifique aléatoire"
+msgstr "Un Coquille scientifique aléatoire"
 
 #: src-en/data/events_special_storage.xml.append:4409
 msgid ""
@@ -2277,7 +2285,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4416
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_SHELLS\"]/choice[@req=\"shell_scientist\"]/event/removeCrew/text"
-msgstr "Votre salle des clones a réussi à ranimer votre équipage."
+msgstr "Votre salle des clones a réanimé votre membre d'équipage avec succès."
 
 #: src-en/data/events_special_storage.xml.append:4420
 msgid ""
@@ -2287,7 +2295,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4426
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_SHELLS\"]/choice[@req=\"shell_guardian\"]/text"
-msgstr "Une Coquille Gardien aléatoire"
+msgstr "Un Coquille gardien aléatoire"
 
 #: src-en/data/events_special_storage.xml.append:4428
 msgid ""
@@ -2299,7 +2307,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4435
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_SHELLS\"]/choice[@req=\"shell_guardian\"]/event/removeCrew/text"
-msgstr "Votre salle des clones a réussi à ranimer votre équipage."
+msgstr "Votre salle des clones a réanimé votre membre d'équipage avec succès."
 
 #: src-en/data/events_special_storage.xml.append:4439
 msgid ""
@@ -2309,7 +2317,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4445
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_SHELLS\"]/choice[@req=\"shell_radiant\"]/text"
-msgstr "Une Coquille Radiant aléatoire"
+msgstr "Un Coquille Radiant aléatoire"
 
 #: src-en/data/events_special_storage.xml.append:4447
 msgid ""
@@ -2321,7 +2329,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4454
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_SHELLS\"]/choice[@req=\"shell_radiant\"]/event/removeCrew/text"
-msgstr "Votre salle des clones a réussi à ranimer votre équipage."
+msgstr "Votre salle des clones a réanimé votre membre d'équipage avec succès."
 
 #: src-en/data/events_special_storage.xml.append:4458
 msgid ""
@@ -2343,7 +2351,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4473
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_SHELLS\"]/choice[@req=\"unique_alkali\"]/event/removeCrew/text"
-msgstr "Votre salle des clones a réussi à ranimer votre équipage."
+msgstr "Votre salle des clones a réanimé votre membre d'équipage avec succès."
 
 #: src-en/data/events_special_storage.xml.append:4477
 msgid ""
@@ -2375,7 +2383,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4502
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_ZOLTANS\"]/choice[@req=\"zoltan\"]/event/removeCrew/text"
-msgstr "Votre salle des clones a réussi à ranimer votre équipage."
+msgstr "Votre salle des clones a réanimé votre membre d'équipage avec succès."
 
 #: src-en/data/events_special_storage.xml.append:4506
 msgid ""
@@ -2397,7 +2405,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4521
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_ZOLTANS\"]/choice[@req=\"zoltan_monk\"]/event/removeCrew/text"
-msgstr "Votre salle des clones a réussi à ranimer votre équipage."
+msgstr "Votre salle des clones a réanimé votre membre d'équipage avec succès."
 
 #: src-en/data/events_special_storage.xml.append:4525
 msgid ""
@@ -2407,7 +2415,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4531
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_ZOLTANS\"]/choice[@req=\"zoltan_peacekeeper\"]/text"
-msgstr "Un Pacificateur Zoltan aléatoire"
+msgstr "Un pacificateur Zoltan aléatoire"
 
 #: src-en/data/events_special_storage.xml.append:4533
 msgid ""
@@ -2419,7 +2427,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4540
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_ZOLTANS\"]/choice[@req=\"zoltan_peacekeeper\"]/event/removeCrew/text"
-msgstr "Votre salle des clones a réussi à ranimer votre équipage."
+msgstr "Votre salle des clones a réanimé votre membre d'équipage avec succès."
 
 #: src-en/data/events_special_storage.xml.append:4544
 msgid ""
@@ -2441,7 +2449,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4559
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_ZOLTANS\"]/choice[@req=\"zoltan_devotee\"]/event/removeCrew/text"
-msgstr "Votre salle des clones a réussi à ranimer votre équipage."
+msgstr "Votre salle des clones a réanimé votre membre d'équipage avec succès."
 
 #: src-en/data/events_special_storage.xml.append:4563
 msgid ""
@@ -2451,7 +2459,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4569
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_ZOLTANS\"]/choice[@req=\"zoltan_martyr\"]/text"
-msgstr "Un Crépusculeur Martyre aléatoire"
+msgstr "Un Martyre Crépusculeur aléatoire"
 
 #: src-en/data/events_special_storage.xml.append:4571
 msgid ""
@@ -2463,7 +2471,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4578
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_ZOLTANS\"]/choice[@req=\"zoltan_martyr\"]/event/removeCrew/text"
-msgstr "Votre salle des clones a réussi à ranimer votre équipage."
+msgstr "Votre salle des clones a réanimé votre membre d'équipage avec succès."
 
 #: src-en/data/events_special_storage.xml.append:4582
 msgid ""
@@ -2485,7 +2493,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4597
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_ZOLTANS\"]/choice[@req=\"zoltan_infernum\"]/event/removeCrew/text"
-msgstr "Votre salle des clones a réussi à ranimer votre équipage."
+msgstr "Votre salle des clones a réanimé votre membre d'équipage avec succès."
 
 #: src-en/data/events_special_storage.xml.append:4601
 msgid ""
@@ -2507,7 +2515,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4616
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_ZOLTANS\"]/choice[@req=\"unique_devorak\"]/event/removeCrew/text"
-msgstr "Votre salle des clones a réussi à ranimer votre équipage."
+msgstr "Votre salle des clones a réanimé votre membre d'équipage avec succès."
 
 #: src-en/data/events_special_storage.xml.append:4620
 msgid ""
@@ -2529,7 +2537,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4635
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_ZOLTANS\"]/choice[@req=\"symbiote\"]/event/removeCrew/text"
-msgstr "Votre salle des clones a réussi à ranimer votre équipage."
+msgstr "Votre salle des clones a réanimé votre membre d'équipage avec succès."
 
 #: src-en/data/events_special_storage.xml.append:4639
 msgid ""
@@ -2544,12 +2552,12 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4652
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_LANIUS_FIRE\"]/text"
-msgstr "Quel type d'Enkindled ? [Sera consommé, peut être cloné]"
+msgstr "Quel type d'Enflammé ? [Sera consommé, peut être cloné]"
 
 #: src-en/data/events_special_storage.xml.append:4655
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_LANIUS_FIRE\"]/choice[@req=\"solar_lanius\"]/text"
-msgstr "Un Enkindled commun aléatoire"
+msgstr "Un Enflammé commun aléatoire"
 
 #: src-en/data/events_special_storage.xml.append:4657
 msgid ""
@@ -2561,7 +2569,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4664
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_LANIUS_FIRE\"]/choice[@req=\"solar_lanius\"]/event/removeCrew/text"
-msgstr "Votre salle des clones a réussi à ranimer votre équipage."
+msgstr "Votre salle des clones a réanimé votre membre d'équipage avec succès."
 
 #: src-en/data/events_special_storage.xml.append:4668
 msgid ""
@@ -2583,7 +2591,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4685
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_LANIUS_FIRE\"]/choice[@req=\"midnight_lanius\"]/event/removeCrew/text"
-msgstr "Votre salle des clones a réussi à ranimer votre équipage."
+msgstr "Votre salle des clones a réanimé votre membre d'équipage avec succès."
 
 #: src-en/data/events_special_storage.xml.append:4689
 msgid ""
@@ -2605,7 +2613,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4704
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_LANIUS_FIRE\"]/choice[@req=\"midnight_lantern\"]/event/removeCrew/text"
-msgstr "Votre salle des clones a réussi à ranimer votre équipage."
+msgstr "Votre salle des clones a réanimé votre membre d'équipage avec succès."
 
 #: src-en/data/events_special_storage.xml.append:4708
 msgid ""
@@ -2627,7 +2635,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4724
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_LANIUS_FIRE\"]/choice[@req=\"unique_corona\"]/event/removeCrew/text"
-msgstr "Votre salle des clones a réussi à ranimer votre équipage."
+msgstr "Votre salle des clones a réanimé votre membre d'équipage avec succès."
 
 #: src-en/data/events_special_storage.xml.append:4728
 msgid ""
@@ -2649,7 +2657,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:4743
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_SCORCH_ENEMY_PAY_CREW_LANIUS_FIRE\"]/choice[@req=\"unique_corona_masked\"]/event/removeCrew/text"
-msgstr "Votre salle des clones a réussi à ranimer votre équipage."
+msgstr "Votre salle des clones a réanimé votre membre d'équipage avec succès."
 
 #: src-en/data/events_special_storage.xml.append:4747
 msgid ""
@@ -2666,7 +2674,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_OXYGENIZER_ACTIVATE\"]/text"
 msgstr ""
 "Êtes-vous sûr de vouloir faire cela ?\n"
-"[Enveloppera les deux vaisseaux dans une atmosphère d'O2, protégeant les incendies et l'équipage de l'éventage et des brèches. Coûte 2}]"
+"\t[Enveloppera les deux vaisseaux dans une atmosphère d'O2, protégeant les incendies et l'équipage du vide spatial et des brèches. Coûte 2}]"
 
 #: src-en/data/events_special_storage.xml.append:4875
 msgid ""
@@ -2679,9 +2687,9 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_OXYGENIZER_ACTIVATE\"]/choice[@req=\"loc_environment_atmosphere\""
 " and @lvl=\"0\"]/event/text"
 msgstr ""
-"Vous tirez les grenades d'O2 ultracomprimées à libération rapide, "
+"Vous tirez les grenades à O2 ultracomprimé à libération instantanée, "
 "enveloppant toute la zone dans juste assez d'atmosphère pour respirer... ou "
-"entretenir des incendies !"
+"alimenter les incendies !"
 
 #: src-en/data/events_special_storage.xml.append:4887
 msgid ""
@@ -2710,7 +2718,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_OXYGENIZER_ACTIVATE_IN_EMPTY\"]/text"
 msgstr ""
 "Êtes-vous sûr de vouloir faire cela ?\n"
-"[Enveloppera votre vaisseau dans une atmosphère d'O2, protégeant les incendies et l'équipage de l'éventage et des brèches. Coûte 1}]"
+"\t[Enveloppera votre vaisseau dans une atmosphère d'O2, protégeant les incendies et l'équipage du vide spatial et des brèches. Coûte 1}]"
 
 #: src-en/data/events_special_storage.xml.append:4939
 msgid ""
@@ -2723,9 +2731,9 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_OXYGENIZER_ACTIVATE_IN_EMPTY\"]/choice[@req=\"loc_environment_atmosphere\""
 " and @lvl=\"0\"]/event/text"
 msgstr ""
-"Vous tirez les grenades d'O2 ultracomprimées à libération rapide, "
+"Vous tirez les grenades à O2 ultracomprimé à libération instantanée, "
 "enveloppant toute la zone dans juste assez d'atmosphère pour respirer... ou "
-"entretenir des incendies !"
+"alimenter les incendies !"
 
 #: src-en/data/events_special_storage.xml.append:4951
 msgid ""
@@ -2749,7 +2757,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_CHECK_AUTO_SYS_REPAIR\"]/text"
 msgstr ""
 "Êtes-vous sûr de vouloir faire cela ?\n"
-"[Si la coque atteint 9 points ou moins, obtenez des réparations complètes du système, 15 points de réparation de coque, et perdez l'augmentation. Utilise 1 énergie.]"
+"\t[Si la coque atteint 9 points ou moins, obtenez une réparation complète des systèmes, 15 points de réparation de coque, et perdez l'augmentation. Utilise 1 énergie.]"
 
 #: src-en/data/events_special_storage.xml.append:4983
 msgid ""
@@ -2774,9 +2782,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:5008
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_CHECK_AUTO_SYS_REPAIR\"]/choice[@req=\"DEBUG_GENERATOR\"]/event/text"
-msgstr ""
-"Vous activez l'augmentation, entièrement alimentée par le Générateur de "
-"secours..."
+msgstr "Vous activez l'augmentation, alimentée par le Générateur d'urgence..."
 
 #: src-en/data/events_special_storage.xml.append:5015
 msgid ""
@@ -2802,9 +2808,9 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"RK_COMBAT_AUTO_SYS_REPAIR_TRIGGERED_SUCCESS\"]/text"
 msgstr ""
-"Partout dans votre vaisseau, vous entendez soudainement le son rassurant des"
-" rafales de nanomachines \"Second Souffle A.E.R.A.\" réparant instantanément"
-" vos systèmes !"
+"Partout dans votre vaisseau, vous entendez soudain le son rassurant des "
+"rafales de nanomachine \"Second Souffle A.E.R.A.\" réparant instantanément "
+"vos systèmes !"
 
 #: src-en/data/events_special_storage.xml.append:5052
 msgid ""
@@ -2815,8 +2821,8 @@ msgstr "C'est bien."
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"RK_COMBAT_AUTO_SYS_REPAIR_TRIGGERED_SUCCESS\"]/choice[@req=\"pilot\"]/event/text"
 msgstr ""
-"Le reste des nanomachines répare précipitamment votre coque avant de cesser "
-"de fonctionner."
+"Le reste des nanomachines répare à la hâte votre coque avant de cesser de "
+"fonctionner."
 
 #: src-en/data/events_special_storage.xml.append:5061
 msgid ""
@@ -2828,7 +2834,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_HACK_FLEET_ACTIVATE\"]/text"
 msgstr ""
 "Êtes-vous sûr de vouloir faire cela ?\n"
-"[Tenter un piratage spécial pour retarder la flotte Rebelle]"
+"\t[Tenter un piratage spécial pour retarder la flotte Rebelle]"
 
 #: src-en/data/events_special_storage.xml.append:5091
 msgid ""
@@ -2850,13 +2856,13 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_HACK_FLEET_ACTIVATE\"]/choice[@req=\"HAS_HACKING_OR_LILY_ECM\""
 " and @lvl=\"0\"]/text"
 msgstr ""
-"Installez un système de Piratage (ou une Suite ECM de \"Lily's "
-"Innovations\") pour plus d'options."
+"Installez un système de piratage (ou la Suite ECM de \"Lily's Innovations\")"
+" pour plus d'options."
 
 #: src-en/data/events_special_storage.xml.append:5109
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_HACK_FLEET_ACTIVATE\"]/choice[3]/text"
-msgstr "(Piratage niveau 1, 1|) Piratage de 14 secondes."
+msgstr "(Piratage niveau 1, 1|) piratage de 14 secondes."
 
 #: src-en/data/events_special_storage.xml.append:5111
 msgid ""
@@ -2872,7 +2878,7 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_HACK_FLEET_ACTIVATE\"]/choice[@req=\"HAS_HACKING_OR_LILY_ECM\""
 " and @lvl=\"2\"]/text"
-msgstr "(Piratage niveau 2, 2|) Piratage de 9 secondes."
+msgstr "(Piratage niveau 2, 2|) piratage de 9 secondes."
 
 #: src-en/data/events_special_storage.xml.append:5129
 msgid ""
@@ -2928,15 +2934,15 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_HACK_FLEET_TIMER_START\"]/text"
 msgstr ""
-"Vous commencez à entrer dans les communications ennemies. Maintenant, "
-"survivez sans vaincre l'ennemi trop vite..."
+"Vous commencez à pirater les communications ennemies. Maintenant, survivez "
+"sans vaincre l'ennemi trop rapidement..."
 
 #: src-en/data/events_special_storage.xml.append:5185
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_HACK_FLEET_TIMER_START\"]/triggeredEvent/triggeredEventBox/tooltip"
 msgstr ""
-"Le piratage retardant la flotte réussit ou échoue dans ce laps de temps. "
-"Annulé si vous vainquez l'ennemi."
+"Le piratage de retardement de la flotte réussit ou échoue dans ce laps de "
+"temps. Annulé si vous vainquez l'ennemi."
 
 #: src-en/data/events_special_storage.xml.append:5195
 msgid ""
@@ -2951,21 +2957,21 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:5207
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_HACK_FLEET_TIMER_END\"]/choice/text"
-msgstr "Voyons si ça a fonctionné..."
+msgstr "Voyons si cela a fonctionné..."
 
 #: src-en/data/events_special_storage.xml.append:5244
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_HACK_FLEET_TIMER_START_BONUS1\"]/text"
 msgstr ""
-"Vous commencez à entrer dans les communications ennemies. Maintenant, "
-"survivez sans vaincre l'ennemi trop vite..."
+"Vous commencez à pirater les communications ennemies. Maintenant, survivez "
+"sans vaincre l'ennemi trop rapidement..."
 
 #: src-en/data/events_special_storage.xml.append:5250
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_HACK_FLEET_TIMER_START_BONUS1\"]/triggeredEvent/triggeredEventBox/tooltip"
 msgstr ""
-"Le piratage retardant la flotte réussit ou échoue dans ce laps de temps. "
-"Annulé si vous vainquez l'ennemi."
+"Le piratage de retardement de la flotte réussit ou échoue dans ce laps de "
+"temps. Annulé si vous vainquez l'ennemi."
 
 #: src-en/data/events_special_storage.xml.append:5260
 msgid ""
@@ -2980,21 +2986,21 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:5272
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_HACK_FLEET_TIMER_END_BONUS1\"]/choice/text"
-msgstr "Voyons si ça a fonctionné..."
+msgstr "Voyons si cela a fonctionné..."
 
 #: src-en/data/events_special_storage.xml.append:5310
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_HACK_FLEET_TIMER_START_BONUS2\"]/text"
 msgstr ""
-"Vous commencez à entrer dans les communications ennemies. Maintenant, "
-"survivez sans vaincre l'ennemi trop vite..."
+"Vous commencez à pirater les communications ennemies. Maintenant, survivez "
+"sans vaincre l'ennemi trop rapidement..."
 
 #: src-en/data/events_special_storage.xml.append:5316
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_HACK_FLEET_TIMER_START_BONUS2\"]/triggeredEvent/triggeredEventBox/tooltip"
 msgstr ""
-"Le piratage retardant la flotte réussit ou échoue dans ce laps de temps. "
-"Annulé si vous vainquez l'ennemi."
+"Le piratage de retardement de la flotte réussit ou échoue dans ce laps de "
+"temps. Annulé si vous vainquez l'ennemi."
 
 #: src-en/data/events_special_storage.xml.append:5326
 msgid ""
@@ -3009,7 +3015,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:5338
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_HACK_FLEET_TIMER_END_BONUS2\"]/choice/text"
-msgstr "Voyons si ça a fonctionné..."
+msgstr "Voyons si cela a fonctionné..."
 
 #: src-en/data/events_special_storage.xml.append:5408
 msgid ""
@@ -3026,8 +3032,8 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_HACK_FLEET_OUTCOME_GOOD\"]/text"
 msgstr ""
-"Ils sont tombés dans le panneau ! Au moins, nous obtenons un peu de repos "
-"grâce à ça."
+"Ils sont tombés dans le panneau ! Au moins, nous pouvons nous reposer un "
+"peu."
 
 #: src-en/data/events_special_storage.xml.append:5419
 msgid ""
@@ -3037,8 +3043,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:5424
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_HACK_FLEET_OUTCOME_NEUTRAL\"]/text"
-msgstr ""
-"Malheureusement, ils ne sont pas tombés dans le panneau cette fois-ci."
+msgstr "Malheureusement, ils ne sont pas tombés dans le piège cette fois-ci."
 
 #: src-en/data/events_special_storage.xml.append:5426
 msgid ""
@@ -3061,33 +3066,33 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_HACK_FLEET_OUTCOME_BOSS\"]/text"
 msgstr ""
-"Ce piratage aurait dû retarder considérablement la flotte, mais l'effet a été plus faible que prévu...\n"
-"\n"
-"Quelqu'un est intervenu et nous a envoyé des coordonnées étranges avec ceci attaché : \"N00bs!!1!\"."
+"Ce piratage aurait dû retarder la flotte considérablement, mais l'effet a été plus faible que prévu...\n"
+"\t\t\n"
+"\t\tQuelqu'un est intervenu et nous a envoyé d'étranges coordonnées avec ce message : \"N00bs!!1!\"."
 
 #: src-en/data/events_special_storage.xml.append:5446
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_HACK_FLEET_OUTCOME_BOSS\"]/choice/text"
-msgstr "Bizarre, mais nous réglerons ça plus tard. Continuez le combat !"
+msgstr "Bizarre, mais nous réglerons ça plus tard. Poursuivez le combat !"
 
 #: src-en/data/events_special_storage.xml.append:5476
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_HACK_FLEET_BOSS\"]/beaconType/unvisitedTooltip"
 msgstr ""
-"Quelqu'un d'assez dangereux pour arrêter un piratage Enigmashin RK puissant "
-"vous défie de venir !"
+"Quelqu'un d'assez dangereux pour stopper un puissant piratage Enigmashin RK "
+"vous met au défi de venir !"
 
 #: src-en/data/events_special_storage.xml.append:5479
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_HACK_FLEET_BOSS\"]/text"
 msgstr ""
-"Un vaisseau rebelle d'élite à l'air très méchant est ici. Son capitaine vous dévisage, avec juste une étincelle dans les yeux.\n"
+"Un vaisseau rebelle d'élite à l'air très méchant est là. Son capitaine vous dévisage, avec juste une lueur d'étincelle dans les yeux.\n"
 "\n"
-"\"Quand j'ai entendu dire que quelqu'un jouait gros avec les communications de la flotte, j'ai su que je devais rencontrer les imbéciles ! Et vous voilà, noobs !\n"
-"J'espère que vous ne me voyez pas d'inconvénient à vous appeler ainsi, noobs. Il n'y a pas de mal à vous dire que nous respectons même le courage, d'énerver la plus grande armée de ce côté de l'univers, qui couvre des secteurs entiers dans l'ombre des vaisseaux de la flotte.\n"
-"Mais moi et mes amis ici présents ne sommes pas devenus des MFK en devenant tout mous pour autant, comme on pourrait le deviner.\n"
+"\t\t\"Quand j'ai entendu dire que quelqu'un jouait sérieusement avec les communications de la flotte, j'ai su que je devais rencontrer les imbéciles ! Et vous voilà, noobs !\n"
+"\t\tJ'espère que ça ne vous dérange pas que je vous appelle comme ça, les noobs. Ça ne fait pas de mal de vous dire qu'on respecte même votre audace, à énerver la plus grande armée de ce côté de l'univers, celle qui recouvre des secteurs entiers de l'ombre des vaisseaux de la flotte.\n"
+"\t\tMais mes amis et moi, nous ne sommes pas devenus des MFK en devenant tout mous pour autant, comme on pourrait le deviner.\n"
 "\n"
-"Alors, en guise de rivalité amicale, laissez-moi vous montrer comment on fait ! Juste avant qu'on vous assassine.\""
+"\t\tAlors, en guise de rivalité amicale, laissez-moi vous montrer comment on fait ! Juste avant qu'on vous assassine.\""
 
 #: src-en/data/events_special_storage.xml.append:5490
 msgid ""
@@ -3100,7 +3105,7 @@ msgid ""
 msgstr ""
 "Le sourire vicieux sur le visage du capitaine ennemi s'élargit. \"Nyahaha, voici un avant-goût !\"\n"
 "\n"
-"Vous remarquez immédiatement des dysfonctionnements dans beaucoup de systèmes de votre vaisseau ! Ils doivent utiliser une augmentation de combat ! Vous vous attendiez probablement à ce qu'un vaisseau pirate ne joue pas franc jeu, mais si ce n'était pas le cas, il est grand temps d'envisager une fuite rapide avant que quelque chose [style[color:ff3377]]de pire[[/style]] n'arrive."
+"\t\t\t\tVous remarquez immédiatement des dysfonctionnements dans plusieurs systèmes de votre vaisseau ! Ils doivent utiliser une augmentation de combat ! Vous vous attendiez probablement à ce qu'un vaisseau hacker ne joue pas loyalement, mais si ce n'était pas le cas, il est grand temps d'envisager une fuite rapide avant que quelque chose de [style[color:ff3377]]pire[[/style]] n'arrive."
 
 #: src-en/data/events_special_storage.xml.append:5507
 msgid ""
@@ -3110,7 +3115,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:5512
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_HACK_FLEET_BOSS\"]/choice[1]/event/choice[@req=\"ANTI_VIRUS\"]/text"
-msgstr "(Anti-Virus) Restaurer vos systèmes."
+msgstr "(Anti-Virus) Restaurez vos systèmes."
 
 #: src-en/data/events_special_storage.xml.append:5514
 msgid ""
@@ -3133,9 +3138,9 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$//ship[@name=\"SHIP_RK_HACK_FLEET_BOSS\"]/surrender/text"
 msgstr ""
-"\"On joue les durs, hein ! Comment vous trouvez ça ?\"\n"
+"\"Vous faites les durs, hein ! Comment vous trouvez ça ?\"\n"
 "\n"
-"Des dysfonctionnements plus forts affectent encore plus de systèmes de votre vaisseau !"
+"\t\t\tDes dysfonctionnements plus importants affectent encore plus de systèmes de votre vaisseau !"
 
 #: src-en/data/events_special_storage.xml.append:5584
 msgid ""
@@ -3145,7 +3150,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:5589
 msgid ""
 "data/events_special_storage.xml.append$//ship[@name=\"SHIP_RK_HACK_FLEET_BOSS\"]/surrender/choice[@req=\"ANTI_VIRUS\"]/text"
-msgstr "(Anti-Virus) Restaurer vos systèmes."
+msgstr "(Anti-Virus) Restaurez vos systèmes."
 
 #: src-en/data/events_special_storage.xml.append:5591
 msgid ""
@@ -3161,8 +3166,8 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$//ship[@name=\"SHIP_RK_HACK_FLEET_BOSS\"]/destroyed/text"
 msgstr ""
-"Le pirate MFK se brise en morceaux et vous récupérez rapidement une grande "
-"quantité de choses !"
+"Le vaisseau hacker MFK se brise et vous récupérez rapidement une grande "
+"quantité d'objets !"
 
 #: src-en/data/events_special_storage.xml.append:5670
 msgid ""
@@ -3174,9 +3179,9 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"SHIP_RK_HACK_FLEET_BOSS_REWARD_CHOICES\"]/text"
 msgstr ""
 "Alors que vous finissez de fouiller, vous trouvez un équipement très particulier !\n"
-"\n"
-"En analysant l'épave, vous comprenez qu'un appareil interne peut vous permettre d'extraire quelque chose du vaisseau, mais qu'ensuite tout explosera.\n"
-"Que choisissez-vous ?"
+"\t\t\t\t\t\n"
+"\t\t\t\t\tEn analysant l'épave, vous comprenez qu'un appareil interne peut vous permettre d'extraire quelque chose du vaisseau, mais que tout va exploser ensuite.\n"
+"\t\t\t\t\tQue choisissez-vous ?"
 
 #: src-en/data/events_special_storage.xml.append:5679
 msgid ""
@@ -3186,7 +3191,7 @@ msgstr "\"Gungnir\""
 #: src-en/data/events_special_storage.xml.append:5681
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"SHIP_RK_HACK_FLEET_BOSS_REWARD_CHOICES\"]/choice[1]/event/text"
-msgstr "Vous extrayez l'arme et vous vous éloignez avant que tout n'explose."
+msgstr "Vous extrayez l'arme et vous échappez avant que tout n'explose."
 
 #: src-en/data/events_special_storage.xml.append:5685
 msgid ""
@@ -3202,7 +3207,7 @@ msgstr "\"Console de l'As Hacker\""
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"SHIP_RK_HACK_FLEET_BOSS_REWARD_CHOICES\"]/choice[2]/event/text"
 msgstr ""
-"Vous extrayez l'augmentation et vous vous éloignez avant que tout n'explose."
+"Vous extrayez l'augmentation et vous échappez avant que tout n'explose."
 
 #: src-en/data/events_special_storage.xml.append:5698
 msgid ""
@@ -3218,8 +3223,8 @@ msgstr "Rien"
 msgid ""
 "data/events_special_storage.xml.append$//ship[@name=\"SHIP_RK_HACK_FLEET_BOSS\"]/deadCrew/text"
 msgstr ""
-"Avec l'équipage mort, vous récupérez rapidement une grande quantité de "
-"choses depuis le vaisseau pirate MFK !"
+"L'équipage étant mort, vous récupérez rapidement une grande quantité "
+"d'objets du vaisseau hacker MFK !"
 
 #: src-en/data/events_special_storage.xml.append:5750
 msgid ""
@@ -3231,7 +3236,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_ACE_CONSOLE_ACTIVATE\"]/text"
 msgstr ""
 "Êtes-vous sûr de vouloir faire cela ?\n"
-"[Limiter plusieurs systèmes ennemis pour le reste du combat]"
+"\t[Limiter plusieurs systèmes ennemis pour le reste du combat]"
 
 #: src-en/data/events_special_storage.xml.append:5771
 msgid ""
@@ -3251,7 +3256,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:5784
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_ACE_CONSOLE_ACTIVATE\"]/choice[2]/text"
-msgstr "Oui, limitation forte ! [Utilise 3| et 2 d'énergie de réacteur]"
+msgstr "Oui, limitation forte ! [Utilise 3| et 2 d'énergie du réacteur]"
 
 #: src-en/data/events_special_storage.xml.append:5786
 msgid ""
@@ -3298,7 +3303,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_CHECK_OFFENSE_DISABLER\"]/text"
 msgstr ""
 "Êtes-vous sûr de vouloir faire cela ?\n"
-"[Désactive les systèmes offensifs ennemis, puis l'effet s'affaiblit de plus en plus rapidement. Utilise 2 | et 3 d'énergie de réacteur]"
+"\t[Désactive les systèmes offensifs ennemis, puis l'effet s'affaiblit de plus en plus rapidement. Utilise 2 | et 3 d'énergie du réacteur]"
 
 #: src-en/data/events_special_storage.xml.append:5917
 msgid ""
@@ -3367,13 +3372,13 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_CHECK_DEFENSE_REMOVER\"]/text"
 msgstr ""
 "Êtes-vous sûr de vouloir faire cela ?\n"
-"[Réduit les Moteurs, Boucliers et Armures ablatives ennemis (de \"Lily's Innovations\") toutes les 3 à 7 secondes (au hasard). Utilise 3 d'énergie de réacteur]"
+"\t[Réduit les Moteurs, les Boucliers et le Blindage ablatif ennemis (de Lily's Innovations) toutes les 3 à 7 secondes (au hasard). Utilise 3 d'énergie du réacteur]"
 
 #: src-en/data/events_special_storage.xml.append:6142
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_CHECK_DEFENSE_REMOVER\"]/choice[1]/text"
 msgstr ""
-"Alimenter l'augmentation avec le Générateur d'urgence, pour 75 secondes."
+"Alimentez l'augmentation avec le Générateur d'urgence pendant 40 secondes."
 
 #: src-en/data/events_special_storage.xml.append:6144
 msgid ""
@@ -3388,7 +3393,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:6156
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_CHECK_DEFENSE_REMOVER\"]/choice[2]/text"
-msgstr "Oui, pendant 40 secondes"
+msgstr "Oui, pour 40 secondes"
 
 #: src-en/data/events_special_storage.xml.append:6158
 msgid ""
@@ -3404,7 +3409,7 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_CHECK_DEFENSE_REMOVER\"]/choice[3]/text"
 msgstr ""
-"Alimenter l'augmentation avec le Générateur de secours, pendant 75 secondes."
+"Alimentez l'augmentation avec le Générateur d'urgence pendant 75 secondes."
 
 #: src-en/data/events_special_storage.xml.append:6175
 msgid ""
@@ -3419,7 +3424,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:6187
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_COMBAT_CHECK_DEFENSE_REMOVER\"]/choice[4]/text"
-msgstr "Oui, pendant 75 secondes"
+msgstr "Oui, pour 75 secondes"
 
 #: src-en/data/events_special_storage.xml.append:6189
 msgid ""
@@ -3454,8 +3459,7 @@ msgstr "La défense de l'ennemi sera lentement supprimée. Survivez !"
 #: src-en/data/events_special_storage.xml.append:6223
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_DEFENSE_REMOVER_TIMER_START_LOW\"]/triggeredEvent/triggeredEventBox/tooltip"
-msgstr ""
-"Les défenses de l'ennemi cessent d'être limitées dans ce laps de temps."
+msgstr "Les défenses de l'ennemi ne sont plus limitées dans ce laps de temps."
 
 #: src-en/data/events_special_storage.xml.append:6232
 msgid ""
@@ -3470,8 +3474,7 @@ msgstr "La défense de l'ennemi sera lentement supprimée. Survivez !"
 #: src-en/data/events_special_storage.xml.append:6247
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_COMBAT_DEFENSE_REMOVER_TIMER_START_HIGH\"]/triggeredEvent/triggeredEventBox/tooltip"
-msgstr ""
-"Les défenses de l'ennemi cessent d'être limitées dans ce laps de temps."
+msgstr "Les défenses de l'ennemi ne sont plus limitées dans ce laps de temps."
 
 #: src-en/data/events_special_storage.xml.append:6256
 msgid ""
@@ -3483,14 +3486,14 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLE_FLAMMABILIZER_IMMUNE\"]/text"
 msgstr ""
 "À quelle puissance voulez-vous régler l'augmentation ?\n"
-"Mode actuel : Supprime l'immunité au feu"
+"\tMode actuel : Supprime l'immunité au feu"
 
 #: src-en/data/events_special_storage.xml.append:6454
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLE_FLAMMABILIZER_IMMUNE\"]/choice[1]/text"
 msgstr ""
-"Régler l'augmentation en Mode Dégâts. [Les ennemis subissent plus de dégâts "
-"de feu]"
+"Réglez l'augmentation sur le mode Dégâts. [Les ennemis subissent plus de "
+"dégâts de feu]"
 
 #: src-en/data/events_special_storage.xml.append:6456
 msgid ""
@@ -3522,12 +3525,13 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLE_FLAMMABILIZER_DAMAGE\"]/text"
 msgstr ""
 "À quelle puissance voulez-vous régler l'augmentation ?\n"
-"Mode actuel : Les ennemis subissent plus de dégâts de feu"
+"\tMode actuel : Les ennemis subissent plus de dégâts de feu"
 
 #: src-en/data/events_special_storage.xml.append:6480
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLE_FLAMMABILIZER_DAMAGE\"]/choice[1]/text"
-msgstr "Régler l'augmentation en Mode Immunité. [Supprime l'immunité au feu]"
+msgstr ""
+"Réglez l'augmentation sur le mode Immunité. [Supprime l'immunité au feu]"
 
 #: src-en/data/events_special_storage.xml.append:6482
 msgid ""
@@ -3559,12 +3563,12 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLE_HARMONY_ON\"]/text"
 msgstr ""
 "À quelle puissance voulez-vous régler l'augmentation ?\n"
-"Mode actuel : Activé (On)"
+"\tMode actuel : Activé (On)"
 
 #: src-en/data/events_special_storage.xml.append:6517
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLE_HARMONY_ON\"]/choice[1]/text"
-msgstr "Éteindre l'augmentation."
+msgstr "Éteignez l'augmentation."
 
 #: src-en/data/events_special_storage.xml.append:6519
 msgid ""
@@ -3596,12 +3600,12 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLE_HARMONY_OFF\"]/text"
 msgstr ""
 "À quelle puissance voulez-vous régler l'augmentation ?\n"
-"Mode actuel : Désactivé (Off)"
+"\tMode actuel : Désactivé (Off)"
 
 #: src-en/data/events_special_storage.xml.append:6544
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLE_HARMONY_OFF\"]/choice[1]/text"
-msgstr "Allumer l'augmentation."
+msgstr "Allumez l'augmentation."
 
 #: src-en/data/events_special_storage.xml.append:6546
 msgid ""
@@ -3632,8 +3636,8 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_OWN_HARMONY_GROW_ENGI_SEPARATIST\"]/text"
 msgstr ""
-"Êtes-vous sûr de vouloir faire croître un équipage Engi Séparatiste ?\n"
-"[La flotte Rebelle accélère d'un tour.]"
+"Êtes-vous sûr de vouloir faire croître un équipage Engi séparatiste ?\n"
+"\t[La flotte Rebelle accélère d'un tour.]"
 
 #: src-en/data/events_special_storage.xml.append:6574
 msgid ""
@@ -3660,7 +3664,7 @@ msgstr "Cela renforcera bien nos rangs."
 #: src-en/data/events_special_storage.xml.append:6595
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_OWN_HARMONY_GROW_ENGI_SEPARATIST\"]/choice[2]/text"
-msgstr "Faites-en 2 puisque cela prend le même temps"
+msgstr "Faites-en 2, car cela prend le même temps"
 
 #: src-en/data/events_special_storage.xml.append:6597
 msgid ""
@@ -3692,7 +3696,7 @@ msgstr "Starboy"
 #: src-en/data/events_special_storage.xml.append:6615
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_OWN_HARMONY_GROW_ENGI_SEPARATIST\"]/choice[2]/event/choice/event/choice/text"
-msgstr "L'automatisation monte !"
+msgstr "Automatisation en hausse !"
 
 #: src-en/data/events_special_storage.xml.append:6624
 msgid ""
@@ -3703,13 +3707,13 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLE_CREW_ARE_BOMBS_OFF\"]/text"
 msgstr ""
-"Êtes-vous sûr de vouloir allumer cette augmentation ? ATTENTION : Elle ne peut pas être éteinte, mais peut se mettre à la casse à une balise vide, ou être vendue normalement.\n"
-"Mode actuel : Désactivé (Off)"
+"Êtes-vous sûr de vouloir activer cette augmentation ? ATTENTION : Elle ne peut pas être désactivée, mais peut être démontée à une balise vide ou vendue normalement.\n"
+"\tMode actuel : Désactivé (Off)"
 
 #: src-en/data/events_special_storage.xml.append:6641
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"DJMOD_TOGGLE_CREW_ARE_BOMBS_OFF\"]/choice[1]/text"
-msgstr "Allumer l'augmentation."
+msgstr "Allumez l'augmentation."
 
 #: src-en/data/events_special_storage.xml.append:6643
 msgid ""
@@ -3740,8 +3744,8 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_CREW_ARE_BOMBS_ON_SELFSCRAP\"]/text"
 msgstr ""
-"Êtes-vous sûr de vouloir mettre cette augmentation à la casse pour la moitié de sa valeur ?\n"
-"[Seul moyen de l'éteindre si vous ne pouvez pas la vendre ou la jeter pour le moment.]"
+"Êtes-vous sûr de vouloir démonter cette augmentation pour la moitié de sa valeur ?\n"
+"\t[Seul moyen de la désactiver si vous ne pouvez pas la vendre ou vous en débarrasser pour le moment.]"
 
 #: src-en/data/events_special_storage.xml.append:6670
 msgid ""
@@ -3762,8 +3766,8 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_LEAD_TITANS_SELFSCRAP\"]/text"
 msgstr ""
-"Êtes-vous sûr de vouloir mettre cette augmentation à la casse pour la moitié de sa valeur ?\n"
-"[Seul moyen de l'éteindre si vous ne pouvez pas la vendre ou la jeter pour le moment.]"
+"Êtes-vous sûr de vouloir démonter cette augmentation pour la moitié de sa valeur ?\n"
+"\t[Seul moyen de la désactiver si vous ne pouvez pas la vendre ou vous en débarrasser pour le moment.]"
 
 #: src-en/data/events_special_storage.xml.append:6708
 msgid ""
@@ -3780,8 +3784,8 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_BPS_SURVEYOR_ACTIVATE\"]/text"
 msgstr ""
 "Êtes-vous sûr de vouloir faire cela ?\n"
-"[Dépensez des ressources pour envoyer des drones pilleurs de reconnaissance en profondeur. Ils trouvent une arme et une augmentation au hasard.\n"
-"Vous pouvez en choisir une à récupérer au coût d'une accélération de la flotte, ou repartir avec un petit remboursement.]"
+"\t[Dépensez des ressources pour envoyer des drones pilleurs de reconnaissance en profondeur. Ils trouvent une arme et une augmentation aléatoires.\n"
+"\tVous pouvez en choisir une à récupérer au prix d'une accélération de la flotte, ou partir avec un petit remboursement.]"
 
 #: src-en/data/events_special_storage.xml.append:6740
 msgid ""
@@ -3792,12 +3796,12 @@ msgstr "Oui"
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_BPS_SURVEYOR_ACTIVATE\"]/choice[@req=\"RK_BPS_SURVEYOR\"]/event/text"
 msgstr ""
-"\"Rapporte !\" Vous envoyez les deux drones spéciaux, doigts (ou appendices équivalents) croisés.\n"
-"Quelque temps plus tard, ils rapportent leurs découvertes à distance.\n"
-"\n"
-"Si vous choisissez de ne rien récupérer, vous récupérez une partie du coût.\n"
-"\n"
-"Si vous choisissez de récupérer quelque chose, la flotte gagnera un tour sur vous."
+"\"Va chercher !\" Vous envoyez les deux drones spéciaux, les doigts (ou appendices équivalents) croisés.\n"
+"\t\t\t\tQuelque temps plus tard, ils rapportent leurs découvertes à distance.\n"
+"\t\t\t\t\n"
+"\t\t\t\tSi vous choisissez de ne rien récupérer, vous récupérez une partie du coût.\n"
+"\t\t\t\t\n"
+"\t\t\t\tSi vous choisissez de récupérer quelque chose, la flotte gagnera un tour sur vous."
 
 #: src-en/data/events_special_storage.xml.append:6757
 msgid ""
@@ -3813,7 +3817,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:6769
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_BPS_SURVEYOR_ACTIVATE\"]/choice[@req=\"RK_BPS_SURVEYOR\"]/event/choice[1]/event/choice/text"
-msgstr "Bonne trouvaille ! Belle prise Dronno, sympa !"
+msgstr "Belle trouvaille ! Bien joué Dronno, sympa !"
 
 #: src-en/data/events_special_storage.xml.append:6776
 msgid ""
@@ -3829,7 +3833,7 @@ msgstr ""
 #: src-en/data/events_special_storage.xml.append:6788
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_BPS_SURVEYOR_ACTIVATE\"]/choice[@req=\"RK_BPS_SURVEYOR\"]/event/choice[2]/event/choice/text"
-msgstr "Qui est un bon bip-bip ? C'est toi, oui c'est toi !"
+msgstr "Qui est un bon beepboop ? C'est toi, oui c'est toi !"
 
 #: src-en/data/events_special_storage.xml.append:6796
 msgid ""
@@ -3839,7 +3843,8 @@ msgstr "La chance n'était pas avec nous, oubliez ça."
 #: src-en/data/events_special_storage.xml.append:6798
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"RK_BPS_SURVEYOR_ACTIVATE\"]/choice[@req=\"RK_BPS_SURVEYOR\"]/event/choice[3]/event/text"
-msgstr "Vous limitez vos pertes, recyclez les drones et passez à autre chose."
+msgstr ""
+"Vous minimisez vos pertes, recyclez les drones et poursuivez votre route."
 
 #: src-en/data/events_special_storage.xml.append:6805
 msgid ""
@@ -3886,13 +3891,13 @@ msgstr "Calibreur [Non installé]"
 msgid ""
 "data/events_special_storage.xml.append$//mod:findName[@name=\"STORAGE_CHECK_INVENTORY_UPGRADES\"]/mod-"
 "append:choice[4]/text"
-msgstr "Choking F.I.N.E. [Installé]"
+msgstr "Suffocation F.I.N.E. [Installé]"
 
 #: src-en/data/events_special_storage.xml.append:7017
 msgid ""
 "data/events_special_storage.xml.append$//mod:findName[@name=\"STORAGE_CHECK_INVENTORY_UPGRADES\"]/mod-"
 "append:choice[5]/text"
-msgstr "Choking F.I.N.E. [Non installé]"
+msgstr "Suffocation F.I.N.E. [Non installé]"
 
 #: src-en/data/events_special_storage.xml.append:7023
 msgid ""
@@ -3922,13 +3927,13 @@ msgstr "Refroidisseur mental [Non installé]"
 msgid ""
 "data/events_special_storage.xml.append$//mod:findName[@name=\"STORAGE_CHECK_INVENTORY_UPGRADES\"]/mod-"
 "append:choice[10]/text"
-msgstr "Wraps Hellion [Installé]"
+msgstr "Enveloppes infernales [Installé]"
 
 #: src-en/data/events_special_storage.xml.append:7046
 msgid ""
 "data/events_special_storage.xml.append$//mod:findName[@name=\"STORAGE_CHECK_INVENTORY_UPGRADES\"]/mod-"
 "append:choice[11]/text"
-msgstr "Wraps Hellion [Non installé]"
+msgstr "Enveloppes infernales [Non installé]"
 
 #: src-en/data/events_special_storage.xml.append:7051
 msgid ""
@@ -3952,8 +3957,8 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL\"]/choice[@req=\"INTERNAL_RK_CALIBRATOR\""
 " and @lvl=\"2\"]/text"
 msgstr ""
-"Calibreur RK Bam : Vos armes ont +10% de précision et 4% de cadence de tir accrue.\n"
-"Peut être installé deux fois. [DÉJÀ INSTALLÉ : Vous avez déjà le niveau maximal de cette amélioration]"
+"RK Bam \"Calibreur\" : Vos armes ont +10% de précision et 4% de cadence de tir augmentée.\n"
+"\t\t\tPeut être installé deux fois. [DÉJÀ INSTALLÉ : Vous avez déjà atteint le niveau maximal de cette amélioration]"
 
 #: src-en/data/events_special_storage.xml.append:7086
 msgid ""
@@ -3965,29 +3970,29 @@ msgstr "[RK Bam] Calibreur Niv 2. [Coût : 45~, 1|]"
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL\"]/choice[@req=\"INTERNAL_RK_CALIBRATOR\""
 " and @lvl=\"0\"]/text"
-msgstr "[RK Bam] Calibreur Niv 1. [Coût : 45~ 1|]"
+msgstr "[RK Bam] Calibreur Niv 1. [Coût : 45~, 1|]"
 
 #: src-en/data/events_special_storage.xml.append:7095
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL\"]/choice[@req=\"INTERNAL_RK_CHOKING_IS_FINE\""
 " and @lvl=\"1\"]/text"
 msgstr ""
-"Choking F.I.N.E. RK Bam : Votre équipage subit 0,75x les dégâts de suffocation.\n"
-"En suffoquant, ils se déplacent, sabotent, réparent et combattent 1,4x mieux. N'affecte pas l'équipage immunisé contre la suffocation. [DÉJÀ INSTALLÉ]"
+"RK Bam \"Suffocation F.I.N.E.\" : Votre équipage subit 0,75x les dégâts de suffocation.\n"
+"\t\tEn cas de suffocation, ils se déplacent, sabotent, réparent et combattent 1,4x mieux. N'affecte pas l'équipage immunisé contre la suffocation. [DÉJÀ INSTALLÉ]"
 
 #: src-en/data/events_special_storage.xml.append:7100
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL\"]/choice[@req=\"INTERNAL_RK_CHOKING_IS_FINE\""
 " and @lvl=\"0\"]/text"
-msgstr "[RK Bam] Choking F.I.N.E. [Coût : 55~, 1}, 1|]"
+msgstr "[RK Bam] Suffocation F.I.N.E. [Coût : 55~, 1}, 1|]"
 
 #: src-en/data/events_special_storage.xml.append:7105
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL\"]/choice[@req=\"INTERNAL_DJMOD_DEMICLONER\""
 " and @lvl=\"1\"]/text"
 msgstr ""
-"Demicloneurs RK Punk : Sans salle des clones, votre équipage mourant ressuscite sous une version inférieure (Soldat = Humain par défaut, etc.)\n"
-"Si aucune n'existe, ils deviennent des Morphes. Quand les Morphes meurent, rien ne se passe. Ne fonctionne pas pour les morts d'événements. [DÉJÀ INSTALLÉ]"
+"RK Punk \"Demicloneurs\" : Sans salle des clones, votre équipage mourant ressuscite sous une version inférieure (Soldat = Humain par défaut, etc.)\n"
+"\t\t\tS'il n'en existe aucune, ils deviennent des Morphes. Quand les Morphes meurent, rien ne se passe. Ne fonctionne pas pour les morts lors d'événements. [DÉJÀ INSTALLÉ]"
 
 #: src-en/data/events_special_storage.xml.append:7110
 msgid ""
@@ -4000,10 +4005,9 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL\"]/choice[@req=\"INTERNAL_DJMOD_MC_PARALYZER\""
 " and @lvl=\"1\"]/text"
 msgstr ""
-"Refroidisseur mental RK Punk : Lorsqu'ils sont sous l'effet du Contrôle "
-"mental, votre équipage ne peut pas combattre, saboter, utiliser des "
-"capacités ou se téléporter. Fonctionne sur les deux vaisseaux. [DÉJÀ "
-"INSTALLÉ]"
+"RK Punk \"Refroidisseur mental\" : Sous les effets du Contrôle mental, votre"
+" équipage ne peut pas combattre, saboter, utiliser de capacités ou se "
+"téléporter. Fonctionne sur les deux vaisseaux. [DÉJÀ INSTALLÉ]"
 
 #: src-en/data/events_special_storage.xml.append:7119
 msgid ""
@@ -4016,23 +4020,23 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL\"]/choice[@req=\"INTERNAL_RK_IN_FIRE_CREWBOOSTS\""
 " and @lvl=\"1\"]/text"
 msgstr ""
-"Wraps Hellion RK Scorch : Dans le feu, votre équipage a 1,75x la vitesse de "
-"déplacement et de sabotage, et inflige 1,75x les dégâts de combat et de "
-"porte, sur les deux vaisseaux. [DÉJÀ INSTALLÉ]"
+"RK Scorch \"Enveloppes infernales\" : Dans le feu, votre équipage a 1,75x la"
+" vitesse de déplacement et de sabotage, et inflige 1,75x les dégâts de "
+"combat et aux portes, sur les deux vaisseaux. [DÉJÀ INSTALLÉ]"
 
 #: src-en/data/events_special_storage.xml.append:7129
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL\"]/choice[@req=\"INTERNAL_RK_IN_FIRE_CREWBOOSTS\""
 " and @lvl=\"0\"]/text"
-msgstr "[RK Scorch] Wraps Hellion. [Coût : 55~, 1{, 1}]"
+msgstr "[RK Scorch] Enveloppes infernales. [Coût : 55~, 1{, 1}]"
 
 #: src-en/data/events_special_storage.xml.append:7134
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL\"]/choice[@req=\"INTERNAL_DJMOD_MC_IMMUNE_FROM_FIRE\""
 " and @lvl=\"1\"]/text"
 msgstr ""
-"Chauffeur mental RK Scorch : Dans le feu, votre équipage est immunisé contre"
-" le Contrôle mental et guéri de celui-ci, étourdi 50% moins longtemps, et "
+"RK Scorch \"Chauffeur mental\" : Dans le feu, votre équipage est immunisé "
+"contre le Contrôle mental et en est guéri, étourdi 50% moins longtemps, et "
 "révèle les salles adjacentes, sur les deux vaisseaux. [DÉJÀ INSTALLÉ]"
 
 #: src-en/data/events_special_storage.xml.append:7138
@@ -4051,8 +4055,8 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL_INTERNAL_RK_CALIBRATOR\"]/text"
 msgstr ""
 "Vous êtes sur le point d'installer l'amélioration Calibreur.\n"
-"[Effets : Vos armes ont +10 de précision et 4% de cadence de tir accrue.\n"
-"Peut être installé deux fois.]"
+"\t[Effets : Vos armes ont +10 de précision et 4% de cadence de tir augmentée. \n"
+"\tPeut être installé deux fois.]"
 
 #: src-en/data/events_special_storage.xml.append:7201
 msgid ""
@@ -4089,9 +4093,9 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL_INTERNAL_RK_CHOKING_IS_FINE\"]/text"
 msgstr ""
-"Vous êtes sur le point d'installer l'amélioration Choking F.I.N.E.\n"
-"[Effets : Votre équipage subit 0,75x les dégâts de suffocation.\n"
-"En suffoquant, ils se déplacent, sabotent, réparent et combattent 1,4x mieux. N'affecte pas l'équipage immunisé contre la suffocation.]"
+"Vous êtes sur le point d'installer l'amélioration Suffocation F.I.N.E.\n"
+"\t[Effets : Votre équipage subit 0,75x les dégâts de suffocation.\n"
+"\t\tEn cas de suffocation, ils se déplacent, sabotent, réparent et combattent 1,4x mieux. N'affecte pas l'équipage immunisé contre la suffocation.]"
 
 #: src-en/data/events_special_storage.xml.append:7237
 msgid ""
@@ -4144,8 +4148,8 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL_INTERNAL_DJMOD_DEMICLONER\"]/text"
 msgstr ""
 "Vous êtes sur le point d'installer l'amélioration Demicloneurs.\n"
-"[Effets : Les RadiKal Punk ont infusé ces prototypes de sac à dos salle des clones avec des énergies sombres. Ils essaient de ressusciter votre équipage s'il meurt (pas dans les événements) quand vous n'avez pas de vraie Salle des clones.\n"
-"Au mieux, l'équipage ressuscite sous sa propre version inférieure (Soldat = Humain par défaut, etc.) Si aucune version inférieure n'existe, ils deviennent des Morphes. Quand les Morphes meurent, rien ne se passe.]"
+"\t[Effets : Les RadiKal Punk ont infusé ces prototypes de salle des clones portatifs avec des énergies sombres. Ils tentent de ressusciter votre équipage s'il meurt (pas lors d'événements) alors que vous n'avez pas de salle des clones réelle.\n"
+"\t\tAu mieux, l'équipage ressuscite sous une version inférieure (Soldat = Humain par défaut, etc.) Si aucune version inférieure n'existe, ils deviennent des Morphes. Quand les Morphes meurent, rien ne se passe.]"
 
 #: src-en/data/events_special_storage.xml.append:7287
 msgid ""
@@ -4198,7 +4202,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL_INTERNAL_DJMOD_MC_PARALYZER\"]/text"
 msgstr ""
 "Vous êtes sur le point d'installer l'amélioration Refroidisseur mental.\n"
-"[Effets : Lorsqu'ils sont sous l'effet du Contrôle mental, votre équipage ne peut pas combattre, saboter, utiliser des capacités ou se téléporter. Fonctionne sur les deux vaisseaux.]"
+"\t[Effets : Sous les effets du Contrôle mental, votre équipage ne peut pas combattre, saboter, utiliser de capacités ou se téléporter. Fonctionne sur les deux vaisseaux.]"
 
 #: src-en/data/events_special_storage.xml.append:7334
 msgid ""
@@ -4235,8 +4239,8 @@ msgstr ""
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL_INTERNAL_RK_IN_FIRE_CREWBOOSTS\"]/text"
 msgstr ""
-"Vous êtes sur le point d'installer l'amélioration Wraps Hellion.\n"
-"[Effets : Dans le feu, votre équipage a 1,75x la vitesse de déplacement et de sabotage, et inflige 1,75x les dégâts de combat et de porte, sur les deux vaisseaux.]"
+"Vous êtes sur le point d'installer l'amélioration Enveloppes infernales.\n"
+"\t[Effets : Dans le feu, votre équipage a 1,75x la vitesse de déplacement et de sabotage, et inflige 1,75x les dégâts de combat et aux portes, sur les deux vaisseaux.]"
 
 #: src-en/data/events_special_storage.xml.append:7369
 msgid ""
@@ -4274,7 +4278,7 @@ msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_DJMOD_RADIKAL_INTERNAL_DJMOD_MC_IMMUNE_FROM_FIRE\"]/text"
 msgstr ""
 "Vous êtes sur le point d'installer l'amélioration Chauffeur mental.\n"
-"[Effets : Dans le feu, votre équipage est immunisé contre le Contrôle mental et guéri de celui-ci, étourdi 50% moins longtemps, et révèle les salles adjacentes, sur les deux vaisseaux.]"
+"\t[Effets : Dans le feu, votre équipage est immunisé contre le Contrôle mental et en est guéri, étourdi 50% moins longtemps, et révèle les salles adjacentes, sur les deux vaisseaux.]"
 
 #: src-en/data/events_special_storage.xml.append:7404
 msgid ""
