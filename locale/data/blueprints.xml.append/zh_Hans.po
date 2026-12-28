@@ -4,8 +4,8 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: 2026-12-11 19:28+0000\n"
-"Last-Translator: Aleev <aleev1414@gmail.com>\n"
+"PO-Revision-Date: 2026-12-29 10:30+0000\n"
+"Last-Translator: 土豆老年人 <2685455659@qq.com>\n"
 "Language-Team: Chinese (Simplified Han script) <https://weblate.hyperq.be/"
 "projects/radikal-sector/datablueprintsxmlappend/zh_Hans/>\n"
 "Language: zh_Hans\n"
@@ -103,91 +103,113 @@ msgstr "学习武器和战斗技能极快"
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_stable_hologram\"]/desc"
 msgstr ""
+"（RK 朋克）“不过是些全息影像，朋克给它们配了更好的发射器，让它们具备感知力和"
+"耐久性。”不知怎的，你知道这话往好了说也不是全貌，往坏了说就是彻头彻尾的胡扯"
+"。\n"
+"\t\t不再算作 超能族原能族全息影像。\n"
+"\t\n"
+"\t\t继承属性：无法治疗、无法克隆，无视舱门"
 
 #: src-en/data/blueprints.xml.append:144
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_stable_hologram\"]/title"
-msgstr ""
+msgstr "穿孔全息"
 
 #: src-en/data/blueprints.xml.append:145
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_stable_hologram\"]/short"
-msgstr ""
+msgstr "穿孔全息"
 
 #: src-en/data/blueprints.xml.append:148
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_stable_hologram\"]/powerList/power[1]"
 msgstr ""
+"主动技能：对舱室内[style[color:ff3377]]所有人[[/style]]施加疯狂。敌人还会每秒"
+"损失生命值。"
 
 #: src-en/data/blueprints.xml.append:149
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_stable_hologram\"]/powerList/power[2]"
 msgstr ""
+"死亡时（事件中除外），在10秒的虚弱状态后“重塑”自身，造成1点船体伤害"
+"。[style[color:ff3377]]疯狂、心灵控制，以及被眩晕或正在重塑，都会使重塑失"
+"效[[/style]]"
 
 #: src-en/data/blueprints.xml.append:150
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_stable_hologram\"]/powerList/power[3]"
-msgstr ""
+msgstr "75生命值"
 
 #: src-en/data/blueprints.xml.append:151
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_stable_hologram\"]/powerList/power[4]"
-msgstr ""
+msgstr "58%环境抗性"
 
 #: src-en/data/blueprints.xml.append:152
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_stable_hologram\"]/powerList/power[5]"
-msgstr ""
+msgstr "连携：与伪克隆搭配时，生成一个原能族全息影像，存在25秒，即使有克隆舱也如此"
 
 #: src-en/data/blueprints.xml.append:153
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_stable_hologram\"]/powerList/power[6]"
-msgstr ""
+msgstr "提供1点电力，并能以2级技能水平操作系统"
 
 #: src-en/data/blueprints.xml.append:163
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_stable_hologram_reviving\"]/desc"
 msgstr ""
+"（RK 朋克）“不过是些全息影像，朋克给它们配了更好的引发器，让它们具备感知力和"
+"耐久性。”不知怎的，你知道这话往好了说也不是全貌，往坏了说就是彻头彻尾的胡扯"
+"。\n"
+"\t\t不再算作原能族全息影像。\n"
+"\t\n"
+"\t\t继承属性：无法治疗、无法克隆，17% 环境抗性，无视舱门"
 
 #: src-en/data/blueprints.xml.append:168
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_stable_hologram_reviving\"]/title"
-msgstr ""
+msgstr "穿刺全息"
 
 #: src-en/data/blueprints.xml.append:169
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_stable_hologram_reviving\"]/short"
-msgstr ""
+msgstr "穿刺全息"
 
 #: src-en/data/blueprints.xml.append:172
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_stable_hologram_reviving\"]/powerList/power[1]"
 msgstr ""
+"主动技能：对房间内[style[color:ff3377]]所有人[[/style]]施加疯狂。敌人还会每秒"
+"损失生命值。"
 
 #: src-en/data/blueprints.xml.append:173
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_stable_hologram_reviving\"]/powerList/power[2]"
 msgstr ""
+"死亡时，在10秒的虚弱状态后“重塑”自身，造成1点船体伤害"
+"。[style[color:ff3377]]疯狂、心灵控制，以及被眩晕或正在重塑，都会使重塑失"
+"效[[/style]]"
 
 #: src-en/data/blueprints.xml.append:174
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_stable_hologram_reviving\"]/powerList/power[3]"
-msgstr ""
+msgstr "75生命值"
 
 #: src-en/data/blueprints.xml.append:175
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_stable_hologram_reviving\"]/powerList/power[4]"
-msgstr ""
+msgstr "58%环境抗性"
 
 #: src-en/data/blueprints.xml.append:176
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_stable_hologram_reviving\"]/powerList/power[5]"
-msgstr ""
+msgstr "连携：与伪克隆搭配时，生成一个原能族全息影像，存在25秒，即使有克隆舱也如此"
 
 #: src-en/data/blueprints.xml.append:177
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_stable_hologram_reviving\"]/powerList/power[6]"
-msgstr ""
+msgstr "提供1点电力，并能以2级技能水平操作系统"
 
 #: src-en/data/blueprints.xml.append:189
 msgid ""
@@ -211,12 +233,11 @@ msgid ""
 msgstr "融合体"
 
 #: src-en/data/blueprints.xml.append:198
-#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"unique_rk_defromorius\"]/powerList/power[1]"
 msgstr ""
-"主动能力：自己与同一艘飞船上的友方单位受到的所有伤害降低 0.7 倍，并造成 1.5 "
-"倍伤害。[持续 10 秒。冷却 10 秒。]"
+"主动能力：自己与同一艘飞船上的友方单位受到的所有伤害降低 0.7 倍，造成的伤害与"
+"移动速度变为1.4倍。[持续 10 秒。冷却 10 秒。]"
 
 #: src-en/data/blueprints.xml.append:199
 msgid ""
@@ -234,10 +255,9 @@ msgid ""
 msgstr "2倍近战速度"
 
 #: src-en/data/blueprints.xml.append:202
-#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"unique_rk_defromorius\"]/powerList/power[5]"
-msgstr "在朋克谐合作用下仍可被控制"
+msgstr "在朋克谐合下仍可操控，是它做到了这一点"
 
 #: src-en/data/blueprints.xml.append:218
 msgid "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_fireghost\"]/desc"
@@ -283,10 +303,9 @@ msgid ""
 msgstr "1.1倍移动速度"
 
 #: src-en/data/blueprints.xml.append:234
-#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"rk_fireghost\"]/powerList/power[6]"
-msgstr "1.5倍战斗伤害"
+msgstr "1.2倍战斗伤害"
 
 #: src-en/data/blueprints.xml.append:250
 msgid ""
@@ -442,7 +461,6 @@ msgid "data/blueprints.xml.append$//augBlueprint[@name=\"RK_LEAD_TITANS\"]/title
 msgstr "铅制泰坦"
 
 #: src-en/data/blueprints.xml.append:373
-#, fuzzy
 msgid "data/blueprints.xml.append$//augBlueprint[@name=\"RK_LEAD_TITANS\"]/desc"
 msgstr ""
 "（RK巴姆装备）某个疯狂的人想到将活动的纤维铅编织进肌肉里。\n"
@@ -451,7 +469,8 @@ msgstr ""
 "伤害造成 2.5倍加成。\n"
 "\t\t[style[color:ff3377]]重量使他们占用 2 个船员槽位，行走时造成破舱，且无法"
 "维修。[[/style]]\n"
-"\t\t你的其他船员则从更细小的纤维中获得固定 +75%的维修速度。\n"
+"\t\t你的其他船员因更细的纤维获得固定的 +75% 修理速度。就连你的螳螂族也能修好"
+"那些破洞！\n"
 "\n"
 "\t\t你所有的船员获得固定 +40%的移动速度。\n"
 "\t\n"
@@ -838,12 +857,11 @@ msgid ""
 msgstr "物质护盾"
 
 #: src-en/data/blueprints.xml.append:764
-#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RK_BPS_SHIELD_OVER_MATTER\"]/desc"
 msgstr ""
-"（RKBPS 装备）提供一个拥有 10 点生命值完整度的能量护盾。（不与自身或其他不可"
-"叠加的能量护盾叠加）\n"
+"（RKBPS 装备）这件由 RK“万事通先生”主导的疯狂项目的产物，提供一个拥有 10 点生"
+"命值完整度的能量护盾。（不与自身或其他不可叠加的能量护盾叠加）\n"
 "\t\t\n"
 "\t\t每当你受到船体伤害时，有 50% 的几率恢复 1 层能量护盾，但随后 "
 "[style[color:ff3377]]被击中的舱室也会起火（除此之外，还会附加造成伤害的武器本"
@@ -990,12 +1008,14 @@ msgstr ""
 #: src-en/data/blueprints.xml.append:1004
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"INTERNAL_RK_BEAM_BALANCER\"]/title"
-msgstr ""
+msgstr "光束失衡器"
 
 #: src-en/data/blueprints.xml.append:1005
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"INTERNAL_RK_BEAM_BALANCER\"]/desc"
 msgstr ""
+"敌方光束武器与光点武器（以及巨炮）每拥有1点穿盾，充能就慢2.5秒；每能造成1点船"
+"体伤害，充能就慢1.5秒（最多 +10 秒）。"
 
 #: src-en/data/blueprints.xml.append:1012
 msgid ""
@@ -1003,12 +1023,11 @@ msgid ""
 msgstr "伪克隆"
 
 #: src-en/data/blueprints.xml.append:1013
-#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"INTERNAL_DJMOD_DEMICLONER\"]/desc"
 msgstr ""
-"（RK朋克装备）这些背包式克隆舱注入了黑暗能量。当你在没有真正的克隆舱时，如果"
-"船员死亡（非事件死亡），它们会尝试复活你的船员。\n"
+"（RK 朋克装备）这些背包式克隆舱原型注入了黑暗能量。它们会在你的船员死亡时尝试"
+"将其复活，即使没有克隆舱（事件中，或受疯狂影响时除外）。\n"
 "\t\t最好的情况是，船员复活为自己较弱的版本（士兵 = 默认人类等）。如果没有较弱"
 "的版本存在，他们会变成模物族。当模物族死亡时，则无事发生。"
 
@@ -1018,12 +1037,11 @@ msgid ""
 msgstr "[X] 伪克隆"
 
 #: src-en/data/blueprints.xml.append:1022
-#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"EX_DJMOD_DEMICLONER\"]/desc"
 msgstr ""
-"拉迪卡尔·朋克将这些背包式克隆舱注入了黑暗能量。当你在没有真正的克隆舱时，如果"
-"船员死亡（非事件死亡），这些装置会尝试复活他们。\n"
+"（RK 朋克装备）这些背包式克隆舱原型注入了黑暗能量。它们会在你的船员死亡时尝试"
+"将其复活，即使没有克隆舱（事件中，或受疯狂影响时除外）。\n"
 "\t\t最好的情况是，船员复活为自己较弱的版本（士兵 = 默认人类等）。如果没有较弱"
 "的版本存在，他们会变成模物族。当模物族死亡时，则无事发生。\n"
 "\t\t\n"
@@ -1046,12 +1064,12 @@ msgstr ""
 #: src-en/data/blueprints.xml.append:1043
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"INTERNAL_RK_EVASION_FROM_FIRE\"]/title"
-msgstr ""
+msgstr "燃烧转换器"
 
 #: src-en/data/blueprints.xml.append:1044
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"INTERNAL_RK_EVASION_FROM_FIRE\"]/desc"
-msgstr ""
+msgstr "当你的引擎室着火时，你的飞船获得 +10% 闪避。"
 
 #: src-en/data/blueprints.xml.append:1051
 msgid ""
@@ -1093,10 +1111,9 @@ msgid ""
 msgstr "RK 朋克的恩惠"
 
 #: src-en/data/blueprints.xml.append:1122
-#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"JUDGE_BOON_RK_PUNK_CREW\"]/desc"
-msgstr "拉迪卡尔成员治疗和克隆速度提高 40%。"
+msgstr "拉迪卡尔成员的修理、治疗和克隆速度加快 35%。"
 
 #: src-en/data/blueprints.xml.append:1128
 msgid ""
@@ -1170,18 +1187,19 @@ msgstr ""
 #: src-en/data/blueprints.xml.append:1366
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"DJMOD_BAM_FISSUREBEAM_ELITE\"]/title"
-msgstr ""
+msgstr "精英“巴达”裂隙光束"
 
 #: src-en/data/blueprints.xml.append:1367
-#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"DJMOD_BAM_FISSUREBEAM_ELITE\"]/short"
-msgstr "“巴达”光束"
+msgstr "“巴达”光束+"
 
 #: src-en/data/blueprints.xml.append:1368
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"DJMOD_BAM_FISSUREBEAM_ELITE\"]/desc"
 msgstr ""
+"（RK Bam 装备）伤害与侵蚀效果更强的巴达光束。\n"
+"\t\t裂隙光束按格子而非按舱室造成伤害。"
 
 #: src-en/data/blueprints.xml.append:1423
 msgid ""
@@ -1265,12 +1283,11 @@ msgid ""
 msgstr "辐射修复炸弹。"
 
 #: src-en/data/blueprints.xml.append:1690
-#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_BOMBLAUNCHER_ANTIBIO_REPAIR\"]/desc"
 msgstr ""
-"（RK朋克装备）使用违禁化合物来修复系统，但[style[color:ff3377]]会造成船员伤害"
-"，暂时削弱船员能力[[/style]]。\n"
+"（RK 朋克装备）使用违禁化合物实现快速修理，但[style[color:ff3377]]会造成船员"
+"伤害，使船员暂时残废[[/style]]。\n"
 "\t\t\n"
 "\t\t可以以你自己的飞船为目标。集能武器本身不消耗电力，但需要系统本身有电力供"
 "应。"
@@ -1353,10 +1370,9 @@ msgid ""
 msgstr "精英 '离子之雨'"
 
 #: src-en/data/blueprints.xml.append:2317
-#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_RAIN_OF_ION_ELITE\"]/short"
-msgstr "离子雨"
+msgstr "离子雨+"
 
 #: src-en/data/blueprints.xml.append:2319
 msgid ""
@@ -1412,30 +1428,32 @@ msgstr "氧气"
 
 #: src-en/data/blueprints.xml.append:2555
 msgid "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_FIRE_FLAK\"]/title"
-msgstr ""
+msgstr "“余烬喷洒”"
 
 #: src-en/data/blueprints.xml.append:2557
 msgid "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_FIRE_FLAK\"]/short"
-msgstr ""
+msgstr "余烬喷洒"
 
 #: src-en/data/blueprints.xml.append:2558
 msgid "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_FIRE_FLAK\"]/desc"
 msgstr ""
+"（RK 灼烧装备）除了普通弹体外，这门破片还会充能一发略慢的、100% 起火几率的弹"
+"体，它不会击破护盾，造成 15 点船员伤害。最多可充能 4 次。"
 
 #: src-en/data/blueprints.xml.append:2658
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_FIRE_FLAK_EMBERS\"]/title"
-msgstr ""
+msgstr "点燃的破片"
 
 #: src-en/data/blueprints.xml.append:2659
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_FIRE_FLAK_EMBERS\"]/short"
-msgstr ""
+msgstr "火焰破片"
 
 #: src-en/data/blueprints.xml.append:2661
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_FIRE_FLAK_EMBERS\"]/desc"
-msgstr ""
+msgstr "绝不应出现：发射带火焰的弹体，100% 起火。"
 
 #: src-en/data/blueprints.xml.append:2758
 msgid ""
@@ -1463,18 +1481,19 @@ msgstr "氧气"
 #: src-en/data/blueprints.xml.append:2867
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_OXY_FIREFILL_MISSILES_ELITE\"]/title"
-msgstr ""
+msgstr "精英烟囱"
 
 #: src-en/data/blueprints.xml.append:2868
-#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_OXY_FIREFILL_MISSILES_ELITE\"]/short"
-msgstr "烟囱"
+msgstr "烟囱+"
 
 #: src-en/data/blueprints.xml.append:2869
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_OXY_FIREFILL_MISSILES_ELITE\"]/desc"
 msgstr ""
+"（RK 灼烧装备）速度与精度略高的烟囱。[style[color:ff3377]]每次射击都会点燃你"
+"的武器舱！[[/style]]"
 
 #: src-en/data/blueprints.xml.append:2901
 msgid ""
@@ -1547,12 +1566,11 @@ msgid ""
 msgstr "'BPS 匕首.'"
 
 #: src-en/data/blueprints.xml.append:3145
-#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RK_BPS_FOCUS_STATUS\"]/desc"
 msgstr ""
 "（RK BPS 装备）一把更弱但更烦人的匕首光点，来自一支拉迪卡尔联合团队：同时引发"
-"火灾、破舱、眩晕和黑客攻击。"
+"火灾、破舱（忽略工具提示调整后的几率）、眩晕和黑客攻击。"
 
 #: src-en/data/blueprints.xml.append:3214
 msgid ""
@@ -1748,12 +1766,11 @@ msgid ""
 msgstr "冲撞狂潮"
 
 #: src-en/data/blueprints.xml.append:4057
-#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_DJMOD_RAMMER_2\"]/desc"
 msgstr ""
-"这艘拉迪卡尔·巴姆旗舰牺牲了各种防御，以换取快速、盲目、难以持续的毁灭力量。最"
-"大武器电力：10。"
+"最大武器电力：10 这艘拉迪卡尔·巴姆旗舰牺牲了各种防御，以换取快速、盲目、难以"
+"持续的毁灭力量。最大武器电力：10。"
 
 #: src-en/data/blueprints.xml.append:4139
 msgid ""
@@ -1798,12 +1815,15 @@ msgstr "拉迪卡尔·朋克星舰"
 #: src-en/data/blueprints.xml.append:4293
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_DJMOD_PUNKER_3\"]/name"
-msgstr ""
+msgstr "科技壁垒"
 
 #: src-en/data/blueprints.xml.append:4294
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_DJMOD_PUNKER_3\"]/desc"
 msgstr ""
+"最大无人机电力：10 这艘船的前几任船长都因武装抢劫、入室盗窃、重大盗船、绑架勒"
+"索、非法制造或未经许可的赌博而被杀或被关押。全都是为了无人机零件。做得更好些"
+"吧。"
 
 #: src-en/data/blueprints.xml.append:4378
 msgid ""
@@ -1850,19 +1870,17 @@ msgid ""
 msgstr "空气凤凰"
 
 #: src-en/data/blueprints.xml.append:4534
-#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_RK_SCORCHER_3\"]/desc"
 msgstr ""
-"一名助手说“为什么这艘船不能有氧气系统？这船看起来要么得赶紧跃迁，要么就快散架"
-"了。而且你不觉得那只鸟有点像是多元联邦的吗？”他们的残骸从未被找到。最大武器电"
-"力：10。"
+"最大武器电力：10 一名助手说“为什么这艘船不能有氧气系统？这船看起来要么得赶紧"
+"跃迁，要么就快散架了。而且你不觉得那只鸟有点像是多元联邦的吗？”他们的残骸从未"
+"被找到。"
 
 #: src-en/data/blueprints.xml.append:4607
-#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_DJMOD_SCORCH\"]/class"
-msgstr "拉迪卡尔·灼烧星舰"
+msgstr "RK·灼烧原型星舰"
 
 #: src-en/data/blueprints.xml.append:4608
 msgid ""
@@ -1921,19 +1939,21 @@ msgstr "在拉迪卡尔星区摧毁一个危险的敌人，然后做出正确的
 #: src-en/data/blueprints.xml.append:4831
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_RK_CREWSER_DEFROMORIUS\"]/class"
-msgstr ""
+msgstr "迪弗莫特员舰"
 
 #: src-en/data/blueprints.xml.append:4832
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_RK_CREWSER_DEFROMORIUS\"]/name"
-msgstr ""
+msgstr "多重死亡"
 
 #: src-en/data/blueprints.xml.append:4833
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_RK_CREWSER_DEFROMORIUS\"]/desc"
 msgstr ""
+"为了摧毁谐合，迪弗莫委托建造了这艘替代型 RK 朋克旗舰，为其提供反应堆和巨炮支"
+"援。它拥有的杀戮与伤害手段多得连自己都吃不消，但“——痛苦：能磨炼品格——”。"
 
 #: src-en/data/blueprints.xml.append:4834
 msgid ""
 "data/blueprints.xml.append$//shipBlueprint[@name=\"PLAYER_SHIP_RK_CREWSER_DEFROMORIUS\"]/unlock"
-msgstr ""
+msgstr "向某个饱受折磨的融合体请教关于某件神器的建议，以解锁这艘船。"
